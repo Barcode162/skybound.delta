@@ -174,6 +174,7 @@ export class Player {
       if (this.buffs.slow) speed *= 1 - this.buffs.slow.amt;
       speed *= A.speed;
       if (this.body.inWater) speed *= 0.6;
+      speed *= G.area?.speedAt?.(this.root.position.x, this.root.position.z) ?? 1;
       this.move(moveYaw ?? this.yaw, speed * dt, dt);
       this.combo.phase = null;
     }

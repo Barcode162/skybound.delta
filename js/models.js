@@ -14,7 +14,7 @@ const G = {
   tor: (r, t, rs = 6, ts = 14, arc = Math.PI * 2) => key('t', r, t, rs, ts, arc, () => new THREE.TorusGeometry(r, t, rs, ts, arc)),
   dod: (r) => key('d', r, () => new THREE.DodecahedronGeometry(r, 0)),
 };
-function key(...a) { const f = a.pop(); const k = a.join('|'); let g = geoCache.get(k); if (!g) { g = f(); geoCache.set(k, g); } return g; }
+function key(...a) { const f = a.pop(); const k = a.join('|'); let g = geoCache.get(k); if (!g) { g = f(); g.userData.cached = true; geoCache.set(k, g); } return g; }
 export { G as GEO };
 
 const matCache = new Map();

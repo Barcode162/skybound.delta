@@ -3,22 +3,28 @@
 import { clamp } from './util.js';
 
 const CELL = 8;
+export const VOID_H = -25;
 export class PhysWorld {
   constructor(minX, minZ, maxX, maxZ) {
     this.minX = minX; this.minZ = minZ; this.maxX = maxX; this.maxZ = maxZ;
     this.res = 1; this.nx = Math.ceil((maxX - minX) / this.res) + 1; this.nz = Math.ceil((maxZ - minZ) / this.res) + 1;
-    this.h = new Float32Array(this.nx * this.nz);
+    this.h = new Float32Array(this.nx * this.nz); this.vmask = new Uint8Array(this.nx * this.nz); // vmask: 1 where the ground falls away (chasms, lava, crevasses)
     this.boxes = []; this.ramps = []; this.circles = []; this.grid = new Map();
     this.waterY = -1000; this.deep = 1.3; this.killY = -30; this.voids = []; // voids: {x0,x1,z0,z1} where the ground falls away
   }
-  setHeightFn(fn) { for (let j = 0; j < this.nz; j++) for (let i = 0; i < this.nx; i++) this.h[j * this.nx + i] = fn(this.minX + i * this.res, this.minZ + j * this.res); }
+  // fn returns the ground height; VOID_H (or lower) marks a drop that bodies fall through
+  setHeightFn(fn) { for (let j = 0; j < this.nz; j++) for (let i = 0; i < this.nx; i++) { const h = fn(this.minX + i * this.res, this.minZ + j * this.res); const k = j * this.nx + i; this.h[k] = h; this.vmask[k] = h <= VOID_H + 0.01 ? 1 : 0; } }
   terrain(x, z) {
     const fx = clamp((x - this.minX) / this.res, 0, this.nx - 1.001), fz = clamp((z - this.minZ) / this.res, 0, this.nz - 1.001);
     const i = Math.floor(fx), j = Math.floor(fz), u = fx - i, v = fz - j, n = this.nx, H = this.h;
     const a = H[j * n + i], b = H[j * n + i + 1], c = H[(j + 1) * n + i], d = H[(j + 1) * n + i + 1];
     return (a * (1 - u) + b * u) * (1 - v) + (c * (1 - u) + d * u) * v;
   }
-  inVoid(x, z) { for (const v of this.voids) if (x > v.x0 && x < v.x1 && z > v.z0 && z < v.z1) return true; return false; }
+  inVoid(x, z) {
+    const i = Math.round((x - this.minX) / this.res), j = Math.round((z - this.minZ) / this.res);
+    if (i >= 0 && j >= 0 && i < this.nx && j < this.nz && this.vmask[j * this.nx + i]) return true;
+    for (const v of this.voids) if (x > v.x0 && x < v.x1 && z > v.z0 && z < v.z1) return true; return false;
+  }
   ground(x, z) { return this.inVoid(x, z) ? -60 : this.terrain(x, z); }
   _cells(x0, z0, x1, z1, cb) {
     const i0 = Math.floor(x0 / CELL), i1 = Math.floor(x1 / CELL), j0 = Math.floor(z0 / CELL), j1 = Math.floor(z1 / CELL);

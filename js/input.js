@@ -119,6 +119,7 @@ export function releasePointer() { if (document.pointerLockElement) document.exi
 
 // Movement from keys and stick combined
 export function moveAxes() {
+  if (!In.enabled) return { x: 0, y: 0, sprint: false, turn: 0, pitch: 0, up: false, down: false };
   let x = In.mx, y = In.my;
   const K = In.keys;
   if (K.has('KeyW')) y -= 1; if (K.has('KeyS')) y += 1; if (K.has('KeyA')) x -= 1; if (K.has('KeyD')) x += 1;

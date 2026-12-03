@@ -75,6 +75,7 @@ function bossMove(def, a, idx) {
 function summonFromText(def, t) {
   const names = { wolves: 'm_glade_wolf', knights: 'm_barrow_knight', wasps: 'm_amber_wasp', lancers: 'm_centaur_lancer', choristers: 'm_fallen_chorister', guards: 'm_lion_guard', sporelings: 'm_sporeling' };
   const words = { one: 1, a: 1, two: 2, three: 3, four: 4, fourth: 1 };
+  if (t.includes('a fourth joins')) return { id: names.knights, n: 1 };
   for (const [w, id] of Object.entries(names)) if (t.includes(w)) { const m = new RegExp('(\\d+|one|two|three|four|a|fourth) [\\w ]*?' + w).exec(t); return { id, n: m ? (+m[1] || words[m[1]] || 1) : 2 }; }
   if (t.includes('fourth')) return { id: 'm_barrow_knight', n: 1 };
   return null;
@@ -109,6 +110,7 @@ export class Mob {
   set notice(v) { this._notice = v; }
 
   update(dt) {
+    if (this.dormant) return;
     if (this.hitstop > 0) { this.hitstop -= dt; return; }
     if (this.flash > 0) { this.flash -= dt; this.mat.emissive.setScalar(this.flash > 0 ? 0.55 : 0); }
     if (this.dead) { this.deathT += dt; const k = Math.min(1, this.deathT / 0.7); this.root.rotation.z = k * 1.4; this.pos.y -= dt * (this.deathT > 0.8 ? 1.5 : 0); if (this.deathT > 2.2) { this.root.visible = false; } return; }
@@ -178,6 +180,7 @@ export class Mob {
       return;
     }
     moveBody(G.area.W, this.body, dx, dz, dt, {});
+    if (this.pos.y < -18) { this.pos.set(this.home.x, G.area.W.floorAt(this.home.x, this.home.z, 60), this.home.z); this.body.vy = 0; this.go('leash'); }
     if (this.body.inWater && this.type !== 'ambush') this.pos.y = Math.max(this.pos.y, G.area.W.waterY - this.height * 0.5);
   }
   go(s) { this.state = s; this.st = 0; this.leashing = s === 'leash'; if (s === 'leash') this.tele?.forEach((t) => (t.done = true)); }
@@ -325,7 +328,7 @@ export class Mob {
         if (ph.barkArmor) this.barkArmor = true;
         if (ph.darkness) G.events?.('darkness', { on: true });
       }
-      if (this.def.guards && /join at half health|until half health/.test(this.def.guards)) for (const m of G.mobs) if (m.guardOf === this && m.dormant) { m.dormant = false; m.root.visible = true; m.aggro(true); }
+      if (this.def.guards && /join at half health|until half health/.test(this.def.guards)) for (const m of G.mobs) if (m.guardOf === this && m.dormant) { m.dormant = false; m.hidden = false; m.root.visible = true; burst(m.pos.clone().setY(m.pos.y + 1), 0xffd27a, 12); m.aggro(true); }
     }
     if (this.splitEvery) { this.splitT += dt; if (this.splitT > this.splitEvery) { this.splitT = 0; this.summon(this.splitSum.id, this.splitSum.n); G.events?.('split', { boss: this }); } }
     if (this.weather?.repeat) { this.weatherT += dt; const w = this.weather; const on = (this.weatherT % w.repeat) < w.dur; if (on !== this.weatherOn) { this.weatherOn = on; G.events?.('weather', { kind: w.weather, on, boss: this }); } }

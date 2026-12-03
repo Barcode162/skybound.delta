@@ -1,0 +1,312 @@
+{
+ "kinds": [
+  {
+   "Chest": "Wood",
+   "Respawn": "45 s",
+   "Floors": "1–5",
+   "Drops": "Common crystal 8%, Uncommon crystal 4%, Protection Scroll 2%, 100–150 Gild"
+  },
+  {
+   "Chest": "Iron",
+   "Respawn": "90 s",
+   "Floors": "1–10",
+   "Drops": "Uncommon 6%, Rare 3%, Scroll 3%, 150–375 Gild"
+  },
+  {
+   "Chest": "Gold",
+   "Respawn": "180 s",
+   "Floors": "5 and up",
+   "Drops": "Rare 4%, Legendary crystal 0.33%, Scroll 4%, 375–1,500 Gild"
+  }
+ ],
+ "placed": [
+  {
+   "floor": 1,
+   "tier": "wood",
+   "at": [
+    0.4,
+    0.63
+   ]
+  },
+  {
+   "floor": 1,
+   "tier": "wood",
+   "at": [
+    0.18,
+    0.42
+   ]
+  },
+  {
+   "floor": 1,
+   "tier": "iron",
+   "at": [
+    0.1,
+    0.12
+   ]
+  },
+  {
+   "floor": 2,
+   "tier": "wood",
+   "at": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "floor": 2,
+   "tier": "wood",
+   "at": [
+    0.72,
+    0.62
+   ]
+  },
+  {
+   "floor": 2,
+   "tier": "iron",
+   "at": [
+    0.15,
+    0.4
+   ]
+  },
+  {
+   "floor": 2,
+   "tier": "iron",
+   "at": [
+    0.5,
+    0.22
+   ]
+  },
+  {
+   "floor": 3,
+   "tier": "wood",
+   "at": [
+    0.27,
+    0.78
+   ]
+  },
+  {
+   "floor": 3,
+   "tier": "wood",
+   "at": [
+    0.47,
+    0.52
+   ]
+  },
+  {
+   "floor": 3,
+   "tier": "iron",
+   "at": [
+    0.66,
+    0.38
+   ]
+  },
+  {
+   "floor": 3,
+   "tier": "iron",
+   "at": [
+    0.88,
+    0.2
+   ]
+  },
+  {
+   "floor": 4,
+   "tier": "wood",
+   "at": [
+    0.45,
+    0.86
+   ]
+  },
+  {
+   "floor": 4,
+   "tier": "wood",
+   "at": [
+    0.38,
+    0.64
+   ]
+  },
+  {
+   "floor": 4,
+   "tier": "iron",
+   "at": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "floor": 4,
+   "tier": "iron",
+   "at": [
+    0.17,
+    0.15
+   ]
+  },
+  {
+   "floor": 5,
+   "tier": "wood",
+   "at": [
+    0.27,
+    0.72
+   ]
+  },
+  {
+   "floor": 5,
+   "tier": "wood",
+   "at": [
+    0.48,
+    0.7
+   ]
+  },
+  {
+   "floor": 5,
+   "tier": "iron",
+   "at": [
+    0.47,
+    0.46
+   ]
+  },
+  {
+   "floor": 5,
+   "tier": "iron",
+   "at": [
+    0.72,
+    0.38
+   ]
+  },
+  {
+   "floor": 5,
+   "tier": "gold",
+   "at": [
+    0.8,
+    0.15
+   ]
+  },
+  {
+   "floor": 7,
+   "tier": "iron",
+   "at": [
+    0.27,
+    0.58
+   ]
+  },
+  {
+   "floor": 7,
+   "tier": "iron",
+   "at": [
+    0.6,
+    0.36
+   ]
+  },
+  {
+   "floor": 7,
+   "tier": "iron",
+   "at": [
+    0.62,
+    0.15
+   ]
+  },
+  {
+   "floor": 7,
+   "tier": "gold",
+   "at": [
+    0.12,
+    0.34
+   ]
+  },
+  {
+   "floor": 8,
+   "tier": "iron",
+   "at": [
+    0.52,
+    0.6
+   ]
+  },
+  {
+   "floor": 8,
+   "tier": "iron",
+   "at": [
+    0.72,
+    0.57
+   ]
+  },
+  {
+   "floor": 8,
+   "tier": "iron",
+   "at": [
+    0.4,
+    0.3
+   ]
+  },
+  {
+   "floor": 8,
+   "tier": "gold",
+   "at": [
+    0.86,
+    0.16
+   ]
+  },
+  {
+   "floor": 9,
+   "tier": "iron",
+   "at": [
+    0.22,
+    0.4
+   ]
+  },
+  {
+   "floor": 9,
+   "tier": "iron",
+   "at": [
+    0.4,
+    0.6
+   ]
+  },
+  {
+   "floor": 9,
+   "tier": "iron",
+   "at": [
+    0.75,
+    0.55
+   ]
+  },
+  {
+   "floor": 9,
+   "tier": "gold",
+   "at": [
+    0.7,
+    0.2
+   ]
+  },
+  {
+   "floor": 10,
+   "tier": "iron",
+   "at": [
+    0.3,
+    0.66
+   ]
+  },
+  {
+   "floor": 10,
+   "tier": "iron",
+   "at": [
+    0.28,
+    0.45
+   ]
+  },
+  {
+   "floor": 10,
+   "tier": "iron",
+   "at": [
+    0.72,
+    0.45
+   ]
+  },
+  {
+   "floor": 10,
+   "tier": "gold",
+   "at": [
+    0.5,
+    0.2
+   ]
+  }
+ ]
+}

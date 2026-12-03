@@ -1,0 +1,123 @@
+[
+ {
+  "Skill": "Block",
+  "Who": "Any",
+  "How you get it": "Level 1",
+  "Effect": "−75% damage while held",
+  "Stamina": "5%",
+  "Cooldown": "1 s",
+  "Source": "SB2",
+  "multiplier": null,
+  "tome": null
+ },
+ {
+  "Skill": "Sweeping Strike",
+  "Who": "Longsword",
+  "How you get it": "Level 21",
+  "Effect": "300%, a slash wave forward",
+  "Stamina": "35%",
+  "Cooldown": "2 s",
+  "Source": "SB2",
+  "multiplier": 3.0,
+  "tome": null
+ },
+ {
+  "Skill": "Whirlwind Spin",
+  "Who": "Dual longswords",
+  "How you get it": "Level 21",
+  "Effect": "330%, hits all around",
+  "Stamina": "35%",
+  "Cooldown": "2 s",
+  "Source": "SB2 (classic value)",
+  "multiplier": 3.3,
+  "tome": null
+ },
+ {
+  "Skill": "Downward Smash",
+  "Who": "Greatsword",
+  "How you get it": "Level 21",
+  "Effect": "275%, ground slam, easy to chain after",
+  "Stamina": "35%",
+  "Cooldown": "2 s",
+  "Source": "SB2",
+  "multiplier": 2.75,
+  "tome": null
+ },
+ {
+  "Skill": "Leaping Slash",
+  "Who": "Katana",
+  "How you get it": "Level 21",
+  "Effect": "330%, leap and cut down, long wind-up",
+  "Stamina": "35%",
+  "Cooldown": "2 s",
+  "Source": "SB2",
+  "multiplier": 3.3,
+  "tome": null
+ },
+ {
+  "Skill": "Piercing Dash",
+  "Who": "Rapier",
+  "How you get it": "Level 21",
+  "Effect": "320%, gap-closing charge that knocks down",
+  "Stamina": "35%",
+  "Cooldown": "2 s",
+  "Source": "SB2",
+  "multiplier": 3.2,
+  "tome": null
+ },
+ {
+  "Skill": "Heal",
+  "Who": "Any",
+  "How you get it": "Level 50",
+  "Effect": "Heals 30% of max health",
+  "Stamina": "40%",
+  "Cooldown": "25 s",
+  "Source": "SB2",
+  "multiplier": null,
+  "tome": null
+ },
+ {
+  "Skill": "Thousand Cuts",
+  "Who": "Dual longswords",
+  "How you get it": "Rare drop, Floor 5",
+  "Effect": "500% over a multi-hit combo",
+  "Stamina": "45%",
+  "Cooldown": "5 s",
+  "Source": "SB2's numbers",
+  "multiplier": 5.0,
+  "tome": "tome_thousand_cuts"
+ },
+ {
+  "Skill": "Rime Lance",
+  "Who": "Any",
+  "How you get it": "Rare drop, Floor 3",
+  "Effect": "200% and freezes a mob 1 s",
+  "Stamina": "40%",
+  "Cooldown": "8 s",
+  "Source": "Ours",
+  "multiplier": 2.0,
+  "tome": "tome_rime_lance"
+ },
+ {
+  "Skill": "Verdant Ward",
+  "Who": "Any",
+  "How you get it": "Rare drop, Floor 8",
+  "Effect": "Allies within 8 m regain +6% stamina a second for 10 s",
+  "Stamina": "45%",
+  "Cooldown": "30 s",
+  "Source": "SB2's numbers, timings ours",
+  "multiplier": null,
+  "tome": "tome_verdant_ward"
+ },
+ {
+  "Skill": "Mending Glow",
+  "Who": "Any",
+  "How you get it": "Rare drop, Floor 8 (Skywing Griffin; Grove Wanderer)",
+  "Effect": "Heals 4% every 0.3 s for 3 s",
+  "Stamina": "50%",
+  "Cooldown": "30 s",
+  "Source": "SB2's numbers, timings ours",
+  "multiplier": null,
+  "tome": "tome_mending_glow"
+ }
+]

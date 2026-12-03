@@ -1,0 +1,1497 @@
+[
+ {
+  "id": "SK_Hero_Wayfarer",
+  "group": "people",
+  "brief": "the hero: base body, skin and eyes (17.1)"
+ },
+ {
+  "id": "SK_Hero_Face_01–04",
+  "group": "people",
+  "brief": "four faces"
+ },
+ {
+  "id": "SK_Hero_Hair_01–08",
+  "group": "people",
+  "brief": "eight hairstyles"
+ },
+ {
+  "id": "SK_Hero_Scarf",
+  "group": "people",
+  "brief": "the two-tone scarf on spring bones"
+ },
+ {
+  "id": "SM_Hero_Sheath_Back",
+  "group": "people",
+  "brief": "back sheath (hilt over the right shoulder)"
+ },
+ {
+  "id": "SM_Hero_Sheath_Hip",
+  "group": "people",
+  "brief": "hip sheath for the second longsword"
+ },
+ {
+  "id": "SK_Creator_Mantle",
+  "group": "people",
+  "brief": "the Creator's long dark coat with gold trim and the Bound Blade's sigil; only on Barcode's character; can be hidden"
+ },
+ {
+  "id": "SM_W_BoundBlade_Edge",
+  "group": "people",
+  "brief": "the gold line of light that sits on whatever sword the Bound Blade looks like"
+ },
+ {
+  "id": "SK_NPC_BrannocAshby",
+  "group": "people",
+  "brief": "Brannoc Ashby, Forge master (Lanternfall): Broad, soot-streaked smith with a braided grey beard and a leather apron"
+ },
+ {
+  "id": "SK_NPC_Wren",
+  "group": "people",
+  "brief": "Wren, Apprentice (Lanternfall): Wiry young apprentice with goggles and burn-marked gloves"
+ },
+ {
+  "id": "SK_NPC_MabelAndPipCoyle",
+  "group": "people",
+  "brief": "Mabel and Pip Coyle, Shopkeepers (Lanternfall): Cheerful round shopkeeper in a flour-dusted apron, and her lanky son who never stops sweeping"
+ },
+ {
+  "id": "SK_NPC_Hesketh",
+  "group": "people",
+  "brief": "Hesketh, Armorer (Lanternfall): Gruff one-eyed armorer with a chainmail scarf"
+ },
+ {
+  "id": "SK_NPC_DameIlsabet",
+  "group": "people",
+  "brief": "Dame Ilsabet, Veteran trader (Lanternfall): Elegant retired knight with silver hair and a cane"
+ },
+ {
+  "id": "SK_NPC_Glint",
+  "group": "people",
+  "brief": "Glint, Crystal trader (Lanternfall): Hooded figure with crystal earrings and quick hands"
+ },
+ {
+  "id": "SK_NPC_GatewardenOro",
+  "group": "people",
+  "brief": "Gatewarden Oro, Keeper of the Spire Gate (Lanternfall): Ancient keeper in a long robe stitched with floor numbers, a lantern on top of his staff"
+ },
+ {
+  "id": "SK_NPC_CaptainRusk",
+  "group": "people",
+  "brief": "Captain Rusk, Trainer (Lanternfall): Scarred veteran with a wooden practice sword"
+ },
+ {
+  "id": "SK_NPC_HeraldVash",
+  "group": "people",
+  "brief": "Herald Vash, Arena herald (Lanternfall): Flamboyant herald with a feathered hat and a brass horn"
+ },
+ {
+  "id": "SK_NPC_Tamsin",
+  "group": "people",
+  "brief": "Tamsin, Innkeeper (Lanternfall): Warm innkeeper with rolled sleeves and a ring of keys"
+ },
+ {
+  "id": "SK_NPC_ForgemotherHale",
+  "group": "people",
+  "brief": "Forgemother Hale, Grand forge master (Anvilreach): Tall forgemistress with copper forearm guards and a hammer on her back"
+ },
+ {
+  "id": "SK_NPC_Ossian",
+  "group": "people",
+  "brief": "Ossian, Crucible keeper (Anvilreach): Quiet alchemist with crystal-lensed spectacles"
+ },
+ {
+  "id": "SK_NPC_Kade",
+  "group": "people",
+  "brief": "Kade, Weaponsmith (Anvilreach): Young weaponsmith with rolled sleeves in front of a wall of blades"
+ },
+ {
+  "id": "SK_NPC_Marrow",
+  "group": "people",
+  "brief": "Marrow, Armorer (Anvilreach): Massive armorer with a shaved head and tattoos of shields"
+ },
+ {
+  "id": "SK_NPC_DuelmasterSera",
+  "group": "people",
+  "brief": "Duelmaster Sera, Duel master (Anvilreach): Lean duelist with twin longswords at her hips"
+ },
+ {
+  "id": "SK_NPC_TheKeeperBelow",
+  "group": "people",
+  "brief": "The Keeper Below, Keeper of the Echo Hall (Anvilreach): Masked figure in grey with a voice like an echo"
+ },
+ {
+  "id": "SK_NPC_Brom",
+  "group": "people",
+  "brief": "Brom, Innkeeper (Anvilreach): Burly innkeeper with a forge burn on his cheek"
+ },
+ {
+  "id": "SK_NPC_GatewardenIlya",
+  "group": "people",
+  "brief": "Gatewarden Ilya, Keeper of the Spire Gate (Anvilreach): Young keeper, Oro's student, eager to help"
+ },
+ {
+  "id": "SK_M_ThicketBoar",
+  "group": "enemies",
+  "name": "Thicket Boar",
+  "floor": 1,
+  "rig": "quadruped",
+  "brief": "Small round boar with a bristly moss-green back and stubby tusks"
+ },
+ {
+  "id": "SK_M_ShoreCrab",
+  "group": "enemies",
+  "name": "Shore Crab",
+  "floor": 1,
+  "rig": "crab/insect",
+  "brief": "Sand-coloured crab with a spiral shell on its back and one big claw"
+ },
+ {
+  "id": "SK_M_GladeWolf",
+  "group": "enemies",
+  "name": "Glade Wolf",
+  "floor": 1,
+  "rig": "quadruped",
+  "brief": "Lean grey wolf with green-tipped fur and amber eyes"
+ },
+ {
+  "id": "SK_M_IronhideBear",
+  "group": "enemies",
+  "name": "Ironhide Bear",
+  "floor": 1,
+  "rig": "quadruped",
+  "brief": "Brown bear with iron-grey plates of hardened hide on its shoulders and red eyes"
+ },
+ {
+  "id": "SK_M_RuinSentry",
+  "group": "enemies",
+  "name": "Ruin Sentry",
+  "floor": 1,
+  "rig": "humanoid",
+  "brief": "Walking suit of mossy stone armor with a tower shield and a short sword"
+ },
+ {
+  "id": "SK_M_BarrowKnight",
+  "group": "enemies",
+  "name": "Barrow Knight",
+  "floor": 1,
+  "rig": "humanoid",
+  "brief": "Tall dark-iron knight with a spear, a tattered green cape and a glowing visor slit"
+ },
+ {
+  "id": "SK_M_AlphaFangmaw",
+  "group": "enemies",
+  "name": "Alpha Fangmaw",
+  "floor": 1,
+  "rig": "quadruped",
+  "brief": "Huge white wolf with a scarred muzzle and a necklace of fang-shaped stones"
+ },
+ {
+  "id": "SK_B_Gorran",
+  "group": "enemies",
+  "name": "Gorran the Bandit King",
+  "floor": 1,
+  "rig": "humanoid",
+  "brief": "Hulking bandit in a patched red tunic with a crown of bent nails, a rusted axe and a round shield"
+ },
+ {
+  "id": "SK_M_RustleafBeetle",
+  "group": "enemies",
+  "name": "Rustleaf Beetle",
+  "floor": 2,
+  "rig": "crab/insect",
+  "brief": "Fist-sized beetle with a shell like a rust-red leaf"
+ },
+ {
+  "id": "SK_M_Gliderleaf",
+  "group": "enemies",
+  "name": "Gliderleaf",
+  "floor": 2,
+  "rig": "flyer",
+  "brief": "Flying-squirrel-like creature with leaf-shaped wing skin"
+ },
+ {
+  "id": "SK_M_ThicketTortoise",
+  "group": "enemies",
+  "name": "Thicket Tortoise",
+  "floor": 2,
+  "rig": "quadruped",
+  "brief": "Tortoise with a shell overgrown with red ferns"
+ },
+ {
+  "id": "SK_M_BarkOgre",
+  "group": "enemies",
+  "name": "Bark Ogre",
+  "floor": 2,
+  "rig": "humanoid",
+  "brief": "Big ogre with bark-like skin, a moss beard and a log club"
+ },
+ {
+  "id": "SK_M_AmberWasp",
+  "group": "enemies",
+  "name": "Amber Wasp",
+  "floor": 2,
+  "rig": "flyer",
+  "brief": "Dog-sized wasp with amber glass wings and an orange-striped body"
+ },
+ {
+  "id": "SK_M_PearlbackSentinel",
+  "group": "enemies",
+  "name": "Pearlback Sentinel",
+  "floor": 2,
+  "rig": "crab/insect",
+  "brief": "Giant clam-shelled guardian on four stone legs, a glowing pearl in its open shell"
+ },
+ {
+  "id": "SK_M_Briarshell",
+  "group": "enemies",
+  "name": "Briarshell",
+  "floor": 2,
+  "rig": "quadruped",
+  "brief": "Huge tortoise whose shell bristles with thorny red briars"
+ },
+ {
+  "id": "SK_B_MotherThistle",
+  "group": "enemies",
+  "name": "Mother Thistle, the Hive Warden",
+  "floor": 2,
+  "rig": "flyer",
+  "brief": "A giant queen bee draped in thistle-down, honey dripping from her armored body"
+ },
+ {
+  "id": "SK_M_RimeWolf",
+  "group": "enemies",
+  "name": "Rime Wolf",
+  "floor": 3,
+  "rig": "quadruped",
+  "brief": "White wolf with frost-crusted fur and icy blue eyes"
+ },
+ {
+  "id": "SK_M_FrostWisp",
+  "group": "enemies",
+  "name": "Frost Wisp",
+  "floor": 3,
+  "rig": "flyer",
+  "brief": "Floating blue flame made of snowflakes, with a faint face"
+ },
+ {
+  "id": "SK_M_GlacierCrab",
+  "group": "enemies",
+  "name": "Glacier Crab",
+  "floor": 3,
+  "rig": "crab/insect",
+  "brief": "Crab with a shell of clear blue ice and frosted claws"
+ },
+ {
+  "id": "SK_M_SnowhideBrute",
+  "group": "enemies",
+  "name": "Snowhide Brute",
+  "floor": 3,
+  "rig": "humanoid",
+  "brief": "Shaggy white brute with an ice-chunk club"
+ },
+ {
+  "id": "SK_M_IceboundSentry",
+  "group": "enemies",
+  "name": "Icebound Sentry",
+  "floor": 3,
+  "rig": "humanoid",
+  "brief": "Knight frozen inside a shell of ice, glaive in hand"
+ },
+ {
+  "id": "SK_M_FrostStalker",
+  "group": "enemies",
+  "name": "Frost Stalker",
+  "floor": 3,
+  "rig": "quadruped",
+  "brief": "Thin white cat that vanishes into snow until 6 m away, with long ice claws"
+ },
+ {
+  "id": "SK_M_Rimehorn",
+  "group": "enemies",
+  "name": "Rimehorn",
+  "floor": 3,
+  "rig": "quadruped",
+  "brief": "Massive ram with spiralling ice horns and a frosted fleece"
+ },
+ {
+  "id": "SK_B_Kyrr",
+  "group": "enemies",
+  "name": "Kyrr, the Rime Sovereign",
+  "floor": 3,
+  "rig": "humanoid",
+  "brief": "Tall regal figure in ice armor with a flowing frost cloak, a crown of icicles and a frozen staff"
+ },
+ {
+  "id": "SK_M_TideCrocodile",
+  "group": "enemies",
+  "name": "Tide Crocodile",
+  "floor": 4,
+  "rig": "quadruped",
+  "brief": "Teal-scaled crocodile with barnacles on its back"
+ },
+ {
+  "id": "SK_M_VineStrangler",
+  "group": "enemies",
+  "name": "Vine Strangler",
+  "floor": 4,
+  "rig": "plant/fungus",
+  "brief": "Walking knot of vines with a flower for a mouth"
+ },
+ {
+  "id": "SK_M_CanopyApe",
+  "group": "enemies",
+  "name": "Canopy Ape",
+  "floor": 4,
+  "rig": "humanoid",
+  "brief": "Long-armed green-furred ape with a mane of leaves"
+ },
+ {
+  "id": "SK_M_RuinCub",
+  "group": "enemies",
+  "name": "Ruin Cub",
+  "floor": 4,
+  "rig": "quadruped",
+  "brief": "Young lion with a stone mane, cracks glowing gold"
+ },
+ {
+  "id": "SK_M_LionGuard",
+  "group": "enemies",
+  "name": "Lion Guard",
+  "floor": 4,
+  "rig": "humanoid",
+  "brief": "Stone-maned lion warrior with a curved blade"
+ },
+ {
+  "id": "SK_M_Rotgrub",
+  "group": "enemies",
+  "name": "The Rotgrub",
+  "floor": 4,
+  "rig": "serpent",
+  "brief": "Giant pale grub covered in mushrooms and glittering blue crystal shards"
+ },
+ {
+  "id": "SK_B_Saberjaw",
+  "group": "enemies",
+  "name": "Saberjaw, the Ruin Lion",
+  "floor": 4,
+  "rig": "quadruped",
+  "brief": "Huge lion with a stone-plated mane, saber fangs and golden eyes"
+ },
+ {
+  "id": "SK_M_DuneJackal",
+  "group": "enemies",
+  "name": "Dune Jackal",
+  "floor": 5,
+  "rig": "quadruped",
+  "brief": "Lean sand-coloured jackal with dark stripes"
+ },
+ {
+  "id": "SK_M_MirageWisp",
+  "group": "enemies",
+  "name": "Mirage Wisp",
+  "floor": 5,
+  "rig": "flyer",
+  "brief": "Shimmering heat-haze spirit shaped like a robed figure"
+ },
+ {
+  "id": "SK_M_SandWyrmling",
+  "group": "enemies",
+  "name": "Sand Wyrmling",
+  "floor": 5,
+  "rig": "serpent",
+  "brief": "Small burrowing sand serpent with a shovel snout"
+ },
+ {
+  "id": "SK_M_CactusBrute",
+  "group": "enemies",
+  "name": "Cactus Brute",
+  "floor": 5,
+  "rig": "plant/fungus",
+  "brief": "Hulking cactus creature with spines and a crown of flowers"
+ },
+ {
+  "id": "SK_M_CentaurLancer",
+  "group": "enemies",
+  "name": "Centaur Lancer",
+  "floor": 5,
+  "rig": "humanoid",
+  "brief": "Desert centaur with a long lance, a turban and bronze armor"
+ },
+ {
+  "id": "SK_M_DuneStinger",
+  "group": "enemies",
+  "name": "Dune Stinger",
+  "floor": 5,
+  "rig": "crab/insect",
+  "brief": "Giant sand-gold scorpion with a glowing poison tail"
+ },
+ {
+  "id": "SK_B_Khaztar",
+  "group": "enemies",
+  "name": "Khaztar, the Dune Centurion",
+  "floor": 5,
+  "rig": "humanoid",
+  "brief": "Towering centaur chieftain in bronze sun armor, with a great lance and a plumed helm"
+ },
+ {
+  "id": "SK_M_Sporeling",
+  "group": "enemies",
+  "name": "Sporeling",
+  "floor": 7,
+  "rig": "plant/fungus",
+  "brief": "Waddling mushroom child with a purple cap"
+ },
+ {
+  "id": "SK_M_GlowcapMoth",
+  "group": "enemies",
+  "name": "Glowcap Moth",
+  "floor": 7,
+  "rig": "flyer",
+  "brief": "Large moth with glowing violet eye-spots on its wings"
+ },
+ {
+  "id": "SK_M_MireToad",
+  "group": "enemies",
+  "name": "Mire Toad",
+  "floor": 7,
+  "rig": "quadruped",
+  "brief": "Fat swamp toad with mossy warts and a long tongue"
+ },
+ {
+  "id": "SK_M_BogLurker",
+  "group": "enemies",
+  "name": "Bog Lurker",
+  "floor": 7,
+  "rig": "serpent",
+  "brief": "Slimy swamp creature with eyes on stalks"
+ },
+ {
+  "id": "SK_M_FungalKnight",
+  "group": "enemies",
+  "name": "Fungal Knight",
+  "floor": 7,
+  "rig": "humanoid",
+  "brief": "Armor overgrown with mushrooms, a mace, glowing gills under the helm"
+ },
+ {
+  "id": "SK_M_BogToadKing",
+  "group": "enemies",
+  "name": "Bog Toad King",
+  "floor": 7,
+  "rig": "quadruped",
+  "brief": "Gigantic toad with a crown of lily pads and a jewelled belly"
+ },
+ {
+  "id": "SK_B_Sporegut",
+  "group": "enemies",
+  "name": "Sporegut, the Toadstool Colossus",
+  "floor": 7,
+  "rig": "plant/fungus",
+  "brief": "Colossal walking toadstool with a gaping belly mouth and drifting spore clouds"
+ },
+ {
+  "id": "SK_M_PetalSprite",
+  "group": "enemies",
+  "name": "Petal Sprite",
+  "floor": 8,
+  "rig": "flyer",
+  "brief": "Tiny winged sprite wrapped in pink petals"
+ },
+ {
+  "id": "SK_M_BrambleBoar",
+  "group": "enemies",
+  "name": "Bramble Boar",
+  "floor": 8,
+  "rig": "quadruped",
+  "brief": "Boar with a back of flowering brambles"
+ },
+ {
+  "id": "SK_M_GroveWanderer",
+  "group": "enemies",
+  "name": "Grove Wanderer",
+  "floor": 8,
+  "rig": "humanoid",
+  "brief": "Robed tree-spirit pilgrim with a lantern staff"
+ },
+ {
+  "id": "SK_M_FeatherlessGriffin",
+  "group": "enemies",
+  "name": "Featherless Griffin",
+  "floor": 8,
+  "rig": "quadruped",
+  "brief": "Young griffin with patchy down and no flight feathers yet"
+ },
+ {
+  "id": "SK_M_BriarGolem",
+  "group": "enemies",
+  "name": "Briar Golem",
+  "floor": 8,
+  "rig": "humanoid",
+  "brief": "Golem of stone and thorny vines with flowers growing from its cracks"
+ },
+ {
+  "id": "SK_M_SkywingGriffin",
+  "group": "enemies",
+  "name": "Skywing Griffin",
+  "floor": 8,
+  "rig": "flyer",
+  "brief": "Majestic white griffin with gold-tipped wings"
+ },
+ {
+  "id": "SK_B_OldThornback",
+  "group": "enemies",
+  "name": "Old Thornback, the Grove Titan",
+  "floor": 8,
+  "rig": "plant/fungus",
+  "brief": "Giant ancient tree-titan with a thorny back and blossoms in its branches"
+ },
+ {
+  "id": "SK_M_AshImp",
+  "group": "enemies",
+  "name": "Ash Imp",
+  "floor": 9,
+  "rig": "humanoid",
+  "brief": "Small ash-grey imp with ember eyes and a burning stick"
+ },
+ {
+  "id": "SK_M_EmberHound",
+  "group": "enemies",
+  "name": "Ember Hound",
+  "floor": 9,
+  "rig": "quadruped",
+  "brief": "Hound with cracked obsidian skin glowing with lava"
+ },
+ {
+  "id": "SK_M_LavaCrawler",
+  "group": "enemies",
+  "name": "Lava Crawler",
+  "floor": 9,
+  "rig": "quadruped",
+  "brief": "Turtle-like crawler with a molten shell"
+ },
+ {
+  "id": "SK_M_FallenChorister",
+  "group": "enemies",
+  "name": "Fallen Chorister",
+  "floor": 9,
+  "rig": "flyer",
+  "brief": "Hovering hooded wraith in tattered choir robes, mouth open in song"
+ },
+ {
+  "id": "SK_M_BellGargoyle",
+  "group": "enemies",
+  "name": "Bell Gargoyle",
+  "floor": 9,
+  "rig": "flyer",
+  "brief": "Stone gargoyle with a small bronze bell hanging from its neck"
+ },
+ {
+  "id": "SK_M_CinderHound",
+  "group": "enemies",
+  "name": "Cinder Hound",
+  "floor": 9,
+  "rig": "quadruped",
+  "brief": "Massive three-eyed hound wreathed in fire"
+ },
+ {
+  "id": "SK_M_ChoirWraith",
+  "group": "enemies",
+  "name": "The Choir Wraith",
+  "floor": 9,
+  "rig": "flyer",
+  "brief": "Tall wraith with many faces in its robe and a conductor's baton"
+ },
+ {
+  "id": "SK_B_AshenAbbot",
+  "group": "enemies",
+  "name": "The Ashen Abbot",
+  "floor": 9,
+  "rig": "humanoid",
+  "brief": "Giant robed abbot of ash and cinders, swinging a censer of fire, a cracked halo above him"
+ },
+ {
+  "id": "SK_M_CryptBat",
+  "group": "enemies",
+  "name": "Crypt Bat",
+  "floor": 10,
+  "rig": "flyer",
+  "brief": "Swarm of dark bats with glowing blue eyes"
+ },
+ {
+  "id": "SK_M_BellRinger",
+  "group": "enemies",
+  "name": "Bell Ringer",
+  "floor": 10,
+  "rig": "humanoid",
+  "brief": "Hunched ghoul in a bell-ringer's hood with a hand bell and a hook"
+ },
+ {
+  "id": "SK_M_LamplighterWraith",
+  "group": "enemies",
+  "name": "Lamplighter Wraith",
+  "floor": 10,
+  "rig": "flyer",
+  "brief": "Thin wraith with a long snuffer pole and a soul lantern"
+ },
+ {
+  "id": "SK_M_DuskKnight",
+  "group": "enemies",
+  "name": "Dusk Knight",
+  "floor": 10,
+  "rig": "humanoid",
+  "brief": "Black-armored knight with a dusk-blue cape and a greatsword"
+ },
+ {
+  "id": "SK_M_UndyingServant",
+  "group": "enemies",
+  "name": "Undying Servant",
+  "floor": 10,
+  "rig": "humanoid",
+  "brief": "Chained undead servant in tattered livery, chains as weapons"
+ },
+ {
+  "id": "SK_B_Bellwarden",
+  "group": "enemies",
+  "name": "The Bellwarden",
+  "floor": 10,
+  "rig": "humanoid",
+  "brief": "Huge armored jailer with a giant bell for a helm and chains for arms"
+ },
+ {
+  "id": "KIT_F1_GrassAndDirtGround",
+  "group": "kits",
+  "where": 1,
+  "brief": "grass and dirt ground"
+ },
+ {
+  "id": "KIT_F1_BeachSandAndTideRocks",
+  "group": "kits",
+  "where": 1,
+  "brief": "beach sand and tide rocks"
+ },
+ {
+  "id": "KIT_F1_BirchOakAndPineTrees",
+  "group": "kits",
+  "where": 1,
+  "brief": "birch, oak and pine trees"
+ },
+ {
+  "id": "KIT_F1_BushesAndFerns",
+  "group": "kits",
+  "where": 1,
+  "brief": "bushes and ferns"
+ },
+ {
+  "id": "KIT_F1_StandingStones",
+  "group": "kits",
+  "where": 1,
+  "brief": "standing stones"
+ },
+ {
+  "id": "KIT_F1_RuinedWall",
+  "group": "kits",
+  "where": 1,
+  "brief": "ruined wall: straight, corner, broken and stair pieces"
+ },
+ {
+  "id": "KIT_F1_MazeWallFloorArchAndDeadEndPieces",
+  "group": "kits",
+  "where": 1,
+  "brief": "maze wall, floor, arch and dead-end pieces"
+ },
+ {
+  "id": "KIT_F1_HallThroneBannersBraziersAndPillars",
+  "group": "kits",
+  "where": 1,
+  "brief": "hall throne, banners, braziers and pillars"
+ },
+ {
+  "id": "KIT_F1_IsletRocks",
+  "group": "kits",
+  "where": 1,
+  "brief": "islet rocks"
+ },
+ {
+  "id": "KIT_F1_SpireGateRing",
+  "group": "kits",
+  "where": 1,
+  "brief": "Spire Gate ring (Floor 1 style)"
+ },
+ {
+  "id": "KIT_F2_RedLeafLitterAndMossGround",
+  "group": "kits",
+  "where": 2,
+  "brief": "red leaf-litter and moss ground"
+ },
+ {
+  "id": "KIT_F2_MapleAndAshTreesInRedAndGold",
+  "group": "kits",
+  "where": 2,
+  "brief": "maple and ash trees in red and gold"
+ },
+ {
+  "id": "KIT_F2_TallCliffFaces",
+  "group": "kits",
+  "where": 2,
+  "brief": "tall cliff faces: straight, corner, overhang"
+ },
+ {
+  "id": "KIT_F2_RuinedArchesAndColumns",
+  "group": "kits",
+  "where": 2,
+  "brief": "ruined arches and columns"
+ },
+ {
+  "id": "KIT_F2_WaterfallAndGrottoRockWithStalactites",
+  "group": "kits",
+  "where": 2,
+  "brief": "waterfall and grotto rock with stalactites"
+ },
+ {
+  "id": "KIT_F2_TowerWallsStairsLandingsAndWhiteFlameTorches",
+  "group": "kits",
+  "where": 2,
+  "brief": "tower walls, stairs, landings and white-flame torches"
+ },
+ {
+  "id": "KIT_F2_HoneycombWallsAndWaspNests",
+  "group": "kits",
+  "where": 2,
+  "brief": "honeycomb walls and wasp nests"
+ },
+ {
+  "id": "KIT_F2_GiantShellsAndPearlPool",
+  "group": "kits",
+  "where": 2,
+  "brief": "giant shells and pearl pool"
+ },
+ {
+  "id": "KIT_F2_SpireGateRing",
+  "group": "kits",
+  "where": 2,
+  "brief": "Spire Gate ring (Floor 2 style)"
+ },
+ {
+  "id": "KIT_F3_FreshSnowPackedSnowAndIceGround",
+  "group": "kits",
+  "where": 3,
+  "brief": "fresh snow, packed snow and ice ground"
+ },
+ {
+  "id": "KIT_F3_SnowLadenPines",
+  "group": "kits",
+  "where": 3,
+  "brief": "snow-laden pines"
+ },
+ {
+  "id": "KIT_F3_IceCliffs",
+  "group": "kits",
+  "where": 3,
+  "brief": "ice cliffs"
+ },
+ {
+  "id": "KIT_F3_FrozenLakeSheetWithCracks",
+  "group": "kits",
+  "where": 3,
+  "brief": "frozen lake sheet with cracks"
+ },
+ {
+  "id": "KIT_F3_CrevasseWalls",
+  "group": "kits",
+  "where": 3,
+  "brief": "crevasse walls"
+ },
+ {
+  "id": "KIT_F3_BreakableIceBridgeSegments",
+  "group": "kits",
+  "where": 3,
+  "brief": "breakable ice bridge segments"
+ },
+ {
+  "id": "KIT_F3_KeepWallsGatesAndTowersInBlueStone",
+  "group": "kits",
+  "where": 3,
+  "brief": "keep walls, gates and towers in blue stone"
+ },
+ {
+  "id": "KIT_F3_IceThroneDais",
+  "group": "kits",
+  "where": 3,
+  "brief": "ice throne dais"
+ },
+ {
+  "id": "KIT_F3_IciclesAndSnowDrifts",
+  "group": "kits",
+  "where": 3,
+  "brief": "icicles and snow drifts"
+ },
+ {
+  "id": "KIT_F3_SpireGateRing",
+  "group": "kits",
+  "where": 3,
+  "brief": "Spire Gate ring (Floor 3 style)"
+ },
+ {
+  "id": "KIT_F4_BeachSandAndPalms",
+  "group": "kits",
+  "where": 4,
+  "brief": "beach sand and palms"
+ },
+ {
+  "id": "KIT_F4_JungleFloorWithRootsFernsAndGiantLeaves",
+  "group": "kits",
+  "where": 4,
+  "brief": "jungle floor with roots, ferns and giant leaves"
+ },
+ {
+  "id": "KIT_F4_KapokAndBanyanTrees",
+  "group": "kits",
+  "where": 4,
+  "brief": "kapok and banyan trees"
+ },
+ {
+  "id": "KIT_F4_HangingVines",
+  "group": "kits",
+  "where": 4,
+  "brief": "hanging vines"
+ },
+ {
+  "id": "KIT_F4_MossyTempleStones",
+  "group": "kits",
+  "where": 4,
+  "brief": "mossy temple stones"
+ },
+ {
+  "id": "KIT_F4_GuardhouseWalls",
+  "group": "kits",
+  "where": 4,
+  "brief": "guardhouse walls"
+ },
+ {
+  "id": "KIT_F4_LogBridge",
+  "group": "kits",
+  "where": 4,
+  "brief": "log bridge"
+ },
+ {
+  "id": "KIT_F4_CatacombLedgesWallsAndBoneNiches",
+  "group": "kits",
+  "where": 4,
+  "brief": "catacomb ledges, walls and bone niches"
+ },
+ {
+  "id": "KIT_F4_LionStatues",
+  "group": "kits",
+  "where": 4,
+  "brief": "lion statues"
+ },
+ {
+  "id": "KIT_F4_ThroneRoomWithASunDisc",
+  "group": "kits",
+  "where": 4,
+  "brief": "throne room with a sun disc"
+ },
+ {
+  "id": "KIT_F4_SpireGateRing",
+  "group": "kits",
+  "where": 4,
+  "brief": "Spire Gate ring (Floor 4 style)"
+ },
+ {
+  "id": "KIT_F5_RippledDuneSand",
+  "group": "kits",
+  "where": 5,
+  "brief": "rippled dune sand"
+ },
+ {
+  "id": "KIT_F5_LayeredRedSandstoneCanyonCliffs",
+  "group": "kits",
+  "where": 5,
+  "brief": "layered red sandstone canyon cliffs"
+ },
+ {
+  "id": "KIT_F5_OasisWaterPalmsAndReeds",
+  "group": "kits",
+  "where": 5,
+  "brief": "oasis water, palms and reeds"
+ },
+ {
+  "id": "KIT_F5_RuinedDesertColumnsAndArches",
+  "group": "kits",
+  "where": 5,
+  "brief": "ruined desert columns and arches"
+ },
+ {
+  "id": "KIT_F5_CaveWallsWithGlowingCrystals",
+  "group": "kits",
+  "where": 5,
+  "brief": "cave walls with glowing crystals"
+ },
+ {
+  "id": "KIT_F5_CentaurTentsAndBanners",
+  "group": "kits",
+  "where": 5,
+  "brief": "centaur tents and banners"
+ },
+ {
+  "id": "KIT_F5_SandcastlePalaceWallsTowersGatesPressurePlatesAndStatues",
+  "group": "kits",
+  "where": 5,
+  "brief": "sandcastle palace walls, towers, gates, pressure plates and statues"
+ },
+ {
+  "id": "KIT_F5_ThroneOfSand",
+  "group": "kits",
+  "where": 5,
+  "brief": "throne of sand"
+ },
+ {
+  "id": "KIT_F5_SpireGateRing",
+  "group": "kits",
+  "where": 5,
+  "brief": "Spire Gate ring (Floor 5 style)"
+ },
+ {
+  "id": "KIT_F7_MudMossAndShallowWaterGround",
+  "group": "kits",
+  "where": 7,
+  "brief": "mud, moss and shallow-water ground"
+ },
+ {
+  "id": "KIT_F7_GiantGlowingPurpleMushrooms",
+  "group": "kits",
+  "where": 7,
+  "brief": "giant glowing purple mushrooms"
+ },
+ {
+  "id": "KIT_F7_GlowingSafeStones",
+  "group": "kits",
+  "where": 7,
+  "brief": "glowing safe stones"
+ },
+ {
+  "id": "KIT_F7_DeadTreesWithHangingMoss",
+  "group": "kits",
+  "where": 7,
+  "brief": "dead trees with hanging moss"
+ },
+ {
+  "id": "KIT_F7_OvergrownKeepRuins",
+  "group": "kits",
+  "where": 7,
+  "brief": "overgrown keep ruins"
+ },
+ {
+  "id": "KIT_F7_SporeCavernWalls",
+  "group": "kits",
+  "where": 7,
+  "brief": "spore cavern walls"
+ },
+ {
+  "id": "KIT_F7_GiantGillHollow",
+  "group": "kits",
+  "where": 7,
+  "brief": "giant gill hollow"
+ },
+ {
+  "id": "KIT_F7_LilyPadsAndTheLilyThrone",
+  "group": "kits",
+  "where": 7,
+  "brief": "lily pads and the lily throne"
+ },
+ {
+  "id": "KIT_F7_SpireGateRing",
+  "group": "kits",
+  "where": 7,
+  "brief": "Spire Gate ring (Floor 7 style)"
+ },
+ {
+  "id": "KIT_F8_FloweringMeadowGroundInPinkWhiteAndGold",
+  "group": "kits",
+  "where": 8,
+  "brief": "flowering meadow ground in pink, white and gold"
+ },
+ {
+  "id": "KIT_F8_BlossomTrees",
+  "group": "kits",
+  "where": 8,
+  "brief": "blossom trees"
+ },
+ {
+  "id": "KIT_F8_TerracedCliffsAndLedges",
+  "group": "kits",
+  "where": 8,
+  "brief": "terraced cliffs and ledges"
+ },
+ {
+  "id": "KIT_F8_UpdraftVentsWithSwirlingPetals",
+  "group": "kits",
+  "where": 8,
+  "brief": "updraft vents with swirling petals"
+ },
+ {
+  "id": "KIT_F8_RuinedAmphitheatreTiersAndArches",
+  "group": "kits",
+  "where": 8,
+  "brief": "ruined amphitheatre tiers and arches"
+ },
+ {
+  "id": "KIT_F8_GiantRoots",
+  "group": "kits",
+  "where": 8,
+  "brief": "giant roots"
+ },
+ {
+  "id": "KIT_F8_GriffinNest",
+  "group": "kits",
+  "where": 8,
+  "brief": "griffin nest"
+ },
+ {
+  "id": "KIT_F8_BriarWalls",
+  "group": "kits",
+  "where": 8,
+  "brief": "briar walls"
+ },
+ {
+  "id": "KIT_F8_WaysideShrines",
+  "group": "kits",
+  "where": 8,
+  "brief": "wayside shrines"
+ },
+ {
+  "id": "KIT_F8_SpireGateRing",
+  "group": "kits",
+  "where": 8,
+  "brief": "Spire Gate ring (Floor 8 style)"
+ },
+ {
+  "id": "KIT_F9_AshGroundAndObsidian",
+  "group": "kits",
+  "where": 9,
+  "brief": "ash ground and obsidian"
+ },
+ {
+  "id": "KIT_F9_LavaRivers",
+  "group": "kits",
+  "where": 9,
+  "brief": "lava rivers"
+ },
+ {
+  "id": "KIT_F9_CharredTrees",
+  "group": "kits",
+  "where": 9,
+  "brief": "charred trees"
+ },
+ {
+  "id": "KIT_F9_RuinedChurchWithPewsAndBrokenWindows",
+  "group": "kits",
+  "where": 9,
+  "brief": "ruined church with pews and broken windows"
+ },
+ {
+  "id": "KIT_F9_BlackRockMountainCliffs",
+  "group": "kits",
+  "where": 9,
+  "brief": "black-rock mountain cliffs"
+ },
+ {
+  "id": "KIT_F9_SummitRocks",
+  "group": "kits",
+  "where": 9,
+  "brief": "summit rocks"
+ },
+ {
+  "id": "KIT_F9_AbyssStoneBridgesWithChains",
+  "group": "kits",
+  "where": 9,
+  "brief": "abyss stone bridges with chains"
+ },
+ {
+  "id": "KIT_F9_CathedralNaveButtressesRoseWindowFrameAndThreeBells",
+  "group": "kits",
+  "where": 9,
+  "brief": "cathedral nave, buttresses, rose-window frame and three bells"
+ },
+ {
+  "id": "KIT_F9_AshAltar",
+  "group": "kits",
+  "where": 9,
+  "brief": "ash altar"
+ },
+ {
+  "id": "KIT_F9_SpireGateRing",
+  "group": "kits",
+  "where": 9,
+  "brief": "Spire Gate ring (Floor 9 style)"
+ },
+ {
+  "id": "KIT_F10_DarkBlueGreyGothicStone",
+  "group": "kits",
+  "where": 10,
+  "brief": "dark blue-grey gothic stone"
+ },
+ {
+  "id": "KIT_F10_GraveyardHeadstonesIronFencesAndDeadTrees",
+  "group": "kits",
+  "where": 10,
+  "brief": "graveyard headstones, iron fences and dead trees"
+ },
+ {
+  "id": "KIT_F10_BaileyWallsTowersAndPortcullis",
+  "group": "kits",
+  "where": 10,
+  "brief": "bailey walls, towers and portcullis"
+ },
+ {
+  "id": "KIT_F10_HallsWithColumnsChandeliersAndStandingLampsThatCanBeLitOrUnlit",
+  "group": "kits",
+  "where": 10,
+  "brief": "halls with columns, chandeliers and standing lamps that can be lit or unlit"
+ },
+ {
+  "id": "KIT_F10_BellTowerRopesAndBells",
+  "group": "kits",
+  "where": 10,
+  "brief": "bell tower ropes and bells"
+ },
+ {
+  "id": "KIT_F10_SpiralStairSegments",
+  "group": "kits",
+  "where": 10,
+  "brief": "spiral stair segments"
+ },
+ {
+  "id": "KIT_F10_TheHallWithItsGiantBell",
+  "group": "kits",
+  "where": 10,
+  "brief": "the hall with its giant bell"
+ },
+ {
+  "id": "KIT_F10_StainedGlassFrames",
+  "group": "kits",
+  "where": 10,
+  "brief": "stained-glass frames"
+ },
+ {
+  "id": "KIT_F10_SpireGateRing",
+  "group": "kits",
+  "where": 10,
+  "brief": "Spire Gate ring (Floor 10 style)"
+ },
+ {
+  "id": "KIT_Lanternfall_TimberAndPlasterHousesWithLitWindows",
+  "group": "kits",
+  "where": "Lanternfall",
+  "brief": "timber-and-plaster houses with lit windows"
+ },
+ {
+  "id": "KIT_Lanternfall_MarketStalls",
+  "group": "kits",
+  "where": "Lanternfall",
+  "brief": "market stalls"
+ },
+ {
+  "id": "KIT_Lanternfall_NoviceOutfitterJourneymanArmoryAndVeteranArsenalBuildings",
+  "group": "kits",
+  "where": "Lanternfall",
+  "brief": "Novice Outfitter, Journeyman Armory and Veteran Arsenal buildings"
+ },
+ {
+  "id": "KIT_Lanternfall_ForgeDistrict",
+  "group": "kits",
+  "where": "Lanternfall",
+  "brief": "forge district: dismantle bench, upgrade anvil, scroll lectern, quench pool, gear rack, chimney"
+ },
+ {
+  "id": "KIT_Lanternfall_SpireGatePlazaAndItsRing",
+  "group": "kits",
+  "where": "Lanternfall",
+  "brief": "Spire Gate plaza and its ring"
+ },
+ {
+  "id": "KIT_Lanternfall_TrainingYardDummies",
+  "group": "kits",
+  "where": "Lanternfall",
+  "brief": "training yard dummies (static, moving boar dummy, swinging log)"
+ },
+ {
+  "id": "KIT_Lanternfall_AshringArenaGateAndWalls",
+  "group": "kits",
+  "where": "Lanternfall",
+  "brief": "Ashring Arena gate and walls"
+ },
+ {
+  "id": "KIT_Lanternfall_LanternInnWithItsHearthAndPartyBoard",
+  "group": "kits",
+  "where": "Lanternfall",
+  "brief": "Lantern Inn with its hearth and party board"
+ },
+ {
+  "id": "KIT_Lanternfall_LanternAlleyWithCrystalStall",
+  "group": "kits",
+  "where": "Lanternfall",
+  "brief": "lantern alley with crystal stall"
+ },
+ {
+  "id": "KIT_Lanternfall_LanternsOnPolesEverywhere",
+  "group": "kits",
+  "where": "Lanternfall",
+  "brief": "lanterns on poles everywhere"
+ },
+ {
+  "id": "KIT_Anvilreach_StoneForgeCityBuildingsBuiltIntoTheSpireWall",
+  "group": "kits",
+  "where": "Anvilreach",
+  "brief": "stone forge-city buildings built into the Spire wall"
+ },
+ {
+  "id": "KIT_Anvilreach_WeaponHallAndArmorHall",
+  "group": "kits",
+  "where": "Anvilreach",
+  "brief": "Weapon Hall and Armor Hall"
+ },
+ {
+  "id": "KIT_Anvilreach_GrandForgeWithTheCrystalCrucibleAndCatalystBench",
+  "group": "kits",
+  "where": "Anvilreach",
+  "brief": "Grand Forge with the Crystal Crucible and catalyst bench"
+ },
+ {
+  "id": "KIT_Anvilreach_DuelRingSeats",
+  "group": "kits",
+  "where": "Anvilreach",
+  "brief": "duel ring seats"
+ },
+ {
+  "id": "KIT_Anvilreach_StatueOfTheFirstClimberHoldingTheBoundBlade",
+  "group": "kits",
+  "where": "Anvilreach",
+  "brief": "statue of the first climber holding the Bound Blade"
+ },
+ {
+  "id": "KIT_Anvilreach_UndercroftStairsCarvedWallsAndTheEchoHall",
+  "group": "kits",
+  "where": "Anvilreach",
+  "brief": "undercroft stairs, carved walls and the Echo Hall"
+ },
+ {
+  "id": "KIT_Anvilreach_AnvilInn",
+  "group": "kits",
+  "where": "Anvilreach",
+  "brief": "Anvil Inn"
+ },
+ {
+  "id": "KIT_Anvilreach_ChimneyRow",
+  "group": "kits",
+  "where": "Anvilreach",
+  "brief": "chimney row"
+ },
+ {
+  "id": "KIT_Anvilreach_LookoutBalcony",
+  "group": "kits",
+  "where": "Anvilreach",
+  "brief": "lookout balcony"
+ },
+ {
+  "id": "KIT_Anvilreach_SpireGatePlaza",
+  "group": "kits",
+  "where": "Anvilreach",
+  "brief": "Spire Gate plaza (Anvilreach style)"
+ },
+ {
+  "id": "SM_Chest_Wood",
+  "group": "world",
+  "brief": "wood chest and its broken version"
+ },
+ {
+  "id": "SM_Chest_Iron",
+  "group": "world",
+  "brief": "iron chest and its broken version"
+ },
+ {
+  "id": "SM_Chest_Gold",
+  "group": "world",
+  "brief": "gold chest and its broken version"
+ },
+ {
+  "id": "SM_Pickup_Gild",
+  "group": "world",
+  "brief": "a small pile of Gild coins"
+ },
+ {
+  "id": "SM_Dummy_Training",
+  "group": "world",
+  "brief": "damage dummy with a live damage-per-second board"
+ },
+ {
+  "id": "FX_HitSparks",
+  "group": "effects",
+  "brief": "hit sparks: one per weapon class"
+ },
+ {
+  "id": "FX_CritBurst",
+  "group": "effects",
+  "brief": "crit burst: gold flash and bigger number"
+ },
+ {
+  "id": "FX_LootBeams",
+  "group": "effects",
+  "brief": "loot beams: one per tier, five colours"
+ },
+ {
+  "id": "FX_LevelUp",
+  "group": "effects",
+  "brief": "level up: rising ring of light"
+ },
+ {
+  "id": "FX_SkillEffects",
+  "group": "effects",
+  "brief": "skill effects: one per skill, eleven in all"
+ },
+ {
+  "id": "FX_UpgradeSuccess",
+  "group": "effects",
+  "brief": "upgrade success: sparks and a glow on the anvil"
+ },
+ {
+  "id": "FX_UpgradeFail",
+  "group": "effects",
+  "brief": "upgrade fail: a crack and a puff of smoke"
+ },
+ {
+  "id": "FX_ScrollBurn",
+  "group": "effects",
+  "brief": "scroll burn: the scroll curls into ember"
+ },
+ {
+  "id": "FX_SpireGate",
+  "group": "effects",
+  "brief": "Spire Gate: the ring humming open and the travel flash"
+ },
+ {
+  "id": "FX_ChestBreak",
+  "group": "effects",
+  "brief": "chest break: one per tier"
+ },
+ {
+  "id": "FX_BossPhaseChange",
+  "group": "effects",
+  "brief": "boss phase change: one per boss"
+ },
+ {
+  "id": "FX_RelicAwakening",
+  "group": "effects",
+  "brief": "relic awakening: one per mythic, each different"
+ },
+ {
+  "id": "FX_BoundBladeShapeshift",
+  "group": "effects",
+  "brief": "Bound Blade shapeshift: the gold edge flares while the shape changes"
+ },
+ {
+  "id": "FX_DeathAndRespawn",
+  "group": "effects",
+  "brief": "death and respawn: fade out, gate flash in"
+ },
+ {
+  "id": "FX_BlockHit",
+  "group": "effects",
+  "brief": "block hit: a spark on the guard"
+ },
+ {
+  "id": "FX_RollDust",
+  "group": "effects",
+  "brief": "roll dust: by ground type"
+ },
+ {
+  "id": "FX_FootstepPuffs",
+  "group": "effects",
+  "brief": "footstep puffs: snow, sand, water, ash"
+ },
+ {
+  "id": "FX_WeatherAndAir",
+  "group": "effects",
+  "brief": "weather and air: falling leaves, snow, spores, petals, ash, embers"
+ },
+ {
+  "id": "FX_MobTelegraphs",
+  "group": "effects",
+  "brief": "mob telegraphs: the glint or glow on every wind-up"
+ },
+ {
+  "id": "FX_GroundTelegraphs",
+  "group": "effects",
+  "brief": "ground telegraphs: circles, lines and rings for boss attacks"
+ },
+ {
+  "id": "FX_AdminBadge",
+  "group": "effects",
+  "brief": "admin badge: the gold Creator badge and title glow"
+ },
+ {
+  "id": "T_UI_SwordboundLogo",
+  "group": "interface",
+  "brief": "Swordbound logo"
+ },
+ {
+  "id": "T_UI_TitleScreenArt",
+  "group": "interface",
+  "brief": "title screen art (the Spire at dusk)"
+ },
+ {
+  "id": "T_UI_IconsForEveryItem",
+  "group": "interface",
+  "brief": "icons for every item (Appendix I)"
+ },
+ {
+  "id": "T_UI_SkillIcons",
+  "group": "interface",
+  "brief": "skill icons (11)"
+ },
+ {
+  "id": "T_UI_TierFrames",
+  "group": "interface",
+  "brief": "tier frames (5)"
+ },
+ {
+  "id": "T_UI_HUDBarsBadgeAndButtons",
+  "group": "interface",
+  "brief": "HUD bars, badge and buttons"
+ },
+ {
+  "id": "T_UI_TouchControls",
+  "group": "interface",
+  "brief": "touch controls"
+ },
+ {
+  "id": "T_UI_SpireGateFloorMap",
+  "group": "interface",
+  "brief": "Spire Gate floor map (the Spire drawn as a menu)"
+ },
+ {
+  "id": "T_UI_FloorMapsAndTownMaps",
+  "group": "interface",
+  "brief": "floor maps (10) and town maps (2)"
+ },
+ {
+  "id": "T_UI_ForgeScreenPieces",
+  "group": "interface",
+  "brief": "forge screen pieces"
+ },
+ {
+  "id": "T_UI_AdminMenuPanelTabsAndToggles",
+  "group": "interface",
+  "brief": "admin menu panel, tabs and toggles"
+ },
+ {
+  "id": "T_UI_CursorAndLoadingArt",
+  "group": "interface",
+  "brief": "cursor and loading art"
+ },
+ {
+  "id": "T_UI_AppIcon",
+  "group": "interface",
+  "brief": "app icon"
+ }
+]

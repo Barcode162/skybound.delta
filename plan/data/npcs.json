@@ -1,0 +1,397 @@
+[
+ {
+  "id": "npc_brannoc_ashby",
+  "name": "Brannoc Ashby",
+  "role": "Forge master",
+  "town": "Lanternfall",
+  "where": "Forge District",
+  "does": "Upgrades gear and explains the odds",
+  "look": "Broad, soot-streaked smith with a braided grey beard and a leather apron",
+  "lines": [
+   "Steel remembers every strike. Bring me a crystal that matches the blade.",
+   "The first touch of the hammer never fails. After that, the odds get honest.",
+   "A scroll saves your blade from a bad strike. Lose the strike, lose the scroll. Win it, keep it.",
+   "Some steel only listens at midnight.",
+   "(seeing +10 or more) Now that is a blade that has been argued with."
+  ],
+  "model": "SK_NPC_BrannocAshby",
+  "clips": [
+   "idle",
+   "talk",
+   "wave",
+   "hammer_strike",
+   "inspect_blade"
+  ]
+ },
+ {
+  "id": "npc_wren",
+  "name": "Wren",
+  "role": "Apprentice",
+  "town": "Lanternfall",
+  "where": "Forge District",
+  "does": "Dismantles gear into crystals",
+  "look": "Wiry young apprentice with goggles and burn-marked gloves",
+  "lines": [
+   "Scrap it? I'll find the crystal inside.",
+   "Every piece gives one crystal, the same colour as the piece. Rules of the forge.",
+   "Cheap swords from the Outfitter make cheap crystals. Brannoc pretends he didn't teach me that.",
+   "Careful, that one's still warm."
+  ],
+  "model": "SK_NPC_Wren",
+  "clips": [
+   "idle",
+   "talk",
+   "wave",
+   "tinker",
+   "pry_crystal"
+  ]
+ },
+ {
+  "id": "npc_mabel_and_pip_coyle",
+  "name": "Mabel and Pip Coyle",
+  "role": "Shopkeepers",
+  "town": "Lanternfall",
+  "where": "Novice Outfitter",
+  "does": "Starter weapons and armor, Lv 1–12",
+  "look": "Cheerful round shopkeeper in a flour-dusted apron, and her lanky son who never stops sweeping",
+  "lines": [
+   "First blade's on the wall, love. Mind the boars.",
+   "Swords for every hand: long, great, curved or thin. Pick what feels like yours.",
+   "(Pip) Two longswords at once? Mum says that's how you lose a thumb. I say it looks brilliant.",
+   "(seeing Rare or better) Oh, you've outgrown my wall. Come back and tell us stories."
+  ],
+  "model": "SK_NPC_MabelAndPipCoyle",
+  "clips": [
+   "idle",
+   "talk",
+   "wave",
+   "wipe_counter",
+   "sweep"
+  ]
+ },
+ {
+  "id": "npc_hesketh",
+  "name": "Hesketh",
+  "role": "Armorer",
+  "town": "Lanternfall",
+  "where": "Journeyman Armory",
+  "does": "Lv 12–22 gear and shields",
+  "look": "Gruff one-eyed armorer with a chainmail scarf",
+  "lines": [
+   "Floor 2 bites. Buy the coat.",
+   "Armor won't stop a hit. It just gives you more to lose before you drop.",
+   "A buckler with a bit of regen on it? That's how you outlast a wasp nest.",
+   "(seeing Rare or better) Hm. Somebody's been farming. Good."
+  ],
+  "model": "SK_NPC_Hesketh",
+  "clips": [
+   "idle",
+   "talk",
+   "wave",
+   "polish",
+   "fit_strap"
+  ]
+ },
+ {
+  "id": "npc_dame_ilsabet",
+  "name": "Dame Ilsabet",
+  "role": "Veteran trader",
+  "town": "Lanternfall",
+  "where": "Veteran Arsenal",
+  "does": "Lv 35–45 gear",
+  "look": "Elegant retired knight with silver hair and a cane",
+  "lines": [
+   "Come back when the ice king knows your name.",
+   "Shop steel is honest steel. The great blades you'll have to take from someone who won't give them up.",
+   "One in a thousand, they say, for a legendary. I say one in a thousand kills you didn't give up on.",
+   "(seeing a Legendary) Now there is a story. Sit down and tell it properly."
+  ],
+  "model": "SK_NPC_DameIlsabet",
+  "clips": [
+   "idle",
+   "talk",
+   "wave",
+   "cane_lean",
+   "appraise"
+  ]
+ },
+ {
+  "id": "npc_glint",
+  "name": "Glint",
+  "role": "Crystal trader",
+  "town": "Lanternfall",
+  "where": "Lantern Alley",
+  "does": "Sells common crystals",
+  "look": "Hooded figure with crystal earrings and quick hands",
+  "lines": [
+   "Crystals, cheap. Don't ask where from.",
+   "Grey ones only. The colourful ones? Go break things.",
+   "Sixty a crystal. Seventy if you keep staring."
+  ],
+  "model": "SK_NPC_Glint",
+  "clips": [
+   "idle",
+   "talk",
+   "wave",
+   "shuffle_crystals",
+   "glance_around"
+  ]
+ },
+ {
+  "id": "npc_gatewarden_oro",
+  "name": "Gatewarden Oro",
+  "role": "Keeper of the Spire Gate",
+  "town": "Lanternfall",
+  "where": "Spire Gate Plaza",
+  "does": "Teleports to unlocked floors; tells the tale; riddles",
+  "look": "Ancient keeper in a long robe stitched with floor numbers, a lantern on top of his staff",
+  "lines": [
+   "The Spire opens one floor for every king that falls.",
+   "Step into the ring and think of where you've been. It remembers.",
+   "You know the tale. Only one blade, only one bearer. The rest of us climb with what we find.",
+   "(after each boss) [that floor's riddle, from 15.4]"
+  ],
+  "model": "SK_NPC_GatewardenOro",
+  "clips": [
+   "idle",
+   "talk",
+   "wave",
+   "staff_raise",
+   "tell_tale"
+  ]
+ },
+ {
+  "id": "npc_captain_rusk",
+  "name": "Captain Rusk",
+  "role": "Trainer",
+  "town": "Lanternfall",
+  "where": "Training Yard",
+  "does": "The tutorial and the damage dummies",
+  "look": "Scarred veteran with a wooden practice sword",
+  "lines": [
+   "Don't trade blows with a bear. Walk circles round it.",
+   "Watch the wind-up. Everything that wants to hurt you tells you first.",
+   "Hit the dummy. Numbers don't lie. Neither do I."
+  ],
+  "model": "SK_NPC_CaptainRusk",
+  "clips": [
+   "idle",
+   "talk",
+   "wave",
+   "demo_swing",
+   "point"
+  ]
+ },
+ {
+  "id": "npc_herald_vash",
+  "name": "Herald Vash",
+  "role": "Arena herald",
+  "town": "Lanternfall",
+  "where": "Ashring Arena",
+  "does": "Duels and the trading floor",
+  "look": "Flamboyant herald with a feathered hat and a brass horn",
+  "lines": [
+   "Steel or silver, the Ring takes both.",
+   "Duels at the bell! Bow first, no excuses after.",
+   "(before Phase 9) The Ring opens soon. Practise on the dummies, champion."
+  ],
+  "model": "SK_NPC_HeraldVash",
+  "clips": [
+   "idle",
+   "talk",
+   "wave",
+   "horn_blow",
+   "flourish"
+  ]
+ },
+ {
+  "id": "npc_tamsin",
+  "name": "Tamsin",
+  "role": "Innkeeper",
+  "town": "Lanternfall",
+  "where": "Lantern Inn",
+  "does": "Stash and party board",
+  "look": "Warm innkeeper with rolled sleeves and a ring of keys",
+  "lines": [
+   "Leave your spares. I've seen worse hoards.",
+   "Party board's by the hearth. Pin your name and someone'll find you.",
+   "Long climb? Sit. Nobody's chasing you in here."
+  ],
+  "model": "SK_NPC_Tamsin",
+  "clips": [
+   "idle",
+   "talk",
+   "wave",
+   "pour",
+   "wipe_mug"
+  ]
+ },
+ {
+  "id": "npc_forgemother_hale",
+  "name": "Forgemother Hale",
+  "role": "Grand forge master",
+  "town": "Anvilreach",
+  "where": "Grand Forge",
+  "does": "Upgrades gear",
+  "look": "Tall forgemistress with copper forearm guards and a hammer on her back",
+  "lines": [
+   "The Grand Forge doesn't do small talk. Show me the crystals.",
+   "Five rares and a catalyst make a legendary crystal. Five. And. A catalyst.",
+   "Mythic crystals? Never heard of them. (she smiles)"
+  ],
+  "model": "SK_NPC_ForgemotherHale",
+  "clips": [
+   "idle",
+   "talk",
+   "wave",
+   "hammer_strike",
+   "arms_crossed"
+  ]
+ },
+ {
+  "id": "npc_ossian",
+  "name": "Ossian",
+  "role": "Crucible keeper",
+  "town": "Anvilreach",
+  "where": "Crystal Crucible",
+  "does": "Fusion and catalysts",
+  "look": "Quiet alchemist with crystal-lensed spectacles",
+  "lines": [
+   "Five greys become a green. Five greens become a blue. The crucible is patient.",
+   "Catalysts come from the floors: their beasts and their kings. Bring the pieces, I'll do the binding."
+  ],
+  "model": "SK_NPC_Ossian",
+  "clips": [
+   "idle",
+   "talk",
+   "wave",
+   "stir_crucible",
+   "adjust_lenses"
+  ]
+ },
+ {
+  "id": "npc_kade",
+  "name": "Kade",
+  "role": "Weaponsmith",
+  "town": "Anvilreach",
+  "where": "Weapon Hall",
+  "does": "Lv 50–65 weapons",
+  "look": "Young weaponsmith with rolled sleeves in front of a wall of blades",
+  "lines": [
+   "Anvilborn steel, fresh off the line. Fifty and up only.",
+   "If it's not swinging fast enough for you, it's your arms, not my blades."
+  ],
+  "model": "SK_NPC_Kade",
+  "clips": [
+   "idle",
+   "talk",
+   "wave",
+   "sharpen",
+   "test_balance"
+  ]
+ },
+ {
+  "id": "npc_marrow",
+  "name": "Marrow",
+  "role": "Armorer",
+  "town": "Anvilreach",
+  "where": "Armor Hall",
+  "does": "Lv 50–65 armor, shields and charms",
+  "look": "Massive armorer with a shaved head and tattoos of shields",
+  "lines": [
+   "More plate, more health, more time to fix your mistakes.",
+   "Charms on the left wall. Little things that keep you breathing."
+  ],
+  "model": "SK_NPC_Marrow",
+  "clips": [
+   "idle",
+   "talk",
+   "wave",
+   "polish",
+   "fit_strap"
+  ]
+ },
+ {
+  "id": "npc_duelmaster_sera",
+  "name": "Duelmaster Sera",
+  "role": "Duel master",
+  "town": "Anvilreach",
+  "where": "Duel Ring",
+  "does": "Duels (Phase 9)",
+  "look": "Lean duelist with twin longswords at her hips",
+  "lines": [
+   "The Ring here is for the bold. Bow first, then try not to fall.",
+   "That statue? The first climber. The same blade the Creator carries now."
+  ],
+  "model": "SK_NPC_DuelmasterSera",
+  "clips": [
+   "idle",
+   "talk",
+   "wave",
+   "twin_draw",
+   "salute"
+  ]
+ },
+ {
+  "id": "npc_the_keeper_below",
+  "name": "The Keeper Below",
+  "role": "Keeper of the Echo Hall",
+  "town": "Anvilreach",
+  "where": "Undercroft",
+  "does": "Opens boss echoes",
+  "look": "Masked figure in grey with a voice like an echo",
+  "lines": [
+   "Down here the kings fight again. Their echoes drop only what the floors leave behind: materials and catalysts.",
+   "Read the walls. The tale is older than the town."
+  ],
+  "model": "SK_NPC_TheKeeperBelow",
+  "clips": [
+   "idle",
+   "talk",
+   "wave",
+   "beckon",
+   "touch_wall"
+  ]
+ },
+ {
+  "id": "npc_brom",
+  "name": "Brom",
+  "role": "Innkeeper",
+  "town": "Anvilreach",
+  "where": "Anvil Inn",
+  "does": "Stash",
+  "look": "Burly innkeeper with a forge burn on his cheek",
+  "lines": [
+   "Same stash as Tamsin's. Don't ask how.",
+   "Eat, sleep, upgrade. In that order."
+  ],
+  "model": "SK_NPC_Brom",
+  "clips": [
+   "idle",
+   "talk",
+   "wave",
+   "pour",
+   "wipe_mug"
+  ]
+ },
+ {
+  "id": "npc_gatewarden_ilya",
+  "name": "Gatewarden Ilya",
+  "role": "Keeper of the Spire Gate",
+  "town": "Anvilreach",
+  "where": "Spire Gate Plaza",
+  "does": "Teleports to unlocked floors",
+  "look": "Young keeper, Oro's student, eager to help",
+  "lines": [
+   "Master Oro says hello. Well, he says 'climb'. Same thing."
+  ],
+  "model": "SK_NPC_GatewardenIlya",
+  "clips": [
+   "idle",
+   "talk",
+   "wave",
+   "staff_raise",
+   "tell_tale"
+  ]
+ }
+]

@@ -1,0 +1,810 @@
+{
+ "hero": {
+  "count": 62,
+  "rule": "section 18"
+ },
+ "creator_extra": [
+  "blade_shift",
+  "fly_idle",
+  "fly_forward",
+  "fly_up",
+  "fly_down",
+  "title_flourish"
+ ],
+ "packs": {
+  "count": 40
+ },
+ "enemies": {
+  "m_thicket_boar": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_charge",
+   "hit",
+   "death"
+  ],
+  "m_shore_crab": [
+   "idle",
+   "walk",
+   "scuttle",
+   "notice",
+   "attack_pinch",
+   "hit",
+   "death"
+  ],
+  "m_glade_wolf": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_lunging_bite",
+   "hit",
+   "death"
+  ],
+  "m_ironhide_bear": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_swipe",
+   "attack_slam",
+   "hit",
+   "death"
+  ],
+  "m_ruin_sentry": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_shield_slam",
+   "attack_sword_cut",
+   "hit",
+   "death"
+  ],
+  "m_barrow_knight": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_spear_thrust",
+   "attack_sweep",
+   "hit",
+   "death"
+  ],
+  "m_alpha_fangmaw": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "move_leaping_bite",
+   "move_howl",
+   "hit",
+   "death"
+  ],
+  "b_gorran": [
+   "idle",
+   "walk",
+   "intro",
+   "move_axe_sweep",
+   "move_shield_bash",
+   "move_war_cry",
+   "phase_roar",
+   "stagger",
+   "death"
+  ],
+  "m_rustleaf_beetle": [
+   "idle",
+   "walk",
+   "scuttle",
+   "notice",
+   "attack_bite",
+   "hit",
+   "death"
+  ],
+  "m_gliderleaf": [
+   "hover",
+   "fly",
+   "dive",
+   "notice",
+   "attack_swoop",
+   "hit",
+   "death"
+  ],
+  "m_thicket_tortoise": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_snap",
+   "attack_shell_roll",
+   "hit",
+   "death"
+  ],
+  "m_bark_ogre": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_log_slam",
+   "attack_club_sweep",
+   "hit",
+   "death"
+  ],
+  "m_amber_wasp": [
+   "hover",
+   "fly",
+   "dive",
+   "notice",
+   "attack_sting_dash",
+   "hit",
+   "death"
+  ],
+  "m_pearlback_sentinel": [
+   "idle",
+   "walk",
+   "scuttle",
+   "notice",
+   "move_pearl_beam",
+   "move_shell_quake",
+   "hit",
+   "death"
+  ],
+  "m_briarshell": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "move_thorn_spikes",
+   "move_roll_charge",
+   "hit",
+   "death"
+  ],
+  "b_mother_thistle": [
+   "hover",
+   "fly",
+   "intro",
+   "move_stinger_volley",
+   "move_honey_pool",
+   "move_swarm_call",
+   "phase_roar",
+   "stagger",
+   "death"
+  ],
+  "m_rime_wolf": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_bite",
+   "attack_pack_howl",
+   "hit",
+   "death"
+  ],
+  "m_frost_wisp": [
+   "hover",
+   "fly",
+   "dive",
+   "notice",
+   "attack_chill_bolt",
+   "hit",
+   "death"
+  ],
+  "m_glacier_crab": [
+   "idle",
+   "walk",
+   "scuttle",
+   "notice",
+   "attack_claw_crush",
+   "hit",
+   "death"
+  ],
+  "m_snowhide_brute": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_ground_pound",
+   "attack_ice_club",
+   "hit",
+   "death"
+  ],
+  "m_icebound_sentry": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_glaive_sweep",
+   "attack_shield_wall",
+   "hit",
+   "death"
+  ],
+  "m_frost_stalker": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "move_pounce",
+   "move_ice_claws",
+   "hit",
+   "death"
+  ],
+  "m_rimehorn": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "move_ram_charge",
+   "move_crack_stomp",
+   "hit",
+   "death"
+  ],
+  "b_kyrr": [
+   "idle",
+   "walk",
+   "intro",
+   "move_ice_spike_line",
+   "move_frost_nova",
+   "move_blizzard",
+   "phase_roar",
+   "stagger",
+   "death"
+  ],
+  "m_tide_crocodile": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_snap_lunge",
+   "attack_tail_swipe",
+   "hit",
+   "death"
+  ],
+  "m_vine_strangler": [
+   "idle",
+   "shamble",
+   "lurch",
+   "notice",
+   "attack_root_grab",
+   "attack_thorn_whip",
+   "hit",
+   "death"
+  ],
+  "m_canopy_ape": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_leap_smash",
+   "attack_fruit_throw",
+   "hit",
+   "death"
+  ],
+  "m_ruin_cub": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_pounce",
+   "attack_claw_flurry",
+   "hit",
+   "death"
+  ],
+  "m_lion_guard": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_maul",
+   "attack_roar",
+   "hit",
+   "death"
+  ],
+  "m_rotgrub": [
+   "idle",
+   "slither",
+   "burrow",
+   "notice",
+   "move_burrow_burst",
+   "move_spore_spit",
+   "hit",
+   "death"
+  ],
+  "b_saberjaw": [
+   "idle",
+   "walk",
+   "intro",
+   "move_pounce",
+   "move_knockback_roar",
+   "move_rake_combo",
+   "phase_roar",
+   "stagger",
+   "death"
+  ],
+  "m_dune_jackal": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_bite_combo",
+   "attack_howl",
+   "hit",
+   "death"
+  ],
+  "m_mirage_wisp": [
+   "hover",
+   "fly",
+   "dive",
+   "notice",
+   "attack_sun_bolt",
+   "attack_mirror",
+   "hit",
+   "death"
+  ],
+  "m_sand_wyrmling": [
+   "idle",
+   "slither",
+   "burrow",
+   "notice",
+   "attack_burrow_bite",
+   "attack_sand_spit",
+   "hit",
+   "death"
+  ],
+  "m_cactus_brute": [
+   "idle",
+   "shamble",
+   "lurch",
+   "notice",
+   "attack_spine_burst",
+   "attack_arm_slam",
+   "hit",
+   "death"
+  ],
+  "m_centaur_lancer": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_lance_charge",
+   "attack_spear_thrust",
+   "hit",
+   "death"
+  ],
+  "m_dune_stinger": [
+   "idle",
+   "walk",
+   "scuttle",
+   "notice",
+   "move_poison_tail",
+   "move_pincer_combo",
+   "move_burrow",
+   "hit",
+   "death"
+  ],
+  "b_khaztar": [
+   "idle",
+   "walk",
+   "intro",
+   "move_lance_charge",
+   "move_spear_volley",
+   "move_sandstorm",
+   "phase_roar",
+   "stagger",
+   "death"
+  ],
+  "m_sporeling": [
+   "idle",
+   "shamble",
+   "lurch",
+   "notice",
+   "attack_headbutt",
+   "attack_spore_pop",
+   "hit",
+   "death"
+  ],
+  "m_glowcap_moth": [
+   "hover",
+   "fly",
+   "dive",
+   "notice",
+   "attack_blinding_dust",
+   "attack_wing_slash",
+   "hit",
+   "death"
+  ],
+  "m_mire_toad": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_tongue_pull",
+   "attack_belly_flop",
+   "hit",
+   "death"
+  ],
+  "m_bog_lurker": [
+   "idle",
+   "slither",
+   "burrow",
+   "notice",
+   "attack_surge",
+   "attack_drag",
+   "hit",
+   "death"
+  ],
+  "m_fungal_knight": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_mace_sweep",
+   "attack_spore_shield",
+   "hit",
+   "death"
+  ],
+  "m_bog_toad_king": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "move_swallow",
+   "move_royal_belly_flop",
+   "hit",
+   "death"
+  ],
+  "b_sporegut": [
+   "idle",
+   "shamble",
+   "intro",
+   "move_spore_cloud",
+   "move_belly_slam",
+   "move_endless_split",
+   "phase_roar",
+   "stagger",
+   "death"
+  ],
+  "m_petal_sprite": [
+   "hover",
+   "fly",
+   "dive",
+   "notice",
+   "attack_petal_dart",
+   "attack_blink",
+   "hit",
+   "death"
+  ],
+  "m_bramble_boar": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_thorn_charge",
+   "attack_gore",
+   "hit",
+   "death"
+  ],
+  "m_grove_wanderer": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_staff_strike",
+   "attack_mend",
+   "hit",
+   "death"
+  ],
+  "m_featherless_griffin": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_beak_lunge",
+   "attack_wing_buffet",
+   "hit",
+   "death"
+  ],
+  "m_briar_golem": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_root_slam",
+   "attack_boulder_throw",
+   "hit",
+   "death"
+  ],
+  "m_skywing_griffin": [
+   "hover",
+   "fly",
+   "dive",
+   "notice",
+   "move_dive_bomb",
+   "move_gust",
+   "move_feather_storm",
+   "hit",
+   "death"
+  ],
+  "b_old_thornback": [
+   "idle",
+   "shamble",
+   "intro",
+   "move_root_eruption",
+   "move_tree_throw",
+   "move_bark_armor",
+   "phase_roar",
+   "stagger",
+   "death"
+  ],
+  "m_ash_imp": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_firebrand_poke",
+   "attack_blink",
+   "hit",
+   "death"
+  ],
+  "m_ember_hound": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_fire_bite",
+   "attack_flame_dash",
+   "hit",
+   "death"
+  ],
+  "m_lava_crawler": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_shell_slam",
+   "attack_burning_trail",
+   "hit",
+   "death"
+  ],
+  "m_fallen_chorister": [
+   "hover",
+   "fly",
+   "dive",
+   "notice",
+   "attack_wailing_note",
+   "attack_dirge_bolt",
+   "hit",
+   "death"
+  ],
+  "m_bell_gargoyle": [
+   "hover",
+   "fly",
+   "dive",
+   "notice",
+   "attack_perch_dive",
+   "attack_stone_wing_sweep",
+   "hit",
+   "death"
+  ],
+  "m_cinder_hound": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "move_fire_breath",
+   "move_lava_leap",
+   "hit",
+   "death"
+  ],
+  "m_choir_wraith": [
+   "hover",
+   "fly",
+   "dive",
+   "notice",
+   "move_silencing_scream",
+   "move_spectral_chorus",
+   "hit",
+   "death"
+  ],
+  "b_ashen_abbot": [
+   "idle",
+   "walk",
+   "intro",
+   "move_tolling_ring",
+   "move_cinder_rain",
+   "move_choir_summons",
+   "phase_roar",
+   "stagger",
+   "death"
+  ],
+  "m_crypt_bat": [
+   "hover",
+   "fly",
+   "dive",
+   "notice",
+   "attack_screech_dive",
+   "hit",
+   "death"
+  ],
+  "m_bell_ringer": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_hook_swing",
+   "attack_alarm_bell",
+   "hit",
+   "death"
+  ],
+  "m_lamplighter_wraith": [
+   "hover",
+   "fly",
+   "dive",
+   "notice",
+   "attack_soul_lantern_bolt",
+   "attack_snuff",
+   "hit",
+   "death"
+  ],
+  "m_dusk_knight": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_greatsword_cleave",
+   "attack_shield_charge",
+   "hit",
+   "death"
+  ],
+  "m_undying_servant": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_chain_whip",
+   "attack_rise_again",
+   "hit",
+   "death"
+  ],
+  "b_bellwarden": [
+   "idle",
+   "walk",
+   "intro",
+   "move_chain_sweep",
+   "move_bell_drop",
+   "move_darkness",
+   "move_final_toll",
+   "phase_roar",
+   "stagger",
+   "death"
+  ]
+ },
+ "people": {
+  "npc_brannoc_ashby": [
+   "idle",
+   "talk",
+   "wave",
+   "hammer_strike",
+   "inspect_blade"
+  ],
+  "npc_wren": [
+   "idle",
+   "talk",
+   "wave",
+   "tinker",
+   "pry_crystal"
+  ],
+  "npc_mabel_and_pip_coyle": [
+   "idle",
+   "talk",
+   "wave",
+   "wipe_counter",
+   "sweep"
+  ],
+  "npc_hesketh": [
+   "idle",
+   "talk",
+   "wave",
+   "polish",
+   "fit_strap"
+  ],
+  "npc_dame_ilsabet": [
+   "idle",
+   "talk",
+   "wave",
+   "cane_lean",
+   "appraise"
+  ],
+  "npc_glint": [
+   "idle",
+   "talk",
+   "wave",
+   "shuffle_crystals",
+   "glance_around"
+  ],
+  "npc_gatewarden_oro": [
+   "idle",
+   "talk",
+   "wave",
+   "staff_raise",
+   "tell_tale"
+  ],
+  "npc_captain_rusk": [
+   "idle",
+   "talk",
+   "wave",
+   "demo_swing",
+   "point"
+  ],
+  "npc_herald_vash": [
+   "idle",
+   "talk",
+   "wave",
+   "horn_blow",
+   "flourish"
+  ],
+  "npc_tamsin": [
+   "idle",
+   "talk",
+   "wave",
+   "pour",
+   "wipe_mug"
+  ],
+  "npc_forgemother_hale": [
+   "idle",
+   "talk",
+   "wave",
+   "hammer_strike",
+   "arms_crossed"
+  ],
+  "npc_ossian": [
+   "idle",
+   "talk",
+   "wave",
+   "stir_crucible",
+   "adjust_lenses"
+  ],
+  "npc_kade": [
+   "idle",
+   "talk",
+   "wave",
+   "sharpen",
+   "test_balance"
+  ],
+  "npc_marrow": [
+   "idle",
+   "talk",
+   "wave",
+   "polish",
+   "fit_strap"
+  ],
+  "npc_duelmaster_sera": [
+   "idle",
+   "talk",
+   "wave",
+   "twin_draw",
+   "salute"
+  ],
+  "npc_the_keeper_below": [
+   "idle",
+   "talk",
+   "wave",
+   "beckon",
+   "touch_wall"
+  ],
+  "npc_brom": [
+   "idle",
+   "talk",
+   "wave",
+   "pour",
+   "wipe_mug"
+  ],
+  "npc_gatewarden_ilya": [
+   "idle",
+   "talk",
+   "wave",
+   "staff_raise",
+   "tell_tale"
+  ]
+ }
+}

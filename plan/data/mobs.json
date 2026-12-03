@@ -1,0 +1,4504 @@
+[
+ {
+  "id": "m_thicket_boar",
+  "name": "Thicket Boar",
+  "kind": "mob",
+  "floor": 1,
+  "rig": "Q",
+  "arch": "charger",
+  "hp": 50,
+  "exp": 4,
+  "gild": [
+   1,
+   5
+  ],
+  "attacks": [
+   "charge"
+  ],
+  "beh": "Charges in straight lines; teaches the roll",
+  "look": "Small round boar with a bristly moss-green back and stubby tusks",
+  "mind": {
+   "type": "charger",
+   "notice_m": 14,
+   "speed_mps": 7,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "charge",
+     "name": "charge",
+     "reach_m": 3,
+     "arc_deg": 40,
+     "windup_s": 0.6,
+     "active_s": 0.3,
+     "recover_s": 0.8,
+     "damage_x": 1.0,
+     "weight": 2
+    }
+   ]
+  },
+  "loot_table": "lt_thicket_boar",
+  "level": 2,
+  "damage": 10,
+  "respawn_s": 30,
+  "model": "SK_M_ThicketBoar",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_charge",
+   "hit",
+   "death"
+  ],
+  "was_sb2_reference_only": "Frenzy Boar"
+ },
+ {
+  "id": "m_shore_crab",
+  "name": "Shore Crab",
+  "kind": "mob",
+  "floor": 1,
+  "rig": "I",
+  "arch": "shell",
+  "hp": 65,
+  "exp": 6,
+  "gild": [
+   1,
+   5
+  ],
+  "attacks": [
+   "pinch"
+  ],
+  "beh": "Pinch and shell guard; the best first farm",
+  "look": "Sand-coloured crab with a spiral shell on its back and one big claw",
+  "mind": {
+   "type": "shell",
+   "notice_m": 8,
+   "speed_mps": 4,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "pinch",
+     "name": "pinch",
+     "reach_m": 1.8,
+     "arc_deg": 70,
+     "windup_s": 0.6,
+     "active_s": 0.2,
+     "recover_s": 0.7,
+     "damage_x": 1.0,
+     "weight": 2
+    }
+   ]
+  },
+  "loot_table": "lt_shore_crab",
+  "level": 3,
+  "damage": 10,
+  "respawn_s": 30,
+  "model": "SK_M_ShoreCrab",
+  "clips": [
+   "idle",
+   "walk",
+   "scuttle",
+   "notice",
+   "attack_pinch",
+   "hit",
+   "death"
+  ],
+  "was_sb2_reference_only": "Hermit Crab"
+ },
+ {
+  "id": "m_glade_wolf",
+  "name": "Glade Wolf",
+  "kind": "mob",
+  "floor": 1,
+  "rig": "Q",
+  "arch": "pack",
+  "hp": 120,
+  "exp": 10,
+  "gild": [
+   3,
+   5
+  ],
+  "attacks": [
+   "lunging bite"
+  ],
+  "beh": "Hunts in pairs",
+  "look": "Lean grey wolf with green-tipped fur and amber eyes",
+  "mind": {
+   "type": "pack",
+   "notice_m": 16,
+   "speed_mps": 7.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "lunging_bite",
+     "name": "lunging bite",
+     "reach_m": 2.2,
+     "arc_deg": 60,
+     "windup_s": 0.5,
+     "active_s": 0.2,
+     "recover_s": 0.6,
+     "damage_x": 1.0,
+     "weight": 2
+    }
+   ]
+  },
+  "loot_table": "lt_glade_wolf",
+  "level": 5,
+  "damage": 20,
+  "respawn_s": 30,
+  "model": "SK_M_GladeWolf",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_lunging_bite",
+   "hit",
+   "death"
+  ],
+  "was_sb2_reference_only": "Wolf"
+ },
+ {
+  "id": "m_ironhide_bear",
+  "name": "Ironhide Bear",
+  "kind": "mob",
+  "floor": 1,
+  "rig": "Q",
+  "arch": "tank",
+  "hp": 200,
+  "exp": 16,
+  "gild": [
+   5,
+   10
+  ],
+  "attacks": [
+   "swipe",
+   "slam"
+  ],
+  "beh": "Two attacks: swipe and slam",
+  "look": "Brown bear with iron-grey plates of hardened hide on its shoulders and red eyes",
+  "mind": {
+   "type": "tank",
+   "notice_m": 10,
+   "speed_mps": 4.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "swipe",
+     "name": "swipe",
+     "reach_m": 3,
+     "arc_deg": 120,
+     "windup_s": 0.8,
+     "active_s": 0.3,
+     "recover_s": 1.0,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "slam",
+     "name": "slam",
+     "reach_m": 3,
+     "arc_deg": 120,
+     "windup_s": 1.0,
+     "active_s": 0.3,
+     "recover_s": 1.2,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_ironhide_bear",
+  "level": 7,
+  "damage": 35,
+  "respawn_s": 30,
+  "model": "SK_M_IronhideBear",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_swipe",
+   "attack_slam",
+   "hit",
+   "death"
+  ],
+  "was_sb2_reference_only": "Bear"
+ },
+ {
+  "id": "m_ruin_sentry",
+  "name": "Ruin Sentry",
+  "kind": "mob",
+  "floor": 1,
+  "rig": "H",
+  "arch": "guard",
+  "hp": 275,
+  "exp": 20,
+  "gild": [
+   10,
+   15
+  ],
+  "attacks": [
+   "shield slam",
+   "sword cut"
+  ],
+  "beh": "Raises its shield; punish after it swings",
+  "look": "Walking suit of mossy stone armor with a tower shield and a short sword",
+  "mind": {
+   "type": "guard",
+   "notice_m": 12,
+   "speed_mps": 5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "shield_slam",
+     "name": "shield slam",
+     "reach_m": 2.6,
+     "arc_deg": 90,
+     "windup_s": 0.7,
+     "active_s": 0.25,
+     "recover_s": 0.8,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "sword_cut",
+     "name": "sword cut",
+     "reach_m": 2.6,
+     "arc_deg": 90,
+     "windup_s": 0.9,
+     "active_s": 0.25,
+     "recover_s": 1.0,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_ruin_sentry",
+  "level": 9,
+  "damage": 25,
+  "respawn_s": 30,
+  "model": "SK_M_RuinSentry",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_shield_slam",
+   "attack_sword_cut",
+   "hit",
+   "death"
+  ],
+  "was_sb2_reference_only": "Ruin Knight"
+ },
+ {
+  "id": "m_barrow_knight",
+  "name": "Barrow Knight",
+  "kind": "mob",
+  "floor": 1,
+  "rig": "H",
+  "arch": "guard",
+  "hp": 450,
+  "exp": 30,
+  "gild": [
+   10,
+   20
+  ],
+  "attacks": [
+   "spear thrust",
+   "sweep"
+  ],
+  "beh": "Spear thrusts; three guard the hall",
+  "look": "Tall dark-iron knight with a spear, a tattered green cape and a glowing visor slit",
+  "mind": {
+   "type": "guard",
+   "notice_m": 12,
+   "speed_mps": 5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "spear_thrust",
+     "name": "spear thrust",
+     "reach_m": 2.6,
+     "arc_deg": 90,
+     "windup_s": 0.7,
+     "active_s": 0.25,
+     "recover_s": 0.8,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "sweep",
+     "name": "sweep",
+     "reach_m": 2.6,
+     "arc_deg": 90,
+     "windup_s": 0.9,
+     "active_s": 0.25,
+     "recover_s": 1.0,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_barrow_knight",
+  "level": 11,
+  "damage": 40,
+  "respawn_s": 30,
+  "model": "SK_M_BarrowKnight",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_spear_thrust",
+   "attack_sweep",
+   "hit",
+   "death"
+  ],
+  "was_sb2_reference_only": "Ruin Kobold Knight"
+ },
+ {
+  "id": "m_alpha_fangmaw",
+  "name": "Alpha Fangmaw",
+  "kind": "mini",
+  "floor": 1,
+  "rig": "Q",
+  "hp": 1500,
+  "exp": 70,
+  "gild": [
+   20,
+   46
+  ],
+  "moves": [
+   [
+    "Leaping Bite",
+    "a leap of 6 m, 0.7 s wind-up"
+   ],
+   [
+    "Howl",
+    "calls two Glade Wolves, once every 30 s"
+   ]
+  ],
+  "look": "Huge white wolf with a scarred muzzle and a necklace of fang-shaped stones",
+  "mind": {
+   "type": "mini",
+   "notice_m": 20,
+   "speed_mps": 6.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "leaping_bite",
+     "name": "Leaping Bite",
+     "text": "a leap of 6 m, 0.7 s wind-up",
+     "windup_s": 0.7,
+     "phase": false,
+     "damage_x": 1.0
+    },
+    {
+     "id": "howl",
+     "name": "Howl",
+     "text": "calls two Glade Wolves, once every 30 s",
+     "windup_s": 30.0,
+     "phase": false,
+     "damage_x": 1.25
+    }
+   ]
+  },
+  "loot_table": "lt_alpha_fangmaw",
+  "level": 10,
+  "damage": 25,
+  "respawn_s": 45,
+  "model": "SK_M_AlphaFangmaw",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "move_leaping_bite",
+   "move_howl",
+   "hit",
+   "death"
+  ],
+  "was_sb2_reference_only": "Dire Wolf"
+ },
+ {
+  "id": "b_gorran",
+  "name": "Gorran the Bandit King",
+  "kind": "boss",
+  "floor": 1,
+  "rig": "H",
+  "hp": 3500,
+  "exp": 170,
+  "gild": [
+   75,
+   105
+  ],
+  "moves": [
+   [
+    "Axe Sweep",
+    "a 140° arc, 0.9 s wind-up"
+   ],
+   [
+    "Shield Bash",
+    "2.5 m, stuns 0.5 s, 0.7 s wind-up"
+   ],
+   [
+    "War Cry",
+    "at half health his knights deal +20% and a fourth joins"
+   ]
+  ],
+  "look": "Hulking bandit in a patched red tunic with a crown of bent nails, a rusted axe and a round shield",
+  "guards": "3 Barrow Knights",
+  "mind": {
+   "type": "boss",
+   "notice_m": 20,
+   "speed_mps": 5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "axe_sweep",
+     "name": "Axe Sweep",
+     "text": "a 140° arc, 0.9 s wind-up",
+     "windup_s": 0.9,
+     "phase": false,
+     "damage_x": 1.0
+    },
+    {
+     "id": "shield_bash",
+     "name": "Shield Bash",
+     "text": "2.5 m, stuns 0.5 s, 0.7 s wind-up",
+     "windup_s": 0.5,
+     "phase": false,
+     "damage_x": 1.25
+    },
+    {
+     "id": "war_cry",
+     "name": "War Cry",
+     "text": "at half health his knights deal +20% and a fourth joins",
+     "windup_s": null,
+     "phase": true,
+     "damage_x": null
+    }
+   ]
+  },
+  "loot_table": "lt_gorran",
+  "level": 12,
+  "damage": 60,
+  "respawn_s": 90,
+  "model": "SK_B_Gorran",
+  "clips": [
+   "idle",
+   "walk",
+   "intro",
+   "move_axe_sweep",
+   "move_shield_bash",
+   "move_war_cry",
+   "phase_roar",
+   "stagger",
+   "death"
+  ],
+  "was_sb2_reference_only": "Rahjin the Thief King"
+ },
+ {
+  "id": "m_rustleaf_beetle",
+  "name": "Rustleaf Beetle",
+  "kind": "mob",
+  "floor": 2,
+  "rig": "I",
+  "arch": "swarm",
+  "rank": 0.0,
+  "hp": 300,
+  "exp": 18,
+  "gild": [
+   9,
+   21
+  ],
+  "attacks": [
+   "bite"
+  ],
+  "beh": "Comes in threes",
+  "look": "Fist-sized beetle with a shell like a rust-red leaf",
+  "mind": {
+   "type": "swarm",
+   "notice_m": 12,
+   "speed_mps": 6.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "bite",
+     "name": "bite",
+     "reach_m": 1.5,
+     "arc_deg": 60,
+     "windup_s": 0.4,
+     "active_s": 0.15,
+     "recover_s": 0.5,
+     "damage_x": 1.0,
+     "weight": 2
+    }
+   ]
+  },
+  "loot_table": "lt_rustleaf_beetle",
+  "level": 12,
+  "damage": 38,
+  "respawn_s": 30,
+  "model": "SK_M_RustleafBeetle",
+  "clips": [
+   "idle",
+   "walk",
+   "scuttle",
+   "notice",
+   "attack_bite",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_gliderleaf",
+  "name": "Gliderleaf",
+  "kind": "mob",
+  "floor": 2,
+  "rig": "F",
+  "arch": "flyer",
+  "rank": 0.3,
+  "hp": 430,
+  "exp": 24,
+  "gild": [
+   13,
+   30
+  ],
+  "attacks": [
+   "swoop"
+  ],
+  "beh": "Glides down from the trees",
+  "look": "Flying-squirrel-like creature with leaf-shaped wing skin",
+  "mind": {
+   "type": "flyer",
+   "notice_m": 18,
+   "speed_mps": 6,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "swoop",
+     "name": "swoop",
+     "reach_m": 2.5,
+     "arc_deg": 50,
+     "windup_s": 0.6,
+     "active_s": 0.25,
+     "recover_s": 0.8,
+     "damage_x": 1.0,
+     "weight": 2
+    }
+   ]
+  },
+  "loot_table": "lt_gliderleaf",
+  "level": 15,
+  "damage": 58,
+  "respawn_s": 30,
+  "model": "SK_M_Gliderleaf",
+  "clips": [
+   "hover",
+   "fly",
+   "dive",
+   "notice",
+   "attack_swoop",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_thicket_tortoise",
+  "name": "Thicket Tortoise",
+  "kind": "mob",
+  "floor": 2,
+  "rig": "Q",
+  "arch": "shell",
+  "rank": 0.5,
+  "hp": 550,
+  "exp": 30,
+  "gild": [
+   16,
+   37
+  ],
+  "attacks": [
+   "snap",
+   "shell roll"
+  ],
+  "beh": "Shell guard after two hits",
+  "look": "Tortoise with a shell overgrown with red ferns",
+  "mind": {
+   "type": "shell",
+   "notice_m": 8,
+   "speed_mps": 4,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "snap",
+     "name": "snap",
+     "reach_m": 1.8,
+     "arc_deg": 70,
+     "windup_s": 0.6,
+     "active_s": 0.2,
+     "recover_s": 0.7,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "shell_roll",
+     "name": "shell roll",
+     "reach_m": 1.8,
+     "arc_deg": 70,
+     "windup_s": 0.8,
+     "active_s": 0.2,
+     "recover_s": 0.9,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_thicket_tortoise",
+  "level": 17,
+  "damage": 76,
+  "respawn_s": 30,
+  "model": "SK_M_ThicketTortoise",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_snap",
+   "attack_shell_roll",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_bark_ogre",
+  "name": "Bark Ogre",
+  "kind": "mob",
+  "floor": 2,
+  "rig": "H",
+  "arch": "tank",
+  "rank": 0.75,
+  "hp": 740,
+  "exp": 39,
+  "gild": [
+   19,
+   45
+  ],
+  "attacks": [
+   "log slam",
+   "club sweep"
+  ],
+  "beh": "Slow and hits hard",
+  "look": "Big ogre with bark-like skin, a moss beard and a log club",
+  "mind": {
+   "type": "tank",
+   "notice_m": 10,
+   "speed_mps": 4.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "log_slam",
+     "name": "log slam",
+     "reach_m": 3,
+     "arc_deg": 120,
+     "windup_s": 0.8,
+     "active_s": 0.3,
+     "recover_s": 1.0,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "club_sweep",
+     "name": "club sweep",
+     "reach_m": 3,
+     "arc_deg": 120,
+     "windup_s": 1.0,
+     "active_s": 0.3,
+     "recover_s": 1.2,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_bark_ogre",
+  "level": 19,
+  "damage": 107,
+  "respawn_s": 30,
+  "model": "SK_M_BarkOgre",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_log_slam",
+   "attack_club_sweep",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_amber_wasp",
+  "name": "Amber Wasp",
+  "kind": "mob",
+  "floor": 2,
+  "rig": "F",
+  "arch": "flyer",
+  "rank": 1.0,
+  "hp": 1000,
+  "exp": 52,
+  "gild": [
+   23,
+   53
+  ],
+  "attacks": [
+   "sting dash"
+  ],
+  "beh": "Fast; nests in the tower",
+  "look": "Dog-sized wasp with amber glass wings and an orange-striped body",
+  "mind": {
+   "type": "flyer",
+   "notice_m": 18,
+   "speed_mps": 6,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "sting_dash",
+     "name": "sting dash",
+     "reach_m": 2.5,
+     "arc_deg": 50,
+     "windup_s": 0.6,
+     "active_s": 0.25,
+     "recover_s": 0.8,
+     "damage_x": 1.0,
+     "weight": 2
+    }
+   ]
+  },
+  "loot_table": "lt_amber_wasp",
+  "level": 21,
+  "damage": 151,
+  "respawn_s": 30,
+  "model": "SK_M_AmberWasp",
+  "clips": [
+   "hover",
+   "fly",
+   "dive",
+   "notice",
+   "attack_sting_dash",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_pearlback_sentinel",
+  "name": "Pearlback Sentinel",
+  "kind": "mini",
+  "floor": 2,
+  "rig": "I",
+  "hp": 5000,
+  "exp": 180,
+  "gild": [
+   100,
+   150
+  ],
+  "moves": [
+   [
+    "Pearl Beam",
+    "a straight beam, 1.0 s wind-up"
+   ],
+   [
+    "Shell Quake",
+    "a ring around it, 1.2 s"
+   ]
+  ],
+  "look": "Giant clam-shelled guardian on four stone legs, a glowing pearl in its open shell",
+  "note": "Spawns at one of three points in the dell",
+  "mind": {
+   "type": "mini",
+   "notice_m": 20,
+   "speed_mps": 4.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "pearl_beam",
+     "name": "Pearl Beam",
+     "text": "a straight beam, 1.0 s wind-up",
+     "windup_s": 1.0,
+     "phase": false,
+     "damage_x": 1.0
+    },
+    {
+     "id": "shell_quake",
+     "name": "Shell Quake",
+     "text": "a ring around it, 1.2 s",
+     "windup_s": 1.2,
+     "phase": false,
+     "damage_x": 1.25
+    }
+   ]
+  },
+  "loot_table": "lt_pearlback_sentinel",
+  "level": 20,
+  "damage": 180,
+  "respawn_s": 45,
+  "model": "SK_M_PearlbackSentinel",
+  "clips": [
+   "idle",
+   "walk",
+   "scuttle",
+   "notice",
+   "move_pearl_beam",
+   "move_shell_quake",
+   "hit",
+   "death"
+  ],
+  "was_sb2_reference_only": "Pearl Guardian"
+ },
+ {
+  "id": "m_briarshell",
+  "name": "Briarshell",
+  "kind": "mini",
+  "floor": 2,
+  "rig": "Q",
+  "hp": 4000,
+  "exp": 145,
+  "gild": [
+   100,
+   150
+  ],
+  "moves": [
+   [
+    "Thorn Spikes",
+    "hits from the front take 10% back"
+   ],
+   [
+    "Roll Charge",
+    "a rolling line, 0.9 s"
+   ]
+  ],
+  "look": "Huge tortoise whose shell bristles with thorny red briars",
+  "note": "",
+  "mind": {
+   "type": "mini",
+   "notice_m": 20,
+   "speed_mps": 6.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "thorn_spikes",
+     "name": "Thorn Spikes",
+     "text": "hits from the front take 10% back",
+     "windup_s": null,
+     "phase": false,
+     "damage_x": 1.0
+    },
+    {
+     "id": "roll_charge",
+     "name": "Roll Charge",
+     "text": "a rolling line, 0.9 s",
+     "windup_s": 0.9,
+     "phase": false,
+     "damage_x": 1.25
+    }
+   ]
+  },
+  "loot_table": "lt_briarshell",
+  "level": 20,
+  "damage": 180,
+  "respawn_s": 45,
+  "model": "SK_M_Briarshell",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "move_thorn_spikes",
+   "move_roll_charge",
+   "hit",
+   "death"
+  ],
+  "was_sb2_reference_only": "Redthorn Tortoise"
+ },
+ {
+  "id": "b_mother_thistle",
+  "name": "Mother Thistle, the Hive Warden",
+  "kind": "boss",
+  "floor": 2,
+  "rig": "F",
+  "hp": 7000,
+  "exp": 290,
+  "gild": [
+   200,
+   300
+  ],
+  "moves": [
+   [
+    "Stinger Volley",
+    "five darts in a fan, 0.8 s"
+   ],
+   [
+    "Honey Pool",
+    "a pool that slows by 40% for 6 s"
+   ],
+   [
+    "Swarm Call",
+    "at half health, 3 Amber Wasps join"
+   ]
+  ],
+  "look": "A giant queen bee draped in thistle-down, honey dripping from her armored body",
+  "guards": "2 Amber Wasps",
+  "mind": {
+   "type": "boss",
+   "notice_m": 20,
+   "speed_mps": 6,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "stinger_volley",
+     "name": "Stinger Volley",
+     "text": "five darts in a fan, 0.8 s",
+     "windup_s": 0.8,
+     "phase": false,
+     "damage_x": 1.0
+    },
+    {
+     "id": "honey_pool",
+     "name": "Honey Pool",
+     "text": "a pool that slows by 40% for 6 s",
+     "windup_s": 6.0,
+     "phase": false,
+     "damage_x": 1.25
+    },
+    {
+     "id": "swarm_call",
+     "name": "Swarm Call",
+     "text": "at half health, 3 Amber Wasps join",
+     "windup_s": null,
+     "phase": true,
+     "damage_x": null
+    }
+   ]
+  },
+  "loot_table": "lt_mother_thistle",
+  "level": 22,
+  "damage": 225,
+  "respawn_s": 90,
+  "model": "SK_B_MotherThistle",
+  "clips": [
+   "hover",
+   "fly",
+   "intro",
+   "move_stinger_volley",
+   "move_honey_pool",
+   "move_swarm_call",
+   "phase_roar",
+   "stagger",
+   "death"
+  ],
+  "was_sb2_reference_only": "Borik the BeeKeeper"
+ },
+ {
+  "id": "m_rime_wolf",
+  "name": "Rime Wolf",
+  "kind": "mob",
+  "floor": 3,
+  "rig": "Q",
+  "arch": "pack",
+  "rank": 0.0,
+  "hp": 800,
+  "exp": 42,
+  "gild": [
+   14,
+   31
+  ],
+  "attacks": [
+   "bite",
+   "pack howl"
+  ],
+  "beh": "Pairs; the howl speeds up its pack",
+  "look": "White wolf with frost-crusted fur and icy blue eyes",
+  "mind": {
+   "type": "pack",
+   "notice_m": 16,
+   "speed_mps": 7.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "bite",
+     "name": "bite",
+     "reach_m": 2.2,
+     "arc_deg": 60,
+     "windup_s": 0.5,
+     "active_s": 0.2,
+     "recover_s": 0.6,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "pack_howl",
+     "name": "pack howl",
+     "reach_m": 2.2,
+     "arc_deg": 60,
+     "windup_s": 0.7,
+     "active_s": 0.2,
+     "recover_s": 0.8,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_rime_wolf",
+  "level": 20,
+  "damage": 47,
+  "respawn_s": 30,
+  "model": "SK_M_RimeWolf",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_bite",
+   "attack_pack_howl",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_frost_wisp",
+  "name": "Frost Wisp",
+  "kind": "mob",
+  "floor": 3,
+  "rig": "F",
+  "arch": "caster",
+  "rank": 0.3,
+  "hp": 1200,
+  "exp": 60,
+  "gild": [
+   20,
+   46
+  ],
+  "attacks": [
+   "chill bolt"
+  ],
+  "beh": "Its bolt slows by 30% for 2 s",
+  "look": "Floating blue flame made of snowflakes, with a faint face",
+  "mind": {
+   "type": "caster",
+   "notice_m": 16,
+   "speed_mps": 4,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "chill_bolt",
+     "name": "chill bolt",
+     "reach_m": 12,
+     "arc_deg": 30,
+     "windup_s": 0.9,
+     "active_s": 0.3,
+     "recover_s": 1.1,
+     "damage_x": 1.0,
+     "weight": 2
+    }
+   ]
+  },
+  "loot_table": "lt_frost_wisp",
+  "level": 23,
+  "damage": 71,
+  "respawn_s": 30,
+  "model": "SK_M_FrostWisp",
+  "clips": [
+   "hover",
+   "fly",
+   "dive",
+   "notice",
+   "attack_chill_bolt",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_glacier_crab",
+  "name": "Glacier Crab",
+  "kind": "mob",
+  "floor": 3,
+  "rig": "I",
+  "arch": "shell",
+  "rank": 0.5,
+  "hp": 1550,
+  "exp": 76,
+  "gild": [
+   24,
+   55
+  ],
+  "attacks": [
+   "claw crush"
+  ],
+  "beh": "Shell guard after two hits",
+  "look": "Crab with a shell of clear blue ice and frosted claws",
+  "mind": {
+   "type": "shell",
+   "notice_m": 8,
+   "speed_mps": 4,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "claw_crush",
+     "name": "claw crush",
+     "reach_m": 1.8,
+     "arc_deg": 70,
+     "windup_s": 0.6,
+     "active_s": 0.2,
+     "recover_s": 0.7,
+     "damage_x": 1.0,
+     "weight": 2
+    }
+   ]
+  },
+  "loot_table": "lt_glacier_crab",
+  "level": 25,
+  "damage": 93,
+  "respawn_s": 30,
+  "model": "SK_M_GlacierCrab",
+  "clips": [
+   "idle",
+   "walk",
+   "scuttle",
+   "notice",
+   "attack_claw_crush",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_snowhide_brute",
+  "name": "Snowhide Brute",
+  "kind": "mob",
+  "floor": 3,
+  "rig": "H",
+  "arch": "tank",
+  "rank": 0.75,
+  "hp": 2150,
+  "exp": 103,
+  "gild": [
+   29,
+   67
+  ],
+  "attacks": [
+   "ground pound",
+   "ice club"
+  ],
+  "beh": "The pound is a ring; roll out of it",
+  "look": "Shaggy white brute with an ice-chunk club",
+  "mind": {
+   "type": "tank",
+   "notice_m": 10,
+   "speed_mps": 4.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "ground_pound",
+     "name": "ground pound",
+     "reach_m": 3,
+     "arc_deg": 120,
+     "windup_s": 0.8,
+     "active_s": 0.3,
+     "recover_s": 1.0,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "ice_club",
+     "name": "ice club",
+     "reach_m": 3,
+     "arc_deg": 120,
+     "windup_s": 1.0,
+     "active_s": 0.3,
+     "recover_s": 1.2,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_snowhide_brute",
+  "level": 27,
+  "damage": 131,
+  "respawn_s": 30,
+  "model": "SK_M_SnowhideBrute",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_ground_pound",
+   "attack_ice_club",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_icebound_sentry",
+  "name": "Icebound Sentry",
+  "kind": "mob",
+  "floor": 3,
+  "rig": "H",
+  "arch": "guard",
+  "rank": 1.0,
+  "hp": 3000,
+  "exp": 140,
+  "gild": [
+   34,
+   79
+  ],
+  "attacks": [
+   "glaive sweep",
+   "shield wall"
+  ],
+  "beh": "Blocks the front while its shield is up",
+  "look": "Knight frozen inside a shell of ice, glaive in hand",
+  "mind": {
+   "type": "guard",
+   "notice_m": 12,
+   "speed_mps": 5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "glaive_sweep",
+     "name": "glaive sweep",
+     "reach_m": 2.6,
+     "arc_deg": 90,
+     "windup_s": 0.7,
+     "active_s": 0.25,
+     "recover_s": 0.8,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "shield_wall",
+     "name": "shield wall",
+     "reach_m": 2.6,
+     "arc_deg": 90,
+     "windup_s": 0.9,
+     "active_s": 0.25,
+     "recover_s": 1.0,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_icebound_sentry",
+  "level": 29,
+  "damage": 184,
+  "respawn_s": 30,
+  "model": "SK_M_IceboundSentry",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_glaive_sweep",
+   "attack_shield_wall",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_frost_stalker",
+  "name": "Frost Stalker",
+  "kind": "mini",
+  "floor": 3,
+  "rig": "Q",
+  "hp": 12000,
+  "exp": 250,
+  "gild": [
+   150,
+   225
+  ],
+  "moves": [
+   [
+    "Pounce",
+    "from hiding, 0.6 s"
+   ],
+   [
+    "Ice Claws",
+    "a three-hit combo"
+   ]
+  ],
+  "look": "Thin white cat that vanishes into snow until 6 m away, with long ice claws",
+  "note": "",
+  "mind": {
+   "type": "mini",
+   "notice_m": 20,
+   "speed_mps": 6.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "pounce",
+     "name": "Pounce",
+     "text": "from hiding, 0.6 s",
+     "windup_s": 0.6,
+     "phase": false,
+     "damage_x": 1.0
+    },
+    {
+     "id": "ice_claws",
+     "name": "Ice Claws",
+     "text": "a three-hit combo",
+     "windup_s": null,
+     "phase": false,
+     "damage_x": 1.25
+    }
+   ]
+  },
+  "loot_table": "lt_frost_stalker",
+  "level": 28,
+  "damage": 220,
+  "respawn_s": 45,
+  "model": "SK_M_FrostStalker",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "move_pounce",
+   "move_ice_claws",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_rimehorn",
+  "name": "Rimehorn",
+  "kind": "mini",
+  "floor": 3,
+  "rig": "Q",
+  "hp": 12000,
+  "exp": 250,
+  "gild": [
+   150,
+   225
+  ],
+  "moves": [
+   [
+    "Ram Charge",
+    "a long line, 1.0 s wind-up"
+   ],
+   [
+    "Crack Stomp",
+    "cracks the lake ice in a ring"
+   ]
+  ],
+  "look": "Massive ram with spiralling ice horns and a frosted fleece",
+  "note": "",
+  "mind": {
+   "type": "mini",
+   "notice_m": 20,
+   "speed_mps": 6.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "ram_charge",
+     "name": "Ram Charge",
+     "text": "a long line, 1.0 s wind-up",
+     "windup_s": 1.0,
+     "phase": false,
+     "damage_x": 1.0
+    },
+    {
+     "id": "crack_stomp",
+     "name": "Crack Stomp",
+     "text": "cracks the lake ice in a ring",
+     "windup_s": null,
+     "phase": false,
+     "damage_x": 1.25
+    }
+   ]
+  },
+  "loot_table": "lt_rimehorn",
+  "level": 28,
+  "damage": 220,
+  "respawn_s": 45,
+  "model": "SK_M_Rimehorn",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "move_ram_charge",
+   "move_crack_stomp",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "b_kyrr",
+  "name": "Kyrr, the Rime Sovereign",
+  "kind": "boss",
+  "floor": 3,
+  "rig": "H",
+  "hp": 33000,
+  "exp": 500,
+  "gild": [
+   300,
+   450
+  ],
+  "moves": [
+   [
+    "Ice Spike Line",
+    "spikes burst along a line, 1.0 s"
+   ],
+   [
+    "Frost Nova",
+    "a ring that freezes for 1 s unless you roll, 1.2 s"
+   ],
+   [
+    "Blizzard",
+    "at half health: fog and −50% stamina regen for 20 s, repeating every 60 s"
+   ]
+  ],
+  "look": "Tall regal figure in ice armor with a flowing frost cloak, a crown of icicles and a frozen staff",
+  "guards": "2 Icebound Sentries",
+  "mind": {
+   "type": "boss",
+   "notice_m": 20,
+   "speed_mps": 5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "ice_spike_line",
+     "name": "Ice Spike Line",
+     "text": "spikes burst along a line, 1.0 s",
+     "windup_s": 1.0,
+     "phase": false,
+     "damage_x": 1.0
+    },
+    {
+     "id": "frost_nova",
+     "name": "Frost Nova",
+     "text": "a ring that freezes for 1 s unless you roll, 1.2 s",
+     "windup_s": 1.0,
+     "phase": false,
+     "damage_x": 1.25
+    },
+    {
+     "id": "blizzard",
+     "name": "Blizzard",
+     "text": "at half health: fog and −50% stamina regen for 20 s, repeating every 60 s",
+     "windup_s": null,
+     "phase": true,
+     "damage_x": null
+    }
+   ]
+  },
+  "loot_table": "lt_kyrr",
+  "level": 30,
+  "damage": 275,
+  "respawn_s": 90,
+  "model": "SK_B_Kyrr",
+  "clips": [
+   "idle",
+   "walk",
+   "intro",
+   "move_ice_spike_line",
+   "move_frost_nova",
+   "move_blizzard",
+   "phase_roar",
+   "stagger",
+   "death"
+  ],
+  "was_sb2_reference_only": "Ra'thae the Ice King"
+ },
+ {
+  "id": "m_tide_crocodile",
+  "name": "Tide Crocodile",
+  "kind": "mob",
+  "floor": 4,
+  "rig": "Q",
+  "arch": "ambush",
+  "rank": 0.0,
+  "hp": 1500,
+  "exp": 71,
+  "gild": [
+   18,
+   42
+  ],
+  "attacks": [
+   "snap lunge",
+   "tail swipe"
+  ],
+  "beh": "Waits in the shallows",
+  "look": "Teal-scaled crocodile with barnacles on its back",
+  "mind": {
+   "type": "ambush",
+   "notice_m": 8,
+   "speed_mps": 8,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "snap_lunge",
+     "name": "snap lunge",
+     "reach_m": 3,
+     "arc_deg": 60,
+     "windup_s": 0.5,
+     "active_s": 0.25,
+     "recover_s": 0.9,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "tail_swipe",
+     "name": "tail swipe",
+     "reach_m": 3,
+     "arc_deg": 60,
+     "windup_s": 0.7,
+     "active_s": 0.25,
+     "recover_s": 1.1,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_tide_crocodile",
+  "level": 28,
+  "damage": 89,
+  "respawn_s": 30,
+  "model": "SK_M_TideCrocodile",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_snap_lunge",
+   "attack_tail_swipe",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_vine_strangler",
+  "name": "Vine Strangler",
+  "kind": "mob",
+  "floor": 4,
+  "rig": "P",
+  "arch": "caster",
+  "rank": 0.3,
+  "hp": 2150,
+  "exp": 99,
+  "gild": [
+   26,
+   61
+  ],
+  "attacks": [
+   "root grab",
+   "thorn whip"
+  ],
+  "beh": "Roots you in place for 1 s",
+  "look": "Walking knot of vines with a flower for a mouth",
+  "mind": {
+   "type": "caster",
+   "notice_m": 16,
+   "speed_mps": 4,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "root_grab",
+     "name": "root grab",
+     "reach_m": 12,
+     "arc_deg": 30,
+     "windup_s": 0.9,
+     "active_s": 0.3,
+     "recover_s": 1.1,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "thorn_whip",
+     "name": "thorn whip",
+     "reach_m": 12,
+     "arc_deg": 30,
+     "windup_s": 1.1,
+     "active_s": 0.3,
+     "recover_s": 1.3,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_vine_strangler",
+  "level": 31,
+  "damage": 134,
+  "respawn_s": 30,
+  "model": "SK_M_VineStrangler",
+  "clips": [
+   "idle",
+   "shamble",
+   "lurch",
+   "notice",
+   "attack_root_grab",
+   "attack_thorn_whip",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_canopy_ape",
+  "name": "Canopy Ape",
+  "kind": "mob",
+  "floor": 4,
+  "rig": "H",
+  "arch": "leaper",
+  "rank": 0.55,
+  "hp": 2900,
+  "exp": 129,
+  "gild": [
+   33,
+   77
+  ],
+  "attacks": [
+   "leap smash",
+   "fruit throw"
+  ],
+  "beh": "Drops from the canopy",
+  "look": "Long-armed green-furred ape with a mane of leaves",
+  "mind": {
+   "type": "leaper",
+   "notice_m": 14,
+   "speed_mps": 6.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "leap_smash",
+     "name": "leap smash",
+     "reach_m": 5,
+     "arc_deg": 50,
+     "windup_s": 0.6,
+     "active_s": 0.25,
+     "recover_s": 0.9,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "fruit_throw",
+     "name": "fruit throw",
+     "reach_m": 5,
+     "arc_deg": 50,
+     "windup_s": 0.8,
+     "active_s": 0.25,
+     "recover_s": 1.1,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_canopy_ape",
+  "level": 34,
+  "damage": 189,
+  "respawn_s": 30,
+  "model": "SK_M_CanopyApe",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_leap_smash",
+   "attack_fruit_throw",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_ruin_cub",
+  "name": "Ruin Cub",
+  "kind": "mob",
+  "floor": 4,
+  "rig": "Q",
+  "arch": "pack",
+  "rank": 0.8,
+  "hp": 3950,
+  "exp": 172,
+  "gild": [
+   40,
+   92
+  ],
+  "attacks": [
+   "pounce",
+   "claw flurry"
+  ],
+  "beh": "Fast; comes in threes",
+  "look": "Young lion with a stone mane, cracks glowing gold",
+  "mind": {
+   "type": "pack",
+   "notice_m": 16,
+   "speed_mps": 7.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "pounce",
+     "name": "pounce",
+     "reach_m": 2.2,
+     "arc_deg": 60,
+     "windup_s": 0.5,
+     "active_s": 0.2,
+     "recover_s": 0.6,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "claw_flurry",
+     "name": "claw flurry",
+     "reach_m": 2.2,
+     "arc_deg": 60,
+     "windup_s": 0.7,
+     "active_s": 0.2,
+     "recover_s": 0.8,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_ruin_cub",
+  "level": 37,
+  "damage": 266,
+  "respawn_s": 30,
+  "model": "SK_M_RuinCub",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_pounce",
+   "attack_claw_flurry",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_lion_guard",
+  "name": "Lion Guard",
+  "kind": "mob",
+  "floor": 4,
+  "rig": "H",
+  "arch": "guard",
+  "rank": 1.0,
+  "hp": 5000,
+  "exp": 214,
+  "gild": [
+   45,
+   105
+  ],
+  "attacks": [
+   "maul",
+   "roar"
+  ],
+  "beh": "Four guard the throne",
+  "look": "Stone-maned lion warrior with a curved blade",
+  "mind": {
+   "type": "guard",
+   "notice_m": 12,
+   "speed_mps": 5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "maul",
+     "name": "maul",
+     "reach_m": 2.6,
+     "arc_deg": 90,
+     "windup_s": 0.7,
+     "active_s": 0.25,
+     "recover_s": 0.8,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "roar",
+     "name": "roar",
+     "reach_m": 2.6,
+     "arc_deg": 90,
+     "windup_s": 0.9,
+     "active_s": 0.25,
+     "recover_s": 1.0,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_lion_guard",
+  "level": 39,
+  "damage": 350,
+  "respawn_s": 30,
+  "model": "SK_M_LionGuard",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_maul",
+   "attack_roar",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_rotgrub",
+  "name": "The Rotgrub",
+  "kind": "mini",
+  "floor": 4,
+  "rig": "S",
+  "hp": 20000,
+  "exp": 400,
+  "gild": [
+   200,
+   300
+  ],
+  "moves": [
+   [
+    "Burrow Burst",
+    "erupts under you, 0.9 s"
+   ],
+   [
+    "Spore Spit",
+    "a cloud that hurts over time"
+   ]
+  ],
+  "look": "Giant pale grub covered in mushrooms and glittering blue crystal shards",
+  "note": "The rare-crystal farm",
+  "mind": {
+   "type": "mini",
+   "notice_m": 20,
+   "speed_mps": 5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "burrow_burst",
+     "name": "Burrow Burst",
+     "text": "erupts under you, 0.9 s",
+     "windup_s": 0.9,
+     "phase": false,
+     "damage_x": 1.0
+    },
+    {
+     "id": "spore_spit",
+     "name": "Spore Spit",
+     "text": "a cloud that hurts over time",
+     "windup_s": null,
+     "phase": false,
+     "damage_x": 1.25
+    }
+   ]
+  },
+  "loot_table": "lt_rotgrub",
+  "level": 37,
+  "damage": 418,
+  "respawn_s": 45,
+  "model": "SK_M_Rotgrub",
+  "clips": [
+   "idle",
+   "slither",
+   "burrow",
+   "notice",
+   "move_burrow_burst",
+   "move_spore_spit",
+   "hit",
+   "death"
+  ],
+  "was_sb2_reference_only": "Rotling"
+ },
+ {
+  "id": "b_saberjaw",
+  "name": "Saberjaw, the Ruin Lion",
+  "kind": "boss",
+  "floor": 4,
+  "rig": "Q",
+  "hp": 45000,
+  "exp": 800,
+  "gild": [
+   400,
+   600
+  ],
+  "moves": [
+   [
+    "Pounce",
+    "a long leap, 1.0 s"
+   ],
+   [
+    "Knockback Roar",
+    "a ring, 1.1 s"
+   ],
+   [
+    "Rake Combo",
+    "three claws, 0.6 s each"
+   ]
+  ],
+  "look": "Huge lion with a stone-plated mane, saber fangs and golden eyes",
+  "guards": "4 Lion Guards (join at half health)",
+  "mind": {
+   "type": "boss",
+   "notice_m": 20,
+   "speed_mps": 6.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "pounce",
+     "name": "Pounce",
+     "text": "a long leap, 1.0 s",
+     "windup_s": 1.0,
+     "phase": false,
+     "damage_x": 1.0
+    },
+    {
+     "id": "knockback_roar",
+     "name": "Knockback Roar",
+     "text": "a ring, 1.1 s",
+     "windup_s": 1.1,
+     "phase": false,
+     "damage_x": 1.25
+    },
+    {
+     "id": "rake_combo",
+     "name": "Rake Combo",
+     "text": "three claws, 0.6 s each",
+     "windup_s": 0.6,
+     "phase": false,
+     "damage_x": 1.5
+    }
+   ]
+  },
+  "loot_table": "lt_saberjaw",
+  "level": 40,
+  "damage": 522,
+  "respawn_s": 90,
+  "model": "SK_B_Saberjaw",
+  "clips": [
+   "idle",
+   "walk",
+   "intro",
+   "move_pounce",
+   "move_knockback_roar",
+   "move_rake_combo",
+   "phase_roar",
+   "stagger",
+   "death"
+  ],
+  "was_sb2_reference_only": "Irath the Lion"
+ },
+ {
+  "id": "m_dune_jackal",
+  "name": "Dune Jackal",
+  "kind": "mob",
+  "floor": 5,
+  "rig": "Q",
+  "arch": "pack",
+  "rank": 0.0,
+  "hp": 3000,
+  "exp": 129,
+  "gild": [
+   23,
+   55
+  ],
+  "attacks": [
+   "bite combo",
+   "howl"
+  ],
+  "beh": "Pairs",
+  "look": "Lean sand-coloured jackal with dark stripes",
+  "mind": {
+   "type": "pack",
+   "notice_m": 16,
+   "speed_mps": 7.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "bite_combo",
+     "name": "bite combo",
+     "reach_m": 2.2,
+     "arc_deg": 60,
+     "windup_s": 0.5,
+     "active_s": 0.2,
+     "recover_s": 0.6,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "howl",
+     "name": "howl",
+     "reach_m": 2.2,
+     "arc_deg": 60,
+     "windup_s": 0.7,
+     "active_s": 0.2,
+     "recover_s": 0.8,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_dune_jackal",
+  "level": 38,
+  "damage": 149,
+  "respawn_s": 30,
+  "model": "SK_M_DuneJackal",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_bite_combo",
+   "attack_howl",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_mirage_wisp",
+  "name": "Mirage Wisp",
+  "kind": "mob",
+  "floor": 5,
+  "rig": "F",
+  "arch": "caster",
+  "rank": 0.25,
+  "hp": 3950,
+  "exp": 166,
+  "gild": [
+   32,
+   75
+  ],
+  "attacks": [
+   "sun bolt",
+   "mirror"
+  ],
+  "beh": "Makes two fake copies that vanish when hit",
+  "look": "Shimmering heat-haze spirit shaped like a robed figure",
+  "mind": {
+   "type": "caster",
+   "notice_m": 16,
+   "speed_mps": 4,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "sun_bolt",
+     "name": "sun bolt",
+     "reach_m": 12,
+     "arc_deg": 30,
+     "windup_s": 0.9,
+     "active_s": 0.3,
+     "recover_s": 1.1,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "mirror",
+     "name": "mirror",
+     "reach_m": 12,
+     "arc_deg": 30,
+     "windup_s": 1.1,
+     "active_s": 0.3,
+     "recover_s": 1.3,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_mirage_wisp",
+  "level": 41,
+  "damage": 209,
+  "respawn_s": 30,
+  "model": "SK_M_MirageWisp",
+  "clips": [
+   "hover",
+   "fly",
+   "dive",
+   "notice",
+   "attack_sun_bolt",
+   "attack_mirror",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_sand_wyrmling",
+  "name": "Sand Wyrmling",
+  "kind": "mob",
+  "floor": 5,
+  "rig": "S",
+  "arch": "ambush",
+  "rank": 0.5,
+  "hp": 5200,
+  "exp": 215,
+  "gild": [
+   41,
+   96
+  ],
+  "attacks": [
+   "burrow bite",
+   "sand spit"
+  ],
+  "beh": "Burrows and bites up from below",
+  "look": "Small burrowing sand serpent with a shovel snout",
+  "mind": {
+   "type": "ambush",
+   "notice_m": 8,
+   "speed_mps": 8,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "burrow_bite",
+     "name": "burrow bite",
+     "reach_m": 3,
+     "arc_deg": 60,
+     "windup_s": 0.5,
+     "active_s": 0.25,
+     "recover_s": 0.9,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "sand_spit",
+     "name": "sand spit",
+     "reach_m": 3,
+     "arc_deg": 60,
+     "windup_s": 0.7,
+     "active_s": 0.25,
+     "recover_s": 1.1,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_sand_wyrmling",
+  "level": 44,
+  "damage": 295,
+  "respawn_s": 30,
+  "model": "SK_M_SandWyrmling",
+  "clips": [
+   "idle",
+   "slither",
+   "burrow",
+   "notice",
+   "attack_burrow_bite",
+   "attack_sand_spit",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_cactus_brute",
+  "name": "Cactus Brute",
+  "kind": "mob",
+  "floor": 5,
+  "rig": "P",
+  "arch": "tank",
+  "rank": 0.75,
+  "hp": 6850,
+  "exp": 279,
+  "gild": [
+   50,
+   116
+  ],
+  "attacks": [
+   "spine burst",
+   "arm slam"
+  ],
+  "beh": "Thorns: attackers take 5% of their own hit",
+  "look": "Hulking cactus creature with spines and a crown of flowers",
+  "mind": {
+   "type": "tank",
+   "notice_m": 10,
+   "speed_mps": 4.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "spine_burst",
+     "name": "spine burst",
+     "reach_m": 3,
+     "arc_deg": 120,
+     "windup_s": 0.8,
+     "active_s": 0.3,
+     "recover_s": 1.0,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "arm_slam",
+     "name": "arm slam",
+     "reach_m": 3,
+     "arc_deg": 120,
+     "windup_s": 1.0,
+     "active_s": 0.3,
+     "recover_s": 1.2,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_cactus_brute",
+  "level": 46,
+  "damage": 416,
+  "respawn_s": 30,
+  "model": "SK_M_CactusBrute",
+  "clips": [
+   "idle",
+   "shamble",
+   "lurch",
+   "notice",
+   "attack_spine_burst",
+   "attack_arm_slam",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_centaur_lancer",
+  "name": "Centaur Lancer",
+  "kind": "mob",
+  "floor": 5,
+  "rig": "H",
+  "arch": "charger",
+  "rank": 1.0,
+  "hp": 9000,
+  "exp": 359,
+  "gild": [
+   59,
+   137
+  ],
+  "attacks": [
+   "lance charge",
+   "spear thrust"
+  ],
+  "beh": "Long charges across open ground",
+  "look": "Desert centaur with a long lance, a turban and bronze armor",
+  "mind": {
+   "type": "charger",
+   "notice_m": 14,
+   "speed_mps": 7,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "lance_charge",
+     "name": "lance charge",
+     "reach_m": 3,
+     "arc_deg": 40,
+     "windup_s": 0.6,
+     "active_s": 0.3,
+     "recover_s": 0.8,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "spear_thrust",
+     "name": "spear thrust",
+     "reach_m": 3,
+     "arc_deg": 40,
+     "windup_s": 0.8,
+     "active_s": 0.3,
+     "recover_s": 1.0,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_centaur_lancer",
+  "level": 49,
+  "damage": 586,
+  "respawn_s": 30,
+  "model": "SK_M_CentaurLancer",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_lance_charge",
+   "attack_spear_thrust",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_dune_stinger",
+  "name": "Dune Stinger",
+  "kind": "mini",
+  "floor": 5,
+  "rig": "I",
+  "hp": 35000,
+  "exp": 650,
+  "gild": [
+   250,
+   400
+  ],
+  "moves": [
+   [
+    "Poison Tail",
+    "3% health a second for 4 s, 0.8 s wind-up"
+   ],
+   [
+    "Pincer Combo",
+    "two snaps"
+   ],
+   [
+    "Burrow",
+    "resurfaces under you"
+   ]
+  ],
+  "look": "Giant sand-gold scorpion with a glowing poison tail",
+  "note": "",
+  "mind": {
+   "type": "mini",
+   "notice_m": 20,
+   "speed_mps": 4.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "poison_tail",
+     "name": "Poison Tail",
+     "text": "3% health a second for 4 s, 0.8 s wind-up",
+     "windup_s": 4.0,
+     "phase": false,
+     "damage_x": 1.0
+    },
+    {
+     "id": "pincer_combo",
+     "name": "Pincer Combo",
+     "text": "two snaps",
+     "windup_s": null,
+     "phase": false,
+     "damage_x": 1.25
+    },
+    {
+     "id": "burrow",
+     "name": "Burrow",
+     "text": "resurfaces under you",
+     "windup_s": null,
+     "phase": false,
+     "damage_x": 1.5
+    }
+   ]
+  },
+  "loot_table": "lt_dune_stinger",
+  "level": 47,
+  "damage": 699,
+  "respawn_s": 45,
+  "model": "SK_M_DuneStinger",
+  "clips": [
+   "idle",
+   "walk",
+   "scuttle",
+   "notice",
+   "move_poison_tail",
+   "move_pincer_combo",
+   "move_burrow",
+   "hit",
+   "death"
+  ],
+  "was_sb2_reference_only": "Sand Scorpion"
+ },
+ {
+  "id": "b_khaztar",
+  "name": "Khaztar, the Dune Centurion",
+  "kind": "boss",
+  "floor": 5,
+  "rig": "H",
+  "hp": 80000,
+  "exp": 1300,
+  "gild": [
+   500,
+   800
+  ],
+  "moves": [
+   [
+    "Lance Charge",
+    "a long line, 1.1 s"
+   ],
+   [
+    "Spear Volley",
+    "an arc of five spears, 0.9 s"
+   ],
+   [
+    "Sandstorm",
+    "at half health: fog, and 3 Centaur Lancers join"
+   ]
+  ],
+  "look": "Towering centaur chieftain in bronze sun armor, with a great lance and a plumed helm",
+  "guards": "2 Centaur Lancers",
+  "mind": {
+   "type": "boss",
+   "notice_m": 20,
+   "speed_mps": 5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "lance_charge",
+     "name": "Lance Charge",
+     "text": "a long line, 1.1 s",
+     "windup_s": 1.1,
+     "phase": false,
+     "damage_x": 1.0
+    },
+    {
+     "id": "spear_volley",
+     "name": "Spear Volley",
+     "text": "an arc of five spears, 0.9 s",
+     "windup_s": 0.9,
+     "phase": false,
+     "damage_x": 1.25
+    },
+    {
+     "id": "sandstorm",
+     "name": "Sandstorm",
+     "text": "at half health: fog, and 3 Centaur Lancers join",
+     "windup_s": null,
+     "phase": true,
+     "damage_x": null
+    }
+   ]
+  },
+  "loot_table": "lt_khaztar",
+  "level": 50,
+  "damage": 874,
+  "respawn_s": 90,
+  "model": "SK_B_Khaztar",
+  "clips": [
+   "idle",
+   "walk",
+   "intro",
+   "move_lance_charge",
+   "move_spear_volley",
+   "move_sandstorm",
+   "phase_roar",
+   "stagger",
+   "death"
+  ],
+  "was_sb2_reference_only": "Sa'jun the Centurian Chieftain"
+ },
+ {
+  "id": "m_sporeling",
+  "name": "Sporeling",
+  "kind": "mob",
+  "floor": 7,
+  "rig": "P",
+  "arch": "swarm",
+  "rank": 0.0,
+  "hp": 6000,
+  "exp": 241,
+  "gild": [
+   29,
+   67
+  ],
+  "attacks": [
+   "headbutt",
+   "spore pop"
+  ],
+  "beh": "On death it puffs spores that slow 20% for 2 s",
+  "look": "Waddling mushroom child with a purple cap",
+  "mind": {
+   "type": "swarm",
+   "notice_m": 12,
+   "speed_mps": 6.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "headbutt",
+     "name": "headbutt",
+     "reach_m": 1.5,
+     "arc_deg": 60,
+     "windup_s": 0.4,
+     "active_s": 0.15,
+     "recover_s": 0.5,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "spore_pop",
+     "name": "spore pop",
+     "reach_m": 1.5,
+     "arc_deg": 60,
+     "windup_s": 0.6,
+     "active_s": 0.15,
+     "recover_s": 0.7,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_sporeling",
+  "level": 48,
+  "damage": 267,
+  "respawn_s": 30,
+  "model": "SK_M_Sporeling",
+  "clips": [
+   "idle",
+   "shamble",
+   "lurch",
+   "notice",
+   "attack_headbutt",
+   "attack_spore_pop",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_glowcap_moth",
+  "name": "Glowcap Moth",
+  "kind": "mob",
+  "floor": 7,
+  "rig": "F",
+  "arch": "flyer",
+  "rank": 0.3,
+  "hp": 8350,
+  "exp": 328,
+  "gild": [
+   42,
+   97
+  ],
+  "attacks": [
+   "blinding dust",
+   "wing slash"
+  ],
+  "beh": "Its dust dims your view for 1.5 s",
+  "look": "Large moth with glowing violet eye-spots on its wings",
+  "mind": {
+   "type": "flyer",
+   "notice_m": 18,
+   "speed_mps": 6,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "blinding_dust",
+     "name": "blinding dust",
+     "reach_m": 2.5,
+     "arc_deg": 50,
+     "windup_s": 0.6,
+     "active_s": 0.25,
+     "recover_s": 0.8,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "wing_slash",
+     "name": "wing slash",
+     "reach_m": 2.5,
+     "arc_deg": 50,
+     "windup_s": 0.8,
+     "active_s": 0.25,
+     "recover_s": 1.0,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_glowcap_moth",
+  "level": 52,
+  "damage": 403,
+  "respawn_s": 30,
+  "model": "SK_M_GlowcapMoth",
+  "clips": [
+   "hover",
+   "fly",
+   "dive",
+   "notice",
+   "attack_blinding_dust",
+   "attack_wing_slash",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_mire_toad",
+  "name": "Mire Toad",
+  "kind": "mob",
+  "floor": 7,
+  "rig": "Q",
+  "arch": "ranged",
+  "rank": 0.5,
+  "hp": 10500,
+  "exp": 405,
+  "gild": [
+   50,
+   118
+  ],
+  "attacks": [
+   "tongue pull",
+   "belly flop"
+  ],
+  "beh": "Pulls you 4 m toward it",
+  "look": "Fat swamp toad with mossy warts and a long tongue",
+  "mind": {
+   "type": "ranged",
+   "notice_m": 20,
+   "speed_mps": 4,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "tongue_pull",
+     "name": "tongue pull",
+     "reach_m": 14,
+     "arc_deg": 20,
+     "windup_s": 0.8,
+     "active_s": 0.3,
+     "recover_s": 1.0,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "belly_flop",
+     "name": "belly flop",
+     "reach_m": 14,
+     "arc_deg": 20,
+     "windup_s": 1.0,
+     "active_s": 0.3,
+     "recover_s": 1.2,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_mire_toad",
+  "level": 55,
+  "damage": 530,
+  "respawn_s": 30,
+  "model": "SK_M_MireToad",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_tongue_pull",
+   "attack_belly_flop",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_bog_lurker",
+  "name": "Bog Lurker",
+  "kind": "mob",
+  "floor": 7,
+  "rig": "S",
+  "arch": "ambush",
+  "rank": 0.75,
+  "hp": 13500,
+  "exp": 513,
+  "gild": [
+   61,
+   143
+  ],
+  "attacks": [
+   "surge",
+   "drag"
+  ],
+  "beh": "Rises from the water",
+  "look": "Slimy swamp creature with eyes on stalks",
+  "mind": {
+   "type": "ambush",
+   "notice_m": 8,
+   "speed_mps": 8,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "surge",
+     "name": "surge",
+     "reach_m": 3,
+     "arc_deg": 60,
+     "windup_s": 0.5,
+     "active_s": 0.25,
+     "recover_s": 0.9,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "drag",
+     "name": "drag",
+     "reach_m": 3,
+     "arc_deg": 60,
+     "windup_s": 0.7,
+     "active_s": 0.25,
+     "recover_s": 1.1,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_bog_lurker",
+  "level": 58,
+  "damage": 747,
+  "respawn_s": 30,
+  "model": "SK_M_BogLurker",
+  "clips": [
+   "idle",
+   "slither",
+   "burrow",
+   "notice",
+   "attack_surge",
+   "attack_drag",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_fungal_knight",
+  "name": "Fungal Knight",
+  "kind": "mob",
+  "floor": 7,
+  "rig": "H",
+  "arch": "guard",
+  "rank": 1.0,
+  "hp": 18000,
+  "exp": 673,
+  "gild": [
+   72,
+   168
+  ],
+  "attacks": [
+   "mace sweep",
+   "spore shield"
+  ],
+  "beh": "Its spore shield blocks the front for 2 s",
+  "look": "Armor overgrown with mushrooms, a mace, glowing gills under the helm",
+  "mind": {
+   "type": "guard",
+   "notice_m": 12,
+   "speed_mps": 5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "mace_sweep",
+     "name": "mace sweep",
+     "reach_m": 2.6,
+     "arc_deg": 90,
+     "windup_s": 0.7,
+     "active_s": 0.25,
+     "recover_s": 0.8,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "spore_shield",
+     "name": "spore shield",
+     "reach_m": 2.6,
+     "arc_deg": 90,
+     "windup_s": 0.9,
+     "active_s": 0.25,
+     "recover_s": 1.0,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_fungal_knight",
+  "level": 61,
+  "damage": 1052,
+  "respawn_s": 30,
+  "model": "SK_M_FungalKnight",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_mace_sweep",
+   "attack_spore_shield",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_bog_toad_king",
+  "name": "Bog Toad King",
+  "kind": "mini",
+  "floor": 7,
+  "rig": "Q",
+  "hp": 70000,
+  "exp": 1050,
+  "gild": [
+   300,
+   500
+  ],
+  "moves": [
+   [
+    "Swallow",
+    "grabs and swallows you; hit 5 times to escape"
+   ],
+   [
+    "Royal Belly Flop",
+    "a big ring, 1.2 s"
+   ]
+  ],
+  "look": "Gigantic toad with a crown of lily pads and a jewelled belly",
+  "note": "",
+  "mind": {
+   "type": "mini",
+   "notice_m": 20,
+   "speed_mps": 6.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "swallow",
+     "name": "Swallow",
+     "text": "grabs and swallows you; hit 5 times to escape",
+     "windup_s": null,
+     "phase": false,
+     "damage_x": 1.0
+    },
+    {
+     "id": "royal_belly_flop",
+     "name": "Royal Belly Flop",
+     "text": "a big ring, 1.2 s",
+     "windup_s": 1.2,
+     "phase": false,
+     "damage_x": 1.25
+    }
+   ]
+  },
+  "loot_table": "lt_bog_toad_king",
+  "level": 59,
+  "damage": 1256,
+  "respawn_s": 45,
+  "model": "SK_M_BogToadKing",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "move_swallow",
+   "move_royal_belly_flop",
+   "hit",
+   "death"
+  ],
+  "was_sb2_reference_only": "Frogazoid"
+ },
+ {
+  "id": "b_sporegut",
+  "name": "Sporegut, the Toadstool Colossus",
+  "kind": "boss",
+  "floor": 7,
+  "rig": "P",
+  "hp": 150000,
+  "exp": 2100,
+  "gild": [
+   600,
+   1000
+  ],
+  "moves": [
+   [
+    "Spore Cloud",
+    "zones that hurt over time, 1.0 s"
+   ],
+   [
+    "Belly Slam",
+    "a ring, 1.2 s"
+   ],
+   [
+    "Endless Split",
+    "at half health he splits off 4 Sporelings every 20 s"
+   ]
+  ],
+  "look": "Colossal walking toadstool with a gaping belly mouth and drifting spore clouds",
+  "guards": "none",
+  "mind": {
+   "type": "boss",
+   "notice_m": 20,
+   "speed_mps": 3.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "spore_cloud",
+     "name": "Spore Cloud",
+     "text": "zones that hurt over time, 1.0 s",
+     "windup_s": 1.0,
+     "phase": false,
+     "damage_x": 1.0
+    },
+    {
+     "id": "belly_slam",
+     "name": "Belly Slam",
+     "text": "a ring, 1.2 s",
+     "windup_s": 1.2,
+     "phase": false,
+     "damage_x": 1.25
+    },
+    {
+     "id": "endless_split",
+     "name": "Endless Split",
+     "text": "at half health he splits off 4 Sporelings every 20 s",
+     "windup_s": null,
+     "phase": true,
+     "damage_x": null
+    }
+   ]
+  },
+  "loot_table": "lt_sporegut",
+  "level": 62,
+  "damage": 1570,
+  "respawn_s": 90,
+  "model": "SK_B_Sporegut",
+  "clips": [
+   "idle",
+   "shamble",
+   "intro",
+   "move_spore_cloud",
+   "move_belly_slam",
+   "move_endless_split",
+   "phase_roar",
+   "stagger",
+   "death"
+  ],
+  "was_sb2_reference_only": "Smashroom the Mushroom Behemoth"
+ },
+ {
+  "id": "m_petal_sprite",
+  "name": "Petal Sprite",
+  "kind": "mob",
+  "floor": 8,
+  "rig": "F",
+  "arch": "flyer",
+  "rank": 0.0,
+  "hp": 12000,
+  "exp": 451,
+  "gild": [
+   34,
+   80
+  ],
+  "attacks": [
+   "petal dart",
+   "blink"
+  ],
+  "beh": "Blinks away when hit twice",
+  "look": "Tiny winged sprite wrapped in pink petals",
+  "mind": {
+   "type": "flyer",
+   "notice_m": 18,
+   "speed_mps": 6,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "petal_dart",
+     "name": "petal dart",
+     "reach_m": 2.5,
+     "arc_deg": 50,
+     "windup_s": 0.6,
+     "active_s": 0.25,
+     "recover_s": 0.8,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "blink",
+     "name": "blink",
+     "reach_m": 2.5,
+     "arc_deg": 50,
+     "windup_s": 0.8,
+     "active_s": 0.25,
+     "recover_s": 1.0,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_petal_sprite",
+  "level": 60,
+  "damage": 415,
+  "respawn_s": 30,
+  "model": "SK_M_PetalSprite",
+  "clips": [
+   "hover",
+   "fly",
+   "dive",
+   "notice",
+   "attack_petal_dart",
+   "attack_blink",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_bramble_boar",
+  "name": "Bramble Boar",
+  "kind": "mob",
+  "floor": 8,
+  "rig": "Q",
+  "arch": "charger",
+  "rank": 0.3,
+  "hp": 16500,
+  "exp": 608,
+  "gild": [
+   50,
+   116
+  ],
+  "attacks": [
+   "thorn charge",
+   "gore"
+  ],
+  "beh": "Long charges",
+  "look": "Boar with a back of flowering brambles",
+  "mind": {
+   "type": "charger",
+   "notice_m": 14,
+   "speed_mps": 7,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "thorn_charge",
+     "name": "thorn charge",
+     "reach_m": 3,
+     "arc_deg": 40,
+     "windup_s": 0.6,
+     "active_s": 0.3,
+     "recover_s": 0.8,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "gore",
+     "name": "gore",
+     "reach_m": 3,
+     "arc_deg": 40,
+     "windup_s": 0.8,
+     "active_s": 0.3,
+     "recover_s": 1.0,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_bramble_boar",
+  "level": 64,
+  "damage": 626,
+  "respawn_s": 30,
+  "model": "SK_M_BrambleBoar",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_thorn_charge",
+   "attack_gore",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_grove_wanderer",
+  "name": "Grove Wanderer",
+  "kind": "mob",
+  "floor": 8,
+  "rig": "H",
+  "arch": "support",
+  "rank": 0.5,
+  "hp": 20500,
+  "exp": 745,
+  "gild": [
+   60,
+   140
+  ],
+  "attacks": [
+   "staff strike",
+   "mend"
+  ],
+  "beh": "Heals nearby mobs 5% every 2 s: kill it first",
+  "look": "Robed tree-spirit pilgrim with a lantern staff",
+  "mind": {
+   "type": "support",
+   "notice_m": 16,
+   "speed_mps": 4,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "staff_strike",
+     "name": "staff strike",
+     "reach_m": 8,
+     "arc_deg": 360,
+     "windup_s": 0.9,
+     "active_s": 0.3,
+     "recover_s": 1.2,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "mend",
+     "name": "mend",
+     "reach_m": 8,
+     "arc_deg": 360,
+     "windup_s": 1.1,
+     "active_s": 0.3,
+     "recover_s": 1.4,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_grove_wanderer",
+  "level": 67,
+  "damage": 824,
+  "respawn_s": 30,
+  "model": "SK_M_GroveWanderer",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_staff_strike",
+   "attack_mend",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_featherless_griffin",
+  "name": "Featherless Griffin",
+  "kind": "mob",
+  "floor": 8,
+  "rig": "Q",
+  "arch": "pack",
+  "rank": 0.75,
+  "hp": 27000,
+  "exp": 965,
+  "gild": [
+   73,
+   170
+  ],
+  "attacks": [
+   "beak lunge",
+   "wing buffet"
+  ],
+  "beh": "Young griffins that run in pairs",
+  "look": "Young griffin with patchy down and no flight feathers yet",
+  "mind": {
+   "type": "pack",
+   "notice_m": 16,
+   "speed_mps": 7.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "beak_lunge",
+     "name": "beak lunge",
+     "reach_m": 2.2,
+     "arc_deg": 60,
+     "windup_s": 0.5,
+     "active_s": 0.2,
+     "recover_s": 0.6,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "wing_buffet",
+     "name": "wing buffet",
+     "reach_m": 2.2,
+     "arc_deg": 60,
+     "windup_s": 0.7,
+     "active_s": 0.2,
+     "recover_s": 0.8,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_featherless_griffin",
+  "level": 71,
+  "damage": 1161,
+  "respawn_s": 30,
+  "model": "SK_M_FeatherlessGriffin",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_beak_lunge",
+   "attack_wing_buffet",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_briar_golem",
+  "name": "Briar Golem",
+  "kind": "mob",
+  "floor": 8,
+  "rig": "H",
+  "arch": "tank",
+  "rank": 1.0,
+  "hp": 35000,
+  "exp": 1235,
+  "gild": [
+   86,
+   200
+  ],
+  "attacks": [
+   "root slam",
+   "boulder throw"
+  ],
+  "beh": "Slow; throws boulders at range",
+  "look": "Golem of stone and thorny vines with flowers growing from its cracks",
+  "mind": {
+   "type": "tank",
+   "notice_m": 10,
+   "speed_mps": 4.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "root_slam",
+     "name": "root slam",
+     "reach_m": 3,
+     "arc_deg": 120,
+     "windup_s": 0.8,
+     "active_s": 0.3,
+     "recover_s": 1.0,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "boulder_throw",
+     "name": "boulder throw",
+     "reach_m": 3,
+     "arc_deg": 120,
+     "windup_s": 1.0,
+     "active_s": 0.3,
+     "recover_s": 1.2,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_briar_golem",
+  "level": 74,
+  "damage": 1636,
+  "respawn_s": 30,
+  "model": "SK_M_BriarGolem",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_root_slam",
+   "attack_boulder_throw",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_skywing_griffin",
+  "name": "Skywing Griffin",
+  "kind": "mini",
+  "floor": 8,
+  "rig": "F",
+  "hp": 140000,
+  "exp": 1700,
+  "gild": [
+   350,
+   600
+  ],
+  "moves": [
+   [
+    "Dive Bomb",
+    "from the sky, 1.0 s"
+   ],
+   [
+    "Gust",
+    "knocks you back"
+   ],
+   [
+    "Feather Storm",
+    "a cone of feathers"
+   ]
+  ],
+  "look": "Majestic white griffin with gold-tipped wings",
+  "note": "",
+  "mind": {
+   "type": "mini",
+   "notice_m": 20,
+   "speed_mps": 6,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "dive_bomb",
+     "name": "Dive Bomb",
+     "text": "from the sky, 1.0 s",
+     "windup_s": 1.0,
+     "phase": false,
+     "damage_x": 1.0
+    },
+    {
+     "id": "gust",
+     "name": "Gust",
+     "text": "knocks you back",
+     "windup_s": null,
+     "phase": false,
+     "damage_x": 1.25
+    },
+    {
+     "id": "feather_storm",
+     "name": "Feather Storm",
+     "text": "a cone of feathers",
+     "windup_s": null,
+     "phase": false,
+     "damage_x": 1.5
+    }
+   ]
+  },
+  "loot_table": "lt_skywing_griffin",
+  "level": 71,
+  "damage": 1954,
+  "respawn_s": 45,
+  "model": "SK_M_SkywingGriffin",
+  "clips": [
+   "hover",
+   "fly",
+   "dive",
+   "notice",
+   "move_dive_bomb",
+   "move_gust",
+   "move_feather_storm",
+   "hit",
+   "death"
+  ],
+  "was_sb2_reference_only": "Hippogriff"
+ },
+ {
+  "id": "b_old_thornback",
+  "name": "Old Thornback, the Grove Titan",
+  "kind": "boss",
+  "floor": 8,
+  "rig": "P",
+  "hp": 300000,
+  "exp": 3400,
+  "gild": [
+   700,
+   1200
+  ],
+  "moves": [
+   [
+    "Root Eruption",
+    "roots burst along lines, 1.1 s"
+   ],
+   [
+    "Tree Throw",
+    "a thrown tree, 1.3 s"
+   ],
+   [
+    "Bark Armor",
+    "at half health front hits deal only 20%: hit him from behind"
+   ]
+  ],
+  "look": "Giant ancient tree-titan with a thorny back and blossoms in its branches",
+  "guards": "none",
+  "mind": {
+   "type": "boss",
+   "notice_m": 20,
+   "speed_mps": 3.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "root_eruption",
+     "name": "Root Eruption",
+     "text": "roots burst along lines, 1.1 s",
+     "windup_s": 1.1,
+     "phase": false,
+     "damage_x": 1.0
+    },
+    {
+     "id": "tree_throw",
+     "name": "Tree Throw",
+     "text": "a thrown tree, 1.3 s",
+     "windup_s": 1.3,
+     "phase": false,
+     "damage_x": 1.25
+    },
+    {
+     "id": "bark_armor",
+     "name": "Bark Armor",
+     "text": "at half health front hits deal only 20%: hit him from behind",
+     "windup_s": null,
+     "phase": true,
+     "damage_x": null
+    }
+   ]
+  },
+  "loot_table": "lt_old_thornback",
+  "level": 75,
+  "damage": 2442,
+  "respawn_s": 90,
+  "model": "SK_B_OldThornback",
+  "clips": [
+   "idle",
+   "shamble",
+   "intro",
+   "move_root_eruption",
+   "move_tree_throw",
+   "move_bark_armor",
+   "phase_roar",
+   "stagger",
+   "death"
+  ],
+  "was_sb2_reference_only": "Formaug the Jungle Giant"
+ },
+ {
+  "id": "m_ash_imp",
+  "name": "Ash Imp",
+  "kind": "mob",
+  "floor": 9,
+  "rig": "H",
+  "arch": "swarm",
+  "rank": 0.0,
+  "hp": 25000,
+  "exp": 890,
+  "gild": [
+   40,
+   92
+  ],
+  "attacks": [
+   "firebrand poke",
+   "blink"
+  ],
+  "beh": "Swarms of five",
+  "look": "Small ash-grey imp with ember eyes and a burning stick",
+  "mind": {
+   "type": "swarm",
+   "notice_m": 12,
+   "speed_mps": 6.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "firebrand_poke",
+     "name": "firebrand poke",
+     "reach_m": 1.5,
+     "arc_deg": 60,
+     "windup_s": 0.4,
+     "active_s": 0.15,
+     "recover_s": 0.5,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "blink",
+     "name": "blink",
+     "reach_m": 1.5,
+     "arc_deg": 60,
+     "windup_s": 0.6,
+     "active_s": 0.15,
+     "recover_s": 0.7,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_ash_imp",
+  "level": 72,
+  "damage": 608,
+  "respawn_s": 30,
+  "model": "SK_M_AshImp",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_firebrand_poke",
+   "attack_blink",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_ember_hound",
+  "name": "Ember Hound",
+  "kind": "mob",
+  "floor": 9,
+  "rig": "Q",
+  "arch": "pack",
+  "rank": 0.3,
+  "hp": 34000,
+  "exp": 1186,
+  "gild": [
+   57,
+   134
+  ],
+  "attacks": [
+   "fire bite",
+   "flame dash"
+  ],
+  "beh": "Packs of three",
+  "look": "Hound with cracked obsidian skin glowing with lava",
+  "mind": {
+   "type": "pack",
+   "notice_m": 16,
+   "speed_mps": 7.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "fire_bite",
+     "name": "fire bite",
+     "reach_m": 2.2,
+     "arc_deg": 60,
+     "windup_s": 0.5,
+     "active_s": 0.2,
+     "recover_s": 0.6,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "flame_dash",
+     "name": "flame dash",
+     "reach_m": 2.2,
+     "arc_deg": 60,
+     "windup_s": 0.7,
+     "active_s": 0.2,
+     "recover_s": 0.8,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_ember_hound",
+  "level": 77,
+  "damage": 917,
+  "respawn_s": 30,
+  "model": "SK_M_EmberHound",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_fire_bite",
+   "attack_flame_dash",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_lava_crawler",
+  "name": "Lava Crawler",
+  "kind": "mob",
+  "floor": 9,
+  "rig": "Q",
+  "arch": "tank",
+  "rank": 0.5,
+  "hp": 42000,
+  "exp": 1448,
+  "gild": [
+   69,
+   162
+  ],
+  "attacks": [
+   "shell slam",
+   "burning trail"
+  ],
+  "beh": "Leaves a trail of fire",
+  "look": "Turtle-like crawler with a molten shell",
+  "mind": {
+   "type": "tank",
+   "notice_m": 10,
+   "speed_mps": 4.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "shell_slam",
+     "name": "shell slam",
+     "reach_m": 3,
+     "arc_deg": 120,
+     "windup_s": 0.8,
+     "active_s": 0.3,
+     "recover_s": 1.0,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "burning_trail",
+     "name": "burning trail",
+     "reach_m": 3,
+     "arc_deg": 120,
+     "windup_s": 1.0,
+     "active_s": 0.3,
+     "recover_s": 1.2,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_lava_crawler",
+  "level": 80,
+  "damage": 1206,
+  "respawn_s": 30,
+  "model": "SK_M_LavaCrawler",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_shell_slam",
+   "attack_burning_trail",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_fallen_chorister",
+  "name": "Fallen Chorister",
+  "kind": "mob",
+  "floor": 9,
+  "rig": "F",
+  "arch": "ranged",
+  "rank": 0.75,
+  "hp": 54000,
+  "exp": 1842,
+  "gild": [
+   84,
+   196
+  ],
+  "attacks": [
+   "wailing note",
+   "dirge bolt"
+  ],
+  "beh": "Its note is an expanding ring",
+  "look": "Hovering hooded wraith in tattered choir robes, mouth open in song",
+  "mind": {
+   "type": "ranged",
+   "notice_m": 20,
+   "speed_mps": 4,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "wailing_note",
+     "name": "wailing note",
+     "reach_m": 14,
+     "arc_deg": 20,
+     "windup_s": 0.8,
+     "active_s": 0.3,
+     "recover_s": 1.0,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "dirge_bolt",
+     "name": "dirge bolt",
+     "reach_m": 14,
+     "arc_deg": 20,
+     "windup_s": 1.0,
+     "active_s": 0.3,
+     "recover_s": 1.2,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_fallen_chorister",
+  "level": 83,
+  "damage": 1700,
+  "respawn_s": 30,
+  "model": "SK_M_FallenChorister",
+  "clips": [
+   "hover",
+   "fly",
+   "dive",
+   "notice",
+   "attack_wailing_note",
+   "attack_dirge_bolt",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_bell_gargoyle",
+  "name": "Bell Gargoyle",
+  "kind": "mob",
+  "floor": 9,
+  "rig": "F",
+  "arch": "flyer",
+  "rank": 1.0,
+  "hp": 70000,
+  "exp": 2354,
+  "gild": [
+   99,
+   231
+  ],
+  "attacks": [
+   "perch dive",
+   "stone wing sweep"
+  ],
+  "beh": "Dives from the cathedral's ledges",
+  "look": "Stone gargoyle with a small bronze bell hanging from its neck",
+  "mind": {
+   "type": "flyer",
+   "notice_m": 18,
+   "speed_mps": 6,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "perch_dive",
+     "name": "perch dive",
+     "reach_m": 2.5,
+     "arc_deg": 50,
+     "windup_s": 0.6,
+     "active_s": 0.25,
+     "recover_s": 0.8,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "stone_wing_sweep",
+     "name": "stone wing sweep",
+     "reach_m": 2.5,
+     "arc_deg": 50,
+     "windup_s": 0.8,
+     "active_s": 0.25,
+     "recover_s": 1.0,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_bell_gargoyle",
+  "level": 87,
+  "damage": 2395,
+  "respawn_s": 30,
+  "model": "SK_M_BellGargoyle",
+  "clips": [
+   "hover",
+   "fly",
+   "dive",
+   "notice",
+   "attack_perch_dive",
+   "attack_stone_wing_sweep",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_cinder_hound",
+  "name": "Cinder Hound",
+  "kind": "mini",
+  "floor": 9,
+  "rig": "Q",
+  "hp": 280000,
+  "exp": 2900,
+  "gild": [
+   400,
+   700
+  ],
+  "moves": [
+   [
+    "Fire Breath",
+    "a cone, 1.0 s"
+   ],
+   [
+    "Lava Leap",
+    "leaves a burning crater"
+   ]
+  ],
+  "look": "Massive three-eyed hound wreathed in fire",
+  "note": "",
+  "mind": {
+   "type": "mini",
+   "notice_m": 20,
+   "speed_mps": 6.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "fire_breath",
+     "name": "Fire Breath",
+     "text": "a cone, 1.0 s",
+     "windup_s": 1.0,
+     "phase": false,
+     "damage_x": 1.0
+    },
+    {
+     "id": "lava_leap",
+     "name": "Lava Leap",
+     "text": "leaves a burning crater",
+     "windup_s": null,
+     "phase": false,
+     "damage_x": 1.25
+    }
+   ]
+  },
+  "loot_table": "lt_cinder_hound",
+  "level": 84,
+  "damage": 2859,
+  "respawn_s": 45,
+  "model": "SK_M_CinderHound",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "move_fire_breath",
+   "move_lava_leap",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_choir_wraith",
+  "name": "The Choir Wraith",
+  "kind": "mini",
+  "floor": 9,
+  "rig": "F",
+  "hp": 280000,
+  "exp": 2900,
+  "gild": [
+   400,
+   700
+  ],
+  "moves": [
+   [
+    "Silencing Scream",
+    "blocks your skills for 2 s, 1.2 s wind-up"
+   ],
+   [
+    "Spectral Chorus",
+    "slow orbs that chase you"
+   ]
+  ],
+  "look": "Tall wraith with many faces in its robe and a conductor's baton",
+  "note": "",
+  "mind": {
+   "type": "mini",
+   "notice_m": 20,
+   "speed_mps": 6,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "silencing_scream",
+     "name": "Silencing Scream",
+     "text": "blocks your skills for 2 s, 1.2 s wind-up",
+     "windup_s": 2.0,
+     "phase": false,
+     "damage_x": 1.0
+    },
+    {
+     "id": "spectral_chorus",
+     "name": "Spectral Chorus",
+     "text": "slow orbs that chase you",
+     "windup_s": null,
+     "phase": false,
+     "damage_x": 1.25
+    }
+   ]
+  },
+  "loot_table": "lt_choir_wraith",
+  "level": 84,
+  "damage": 2859,
+  "respawn_s": 45,
+  "model": "SK_M_ChoirWraith",
+  "clips": [
+   "hover",
+   "fly",
+   "dive",
+   "notice",
+   "move_silencing_scream",
+   "move_spectral_chorus",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "b_ashen_abbot",
+  "name": "The Ashen Abbot",
+  "kind": "boss",
+  "floor": 9,
+  "rig": "H",
+  "hp": 600000,
+  "exp": 5800,
+  "gild": [
+   800,
+   1400
+  ],
+  "moves": [
+   [
+    "Tolling Ring",
+    "an expanding ring: roll through it, 1.0 s"
+   ],
+   [
+    "Cinder Rain",
+    "burning zones, 1.2 s"
+   ],
+   [
+    "Choir Summons",
+    "at half health, 4 Fallen Choristers join"
+   ]
+  ],
+  "look": "Giant robed abbot of ash and cinders, swinging a censer of fire, a cracked halo above him",
+  "guards": "none until half health",
+  "mind": {
+   "type": "boss",
+   "notice_m": 20,
+   "speed_mps": 5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "tolling_ring",
+     "name": "Tolling Ring",
+     "text": "an expanding ring: roll through it, 1.0 s",
+     "windup_s": 1.0,
+     "phase": false,
+     "damage_x": 1.0
+    },
+    {
+     "id": "cinder_rain",
+     "name": "Cinder Rain",
+     "text": "burning zones, 1.2 s",
+     "windup_s": 1.2,
+     "phase": false,
+     "damage_x": 1.25
+    },
+    {
+     "id": "choir_summons",
+     "name": "Choir Summons",
+     "text": "at half health, 4 Fallen Choristers join",
+     "windup_s": null,
+     "phase": true,
+     "damage_x": null
+    }
+   ]
+  },
+  "loot_table": "lt_ashen_abbot",
+  "level": 88,
+  "damage": 3574,
+  "respawn_s": 90,
+  "model": "SK_B_AshenAbbot",
+  "clips": [
+   "idle",
+   "walk",
+   "intro",
+   "move_tolling_ring",
+   "move_cinder_rain",
+   "move_choir_summons",
+   "phase_roar",
+   "stagger",
+   "death"
+  ],
+  "was_sb2_reference_only": "the Lair of Doom boss"
+ },
+ {
+  "id": "m_crypt_bat",
+  "name": "Crypt Bat",
+  "kind": "mob",
+  "floor": 10,
+  "rig": "F",
+  "arch": "swarm",
+  "rank": 0.0,
+  "hp": 50000,
+  "exp": 1693,
+  "gild": [
+   32,
+   76
+  ],
+  "attacks": [
+   "screech dive"
+  ],
+  "beh": "Swarms of six",
+  "look": "Swarm of dark bats with glowing blue eyes",
+  "mind": {
+   "type": "swarm",
+   "notice_m": 12,
+   "speed_mps": 6.5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "screech_dive",
+     "name": "screech dive",
+     "reach_m": 1.5,
+     "arc_deg": 60,
+     "windup_s": 0.4,
+     "active_s": 0.15,
+     "recover_s": 0.5,
+     "damage_x": 1.0,
+     "weight": 2
+    }
+   ]
+  },
+  "loot_table": "lt_crypt_bat",
+  "level": 85,
+  "damage": 833,
+  "respawn_s": 30,
+  "model": "SK_M_CryptBat",
+  "clips": [
+   "hover",
+   "fly",
+   "dive",
+   "notice",
+   "attack_screech_dive",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_bell_ringer",
+  "name": "Bell Ringer",
+  "kind": "mob",
+  "floor": 10,
+  "rig": "H",
+  "arch": "support",
+  "rank": 0.3,
+  "hp": 68000,
+  "exp": 2271,
+  "gild": [
+   47,
+   110
+  ],
+  "attacks": [
+   "hook swing",
+   "alarm bell"
+  ],
+  "beh": "Its bell calls every mob within 20 m: kill it first",
+  "look": "Hunched ghoul in a bell-ringer's hood with a hand bell and a hook",
+  "mind": {
+   "type": "support",
+   "notice_m": 16,
+   "speed_mps": 4,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "hook_swing",
+     "name": "hook swing",
+     "reach_m": 8,
+     "arc_deg": 360,
+     "windup_s": 0.9,
+     "active_s": 0.3,
+     "recover_s": 1.2,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "alarm_bell",
+     "name": "alarm bell",
+     "reach_m": 8,
+     "arc_deg": 360,
+     "windup_s": 1.1,
+     "active_s": 0.3,
+     "recover_s": 1.4,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_bell_ringer",
+  "level": 89,
+  "damage": 1258,
+  "respawn_s": 30,
+  "model": "SK_M_BellRinger",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_hook_swing",
+   "attack_alarm_bell",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_lamplighter_wraith",
+  "name": "Lamplighter Wraith",
+  "kind": "mob",
+  "floor": 10,
+  "rig": "F",
+  "arch": "caster",
+  "rank": 0.5,
+  "hp": 83500,
+  "exp": 2761,
+  "gild": [
+   57,
+   132
+  ],
+  "attacks": [
+   "soul lantern bolt",
+   "snuff"
+  ],
+  "beh": "Snuffs nearby lamps, halving how far you can see",
+  "look": "Thin wraith with a long snuffer pole and a soul lantern",
+  "mind": {
+   "type": "caster",
+   "notice_m": 16,
+   "speed_mps": 4,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "soul_lantern_bolt",
+     "name": "soul lantern bolt",
+     "reach_m": 12,
+     "arc_deg": 30,
+     "windup_s": 0.9,
+     "active_s": 0.3,
+     "recover_s": 1.1,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "snuff",
+     "name": "snuff",
+     "reach_m": 12,
+     "arc_deg": 30,
+     "windup_s": 1.1,
+     "active_s": 0.3,
+     "recover_s": 1.3,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_lamplighter_wraith",
+  "level": 92,
+  "damage": 1654,
+  "respawn_s": 30,
+  "model": "SK_M_LamplighterWraith",
+  "clips": [
+   "hover",
+   "fly",
+   "dive",
+   "notice",
+   "attack_soul_lantern_bolt",
+   "attack_snuff",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_dusk_knight",
+  "name": "Dusk Knight",
+  "kind": "mob",
+  "floor": 10,
+  "rig": "H",
+  "arch": "guard",
+  "rank": 0.75,
+  "hp": 108000,
+  "exp": 3526,
+  "gild": [
+   69,
+   161
+  ],
+  "attacks": [
+   "greatsword cleave",
+   "shield charge"
+  ],
+  "beh": "Heavy and patient",
+  "look": "Black-armored knight with a dusk-blue cape and a greatsword",
+  "mind": {
+   "type": "guard",
+   "notice_m": 12,
+   "speed_mps": 5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "greatsword_cleave",
+     "name": "greatsword cleave",
+     "reach_m": 2.6,
+     "arc_deg": 90,
+     "windup_s": 0.7,
+     "active_s": 0.25,
+     "recover_s": 0.8,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "shield_charge",
+     "name": "shield charge",
+     "reach_m": 2.6,
+     "arc_deg": 90,
+     "windup_s": 0.9,
+     "active_s": 0.25,
+     "recover_s": 1.0,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_dusk_knight",
+  "level": 96,
+  "damage": 2331,
+  "respawn_s": 30,
+  "model": "SK_M_DuskKnight",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_greatsword_cleave",
+   "attack_shield_charge",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "m_undying_servant",
+  "name": "Undying Servant",
+  "kind": "mob",
+  "floor": 10,
+  "rig": "H",
+  "arch": "guard",
+  "rank": 1.0,
+  "hp": 140000,
+  "exp": 4528,
+  "gild": [
+   81,
+   189
+  ],
+  "attacks": [
+   "chain whip",
+   "rise again"
+  ],
+  "beh": "Rises once more at 20% health; four guard the boss",
+  "look": "Chained undead servant in tattered livery, chains as weapons",
+  "mind": {
+   "type": "guard",
+   "notice_m": 12,
+   "speed_mps": 5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "chain_whip",
+     "name": "chain whip",
+     "reach_m": 2.6,
+     "arc_deg": 90,
+     "windup_s": 0.7,
+     "active_s": 0.25,
+     "recover_s": 0.8,
+     "damage_x": 1.0,
+     "weight": 2
+    },
+    {
+     "id": "rise_again",
+     "name": "rise again",
+     "reach_m": 2.6,
+     "arc_deg": 90,
+     "windup_s": 0.9,
+     "active_s": 0.25,
+     "recover_s": 1.0,
+     "damage_x": 1.4,
+     "weight": 1
+    }
+   ]
+  },
+  "loot_table": "lt_undying_servant",
+  "level": 99,
+  "damage": 3284,
+  "respawn_s": 30,
+  "model": "SK_M_UndyingServant",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "notice",
+   "attack_chain_whip",
+   "attack_rise_again",
+   "hit",
+   "death"
+  ]
+ },
+ {
+  "id": "b_bellwarden",
+  "name": "The Bellwarden",
+  "kind": "boss",
+  "floor": 10,
+  "rig": "H",
+  "hp": 1175000,
+  "exp": 10320,
+  "gild": [
+   300,
+   1500
+  ],
+  "moves": [
+   [
+    "Chain Sweep",
+    "a wide sweep, 1.0 s"
+   ],
+   [
+    "Bell Drop",
+    "a huge circle telegraph, 1.6 s"
+   ],
+   [
+    "Darkness",
+    "at half health only the lamps light the hall: fight beside them"
+   ],
+   [
+    "Final Toll",
+    "at 10% health a ring across the whole hall: roll through it"
+   ]
+  ],
+  "look": "Huge armored jailer with a giant bell for a helm and chains for arms",
+  "guards": "4 Undying Servants",
+  "mind": {
+   "type": "boss",
+   "notice_m": 20,
+   "speed_mps": 5,
+   "chase_delay_s": 0.4,
+   "leash_m": 35,
+   "give_up_s": 8,
+   "attacks": [
+    {
+     "id": "chain_sweep",
+     "name": "Chain Sweep",
+     "text": "a wide sweep, 1.0 s",
+     "windup_s": 1.0,
+     "phase": false,
+     "damage_x": 1.0
+    },
+    {
+     "id": "bell_drop",
+     "name": "Bell Drop",
+     "text": "a huge circle telegraph, 1.6 s",
+     "windup_s": 1.6,
+     "phase": false,
+     "damage_x": 1.25
+    },
+    {
+     "id": "darkness",
+     "name": "Darkness",
+     "text": "at half health only the lamps light the hall: fight beside them",
+     "windup_s": null,
+     "phase": true,
+     "damage_x": null
+    },
+    {
+     "id": "final_toll",
+     "name": "Final Toll",
+     "text": "at 10% health a ring across the whole hall: roll through it",
+     "windup_s": null,
+     "phase": true,
+     "damage_x": null
+    }
+   ]
+  },
+  "loot_table": "lt_bellwarden",
+  "level": 100,
+  "damage": 4902,
+  "respawn_s": 90,
+  "model": "SK_B_Bellwarden",
+  "clips": [
+   "idle",
+   "walk",
+   "intro",
+   "move_chain_sweep",
+   "move_bell_drop",
+   "move_darkness",
+   "move_final_toll",
+   "phase_roar",
+   "stagger",
+   "death"
+  ],
+  "was_sb2_reference_only": "Grim the Overseer"
+ }
+]

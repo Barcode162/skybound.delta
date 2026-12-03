@@ -1,0 +1,155 @@
+[
+ {
+  "id": "cat_ember",
+  "in": {
+   "mat_wolf_fang": 3,
+   "mat_ruin_shard": 2,
+   "mat_bandit_kings_seal": 1
+  },
+  "out": {
+   "cat_ember": 1
+  },
+  "where": "grand_forge"
+ },
+ {
+  "id": "cat_amber",
+  "in": {
+   "mat_amber_resin": 4,
+   "mat_bark_chip": 2,
+   "mat_wardens_comb": 1
+  },
+  "out": {
+   "cat_amber": 1
+  },
+  "where": "grand_forge"
+ },
+ {
+  "id": "cat_rime",
+  "in": {
+   "mat_frost_pelt": 4,
+   "mat_rime_shard": 3,
+   "mat_sovereigns_shard": 1
+  },
+  "out": {
+   "cat_rime": 1
+  },
+  "where": "grand_forge"
+ },
+ {
+  "id": "cat_verdant",
+  "in": {
+   "mat_croc_scale": 4,
+   "mat_jungle_vine": 3,
+   "mat_rot_spore": 2,
+   "mat_lions_seal": 1
+  },
+  "out": {
+   "cat_verdant": 1
+  },
+  "where": "grand_forge"
+ },
+ {
+  "id": "cat_sun",
+  "in": {
+   "mat_jackal_hide": 4,
+   "mat_sand_glass": 3,
+   "mat_scorpion_barb": 2,
+   "mat_centurions_seal": 1
+  },
+  "out": {
+   "cat_sun": 1
+  },
+  "where": "grand_forge"
+ },
+ {
+  "id": "cat_spore",
+  "in": {
+   "mat_glowcap": 5,
+   "mat_bog_silk": 3,
+   "mat_colossus_spore": 1
+  },
+  "out": {
+   "cat_spore": 1
+  },
+  "where": "grand_forge"
+ },
+ {
+  "id": "cat_bloom",
+  "in": {
+   "mat_bloom_petal": 5,
+   "mat_griffin_down": 3,
+   "mat_titans_heartwood": 1
+  },
+  "out": {
+   "cat_bloom": 1
+  },
+  "where": "grand_forge"
+ },
+ {
+  "id": "cat_cinder",
+  "in": {
+   "mat_cinder_ash": 5,
+   "mat_bell_bronze": 3,
+   "mat_wraith_cloth": 3,
+   "mat_abbots_ember": 1
+  },
+  "out": {
+   "cat_cinder": 1
+  },
+  "where": "grand_forge"
+ },
+ {
+  "id": "cat_dusk",
+  "in": {
+   "mat_dusk_iron": 5,
+   "mat_grave_wax": 4,
+   "mat_wardens_bell_shard": 1
+  },
+  "out": {
+   "cat_dusk": 1
+  },
+  "where": "grand_forge"
+ },
+ {
+  "id": "c_hunters_charm",
+  "in": {
+   "mat_boar_tusk": 6,
+   "mat_wolf_fang": 2
+  },
+  "out": {
+   "c_hunters_charm": 1
+  },
+  "where": "any_forge"
+ },
+ {
+  "id": "fuse_uncommon",
+  "in": {
+   "crystal_common": 5
+  },
+  "out": {
+   "crystal_uncommon": 1
+  },
+  "where": "grand_forge"
+ },
+ {
+  "id": "fuse_rare",
+  "in": {
+   "crystal_uncommon": 5
+  },
+  "out": {
+   "crystal_rare": 1
+  },
+  "where": "grand_forge"
+ },
+ {
+  "id": "fuse_legendary",
+  "in": {
+   "crystal_rare": 5,
+   "any_catalyst": 1
+  },
+  "out": {
+   "crystal_legendary": 1
+  },
+  "where": "grand_forge"
+ }
+]

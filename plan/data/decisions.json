@@ -1,0 +1,227 @@
+[
+ {
+  "id": "D01",
+  "decision": "Rebuild the classic era (2017–2019); later additions stay out",
+  "where": "1, Appendix R"
+ },
+ {
+  "id": "D02",
+  "decision": "Copy systems and numbers; all names and art original",
+  "where": "0, 17.5"
+ },
+ {
+  "id": "D03",
+  "decision": "Title: Swordbound",
+  "where": "3"
+ },
+ {
+  "id": "D04",
+  "decision": "Classic combat rules",
+  "where": "4, 5"
+ },
+ {
+  "id": "D05",
+  "decision": "Mobs you can loop; readable wind-ups",
+  "where": "5.6"
+ },
+ {
+  "id": "D06",
+  "decision": "Classic five weapon classes",
+  "where": "5.4"
+ },
+ {
+  "id": "D07",
+  "decision": "Classic skills plus Heal at Lv 50 and rare skill drops",
+  "where": "6"
+ },
+ {
+  "id": "D08",
+  "decision": "Animation packs",
+  "where": "7, 13"
+ },
+ {
+  "id": "D09",
+  "decision": "Levels and stats; the cap reaches 100 at Floor 10",
+  "where": "8"
+ },
+ {
+  "id": "D10",
+  "decision": "Classic drop odds plus one 0.01% mythic per floor",
+  "where": "9"
+ },
+ {
+  "id": "D11",
+  "decision": "Personal loot rolls; no pity; legendary counter and beams",
+  "where": "9.3"
+ },
+ {
+  "id": "D12",
+  "decision": "Forge rules",
+  "where": "10"
+ },
+ {
+  "id": "D13",
+  "decision": "Persistence odds table",
+  "where": "10.2"
+ },
+ {
+  "id": "D14",
+  "decision": "Crystal fusion at Anvilreach",
+  "where": "10.4, 14.2"
+ },
+ {
+  "id": "D15",
+  "decision": "Chests with SB2's tiers and timers",
+  "where": "11"
+ },
+ {
+  "id": "D16",
+  "decision": "The floor slate",
+  "where": "12.2"
+ },
+ {
+  "id": "D17",
+  "decision": "Every floor is one push",
+  "where": "12.1"
+ },
+ {
+  "id": "D18",
+  "decision": "Floor 1 map",
+  "where": "13.1"
+ },
+ {
+  "id": "D19",
+  "decision": "Bosses with move-sets",
+  "where": "12.4, 13"
+ },
+ {
+  "id": "D20",
+  "decision": "Lanternfall and its shops",
+  "where": "14.1, 16"
+ },
+ {
+  "id": "D21",
+  "decision": "A walk-in forge",
+  "where": "10.6"
+ },
+ {
+  "id": "D22",
+  "decision": "The NPC cast",
+  "where": "15"
+ },
+ {
+  "id": "D23",
+  "decision": "Anvilreach",
+  "where": "14.2"
+ },
+ {
+  "id": "D24",
+  "decision": "Economy: Gild and SB2's price ladder",
+  "where": "16"
+ },
+ {
+  "id": "D25",
+  "decision": "The Wayfarer with a customizer",
+  "where": "17.1"
+ },
+ {
+  "id": "D26",
+  "decision": "Stylized hand-painted art",
+  "where": "17.2"
+ },
+ {
+  "id": "D27",
+  "decision": "Blender standards",
+  "where": "17.3–17.6"
+ },
+ {
+  "id": "D28",
+  "decision": "Animation list",
+  "where": "18"
+ },
+ {
+  "id": "D29",
+  "decision": "Engine: Loop3D",
+  "where": "24"
+ },
+ {
+  "id": "D30",
+  "decision": "PC first, iPhone after the slice; every goal still works on touch",
+  "where": "0, 4"
+ },
+ {
+  "id": "D31",
+  "decision": "Co-op parties, host-run",
+  "where": "22.4, 22.5"
+ },
+ {
+  "id": "D32",
+  "decision": "Roadmap and gates",
+  "where": "26"
+ },
+ {
+  "id": "C01",
+  "decision": "Declined; replaced by the owner's Tale of the Bound Blade",
+  "where": "3"
+ },
+ {
+  "id": "C02",
+  "decision": "Protection Scrolls used up only on a fail",
+  "where": "10.2"
+ },
+ {
+  "id": "C03",
+  "decision": "Steeper persistence curve",
+  "where": "10.2"
+ },
+ {
+  "id": "C04",
+  "decision": "Fusion: simple, then a catalyst, then a secret",
+  "where": "10.4"
+ },
+ {
+  "id": "C05",
+  "decision": "Floor materials and catalysts",
+  "where": "10.5, 13"
+ },
+ {
+  "id": "C06",
+  "decision": "Mythics: dormant relics awakened by hidden rites",
+  "where": "9.4, Appendix S"
+ },
+ {
+  "id": "C07",
+  "decision": "Heal and four rare skills",
+  "where": "6"
+ },
+ {
+  "id": "C08",
+  "decision": "Swordbound as a Loop3D project; engine pieces as the role-playing kit",
+  "where": "24"
+ },
+ {
+  "id": "N01",
+  "decision": "Accounts, server saves, 13+, teens and adults apart",
+  "where": "22"
+ },
+ {
+  "id": "N02",
+  "decision": "Barcode is the only admin, with the full admin menu",
+  "where": "23"
+ },
+ {
+  "id": "N03",
+  "decision": "The Creator is Barcode's character and holds the Bound Blade",
+  "where": "3, 23.1"
+ },
+ {
+  "id": "N04",
+  "decision": "The finished game: all floors, both towns, online play, admin, playable from one link",
+  "where": "2"
+ },
+ {
+  "id": "N05",
+  "decision": "Every asset made for Swordbound; nothing reused from elsewhere",
+  "where": "17.5"
+ }
+]

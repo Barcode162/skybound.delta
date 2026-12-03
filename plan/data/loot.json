@@ -1,0 +1,1782 @@
+[
+ {
+  "id": "lt_thicket_boar",
+  "enemy": "m_thicket_boar",
+  "rolls": [
+   {
+    "item": "w_bramble_greatsword",
+    "p": 0.04
+   },
+   {
+    "item": "a_meadow_vest",
+    "p": 0.04
+   },
+   {
+    "item": "mat_boar_tusk",
+    "p": 0.12
+   },
+   {
+    "item": "relic_greenhollow",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_shore_crab",
+  "enemy": "m_shore_crab",
+  "rolls": [
+   {
+    "item": "w_tidepin_rapier",
+    "p": 0.02
+   },
+   {
+    "item": "w_shellbreaker_katana",
+    "p": 0.02
+   },
+   {
+    "item": "relic_greenhollow",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_glade_wolf",
+  "enemy": "m_glade_wolf",
+  "rolls": [
+   {
+    "item": "w_grassfang_longsword",
+    "p": 0.04
+   },
+   {
+    "item": "a_wolfhide_coat",
+    "p": 0.04
+   },
+   {
+    "item": "mat_wolf_fang",
+    "p": 0.12
+   },
+   {
+    "item": "relic_greenhollow",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_ironhide_bear",
+  "enemy": "m_ironhide_bear",
+  "rolls": [
+   {
+    "item": "w_ironpaw_greatsword",
+    "p": 0.04
+   },
+   {
+    "item": "w_ursine_katana",
+    "p": 0.02
+   },
+   {
+    "item": "mat_boar_tusk",
+    "p": 0.12
+   },
+   {
+    "item": "relic_greenhollow",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_ruin_sentry",
+  "enemy": "m_ruin_sentry",
+  "rolls": [
+   {
+    "item": "w_barrow_rapier",
+    "p": 0.02
+   },
+   {
+    "item": "a_sentry_plate",
+    "p": 0.04
+   },
+   {
+    "item": "mat_ruin_shard",
+    "p": 0.1
+   },
+   {
+    "item": "relic_greenhollow",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_barrow_knight",
+  "enemy": "m_barrow_knight",
+  "rolls": [
+   {
+    "item": "w_barrow_longsword",
+    "p": 0.02
+   },
+   {
+    "item": "a_knights_mantle",
+    "p": 0.02
+   },
+   {
+    "item": "mat_ruin_shard",
+    "p": 0.1
+   },
+   {
+    "item": "relic_greenhollow",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_alpha_fangmaw",
+  "enemy": "m_alpha_fangmaw",
+  "rolls": [
+   {
+    "item": "w_skyfang",
+    "p": 0.03
+   },
+   {
+    "item": "s_novice_buckler",
+    "p": 0.03
+   },
+   {
+    "item": "mat_fangmaw_pelt",
+    "p": 0.02
+   },
+   {
+    "item": "mat_wolf_fang",
+    "p": 0.5
+   },
+   {
+    "item": "scroll_protect",
+    "p": 0.015
+   },
+   {
+    "item": "relic_greenhollow",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_gorran",
+  "enemy": "b_gorran",
+  "rolls": [
+   {
+    "item": "w_bandits_cleaver",
+    "p": 0.06
+   },
+   {
+    "item": "a_coat_of_dusk",
+    "p": 0.06
+   },
+   {
+    "item": "s_bandit_kings_buckler",
+    "p": 0.03
+   },
+   {
+    "item": "w_silverbrook_katana",
+    "p": 0.01
+   },
+   {
+    "item": "w_kingsplitter",
+    "p": 0.001
+   },
+   {
+    "item": "mat_bandit_kings_seal",
+    "p": 0.25
+   },
+   {
+    "item": "cat_ember",
+    "p": 0.02
+   },
+   {
+    "item": "scroll_protect",
+    "p": 0.03
+   },
+   {
+    "item": "relic_greenhollow",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_rustleaf_beetle",
+  "enemy": "m_rustleaf_beetle",
+  "rolls": [
+   {
+    "item": "w_rustleaf_edge",
+    "p": 0.04
+   },
+   {
+    "item": "a_rustleaf_vest",
+    "p": 0.04
+   },
+   {
+    "item": "mat_amber_resin",
+    "p": 0.1
+   },
+   {
+    "item": "relic_emberleaf",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_gliderleaf",
+  "enemy": "m_gliderleaf",
+  "rolls": [
+   {
+    "item": "w_gliderleaf_needle",
+    "p": 0.04
+   },
+   {
+    "item": "c_leafwing_charm",
+    "p": 0.02
+   },
+   {
+    "item": "pack_crescent",
+    "p": 0.02
+   },
+   {
+    "item": "relic_emberleaf",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_thicket_tortoise",
+  "enemy": "m_thicket_tortoise",
+  "rolls": [
+   {
+    "item": "a_tortoise_plate",
+    "p": 0.04
+   },
+   {
+    "item": "s_shellguard_ward",
+    "p": 0.02
+   },
+   {
+    "item": "mat_bark_chip",
+    "p": 0.1
+   },
+   {
+    "item": "relic_emberleaf",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_bark_ogre",
+  "enemy": "m_bark_ogre",
+  "rolls": [
+   {
+    "item": "w_ogres_maul",
+    "p": 0.04
+   },
+   {
+    "item": "a_barkhide_harness",
+    "p": 0.02
+   },
+   {
+    "item": "mat_bark_chip",
+    "p": 0.12
+   },
+   {
+    "item": "pack_duelist",
+    "p": 0.02
+   },
+   {
+    "item": "relic_emberleaf",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_amber_wasp",
+  "enemy": "m_amber_wasp",
+  "rolls": [
+   {
+    "item": "w_waspsting_rapier",
+    "p": 0.02
+   },
+   {
+    "item": "w_amber_tachi",
+    "p": 0.04
+   },
+   {
+    "item": "mat_wasp_stinger",
+    "p": 0.15
+   },
+   {
+    "item": "mat_amber_resin",
+    "p": 0.08
+   },
+   {
+    "item": "pack_fencer",
+    "p": 0.02
+   },
+   {
+    "item": "relic_emberleaf",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_pearlback_sentinel",
+  "enemy": "m_pearlback_sentinel",
+  "rolls": [
+   {
+    "item": "w_pearl_spike",
+    "p": 0.03
+   },
+   {
+    "item": "s_garnet_guard",
+    "p": 0.03
+   },
+   {
+    "item": "c_pearl_charm",
+    "p": 0.06
+   },
+   {
+    "item": "scroll_protect",
+    "p": 0.015
+   },
+   {
+    "item": "relic_emberleaf",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_briarshell",
+  "enemy": "m_briarshell",
+  "rolls": [
+   {
+    "item": "w_briar_greatblade",
+    "p": 0.03
+   },
+   {
+    "item": "a_thornhide_coat",
+    "p": 0.03
+   },
+   {
+    "item": "scroll_protect",
+    "p": 0.015
+   },
+   {
+    "item": "relic_emberleaf",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_mother_thistle",
+  "enemy": "b_mother_thistle",
+  "rolls": [
+   {
+    "item": "w_hivecutter_blade",
+    "p": 0.06
+   },
+   {
+    "item": "a_waxen_mail",
+    "p": 0.06
+   },
+   {
+    "item": "s_honeycomb_aegis",
+    "p": 0.03
+   },
+   {
+    "item": "w_thistlethorn_rapier",
+    "p": 0.01
+   },
+   {
+    "item": "w_queenspine",
+    "p": 0.001
+   },
+   {
+    "item": "mat_wardens_comb",
+    "p": 0.25
+   },
+   {
+    "item": "cat_amber",
+    "p": 0.02
+   },
+   {
+    "item": "scroll_protect",
+    "p": 0.03
+   },
+   {
+    "item": "relic_emberleaf",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_rime_wolf",
+  "enemy": "m_rime_wolf",
+  "rolls": [
+   {
+    "item": "w_rimebite_blade",
+    "p": 0.04
+   },
+   {
+    "item": "a_frostfur_coat",
+    "p": 0.04
+   },
+   {
+    "item": "mat_frost_pelt",
+    "p": 0.12
+   },
+   {
+    "item": "tome_rime_lance",
+    "p": 0.00083056
+   },
+   {
+    "item": "relic_frostmantle",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_frost_wisp",
+  "enemy": "m_frost_wisp",
+  "rolls": [
+   {
+    "item": "w_wisplight_needle",
+    "p": 0.04
+   },
+   {
+    "item": "c_glimmer_charm",
+    "p": 0.02
+   },
+   {
+    "item": "mat_rime_shard",
+    "p": 0.08
+   },
+   {
+    "item": "tome_rime_lance",
+    "p": 0.00083056
+   },
+   {
+    "item": "relic_frostmantle",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_glacier_crab",
+  "enemy": "m_glacier_crab",
+  "rolls": [
+   {
+    "item": "w_glacier_tachi",
+    "p": 0.02
+   },
+   {
+    "item": "s_crabshell_ward",
+    "p": 0.04
+   },
+   {
+    "item": "mat_rime_shard",
+    "p": 0.1
+   },
+   {
+    "item": "tome_rime_lance",
+    "p": 0.00083056
+   },
+   {
+    "item": "relic_frostmantle",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_snowhide_brute",
+  "enemy": "m_snowhide_brute",
+  "rolls": [
+   {
+    "item": "w_snowhide_maul",
+    "p": 0.04
+   },
+   {
+    "item": "a_brutes_hauberk",
+    "p": 0.02
+   },
+   {
+    "item": "mat_frost_pelt",
+    "p": 0.1
+   },
+   {
+    "item": "pack_brawler",
+    "p": 0.02
+   },
+   {
+    "item": "tome_rime_lance",
+    "p": 0.00083056
+   },
+   {
+    "item": "relic_frostmantle",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_icebound_sentry",
+  "enemy": "m_icebound_sentry",
+  "rolls": [
+   {
+    "item": "w_icebound_edge",
+    "p": 0.02
+   },
+   {
+    "item": "a_sentinel_plate",
+    "p": 0.04
+   },
+   {
+    "item": "mat_rime_shard",
+    "p": 0.12
+   },
+   {
+    "item": "pack_juggernaut",
+    "p": 0.02
+   },
+   {
+    "item": "tome_rime_lance",
+    "p": 0.00083056
+   },
+   {
+    "item": "relic_frostmantle",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_frost_stalker",
+  "enemy": "m_frost_stalker",
+  "rolls": [
+   {
+    "item": "w_stalkers_fang",
+    "p": 0.03
+   },
+   {
+    "item": "a_whiteout_cloak",
+    "p": 0.03
+   },
+   {
+    "item": "scroll_protect",
+    "p": 0.015
+   },
+   {
+    "item": "relic_frostmantle",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_rimehorn",
+  "enemy": "m_rimehorn",
+  "rolls": [
+   {
+    "item": "w_rimehorn_greatblade",
+    "p": 0.03
+   },
+   {
+    "item": "c_horn_charm",
+    "p": 0.03
+   },
+   {
+    "item": "scroll_protect",
+    "p": 0.015
+   },
+   {
+    "item": "relic_frostmantle",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_kyrr",
+  "enemy": "b_kyrr",
+  "rolls": [
+   {
+    "item": "w_sovereigns_edge",
+    "p": 0.06
+   },
+   {
+    "item": "a_rimeplate_mail",
+    "p": 0.06
+   },
+   {
+    "item": "s_glacier_aegis",
+    "p": 0.03
+   },
+   {
+    "item": "w_frostsong_katana",
+    "p": 0.01
+   },
+   {
+    "item": "w_winters_crown",
+    "p": 0.001
+   },
+   {
+    "item": "mat_sovereigns_shard",
+    "p": 0.25
+   },
+   {
+    "item": "cat_rime",
+    "p": 0.02
+   },
+   {
+    "item": "scroll_protect",
+    "p": 0.03
+   },
+   {
+    "item": "tome_rime_lance",
+    "p": 0.0025
+   },
+   {
+    "item": "relic_frostmantle",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_tide_crocodile",
+  "enemy": "m_tide_crocodile",
+  "rolls": [
+   {
+    "item": "w_tidejaw_blade",
+    "p": 0.04
+   },
+   {
+    "item": "a_crocscale_vest",
+    "p": 0.04
+   },
+   {
+    "item": "mat_croc_scale",
+    "p": 0.12
+   },
+   {
+    "item": "relic_verdant_deep",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_vine_strangler",
+  "enemy": "m_vine_strangler",
+  "rolls": [
+   {
+    "item": "w_stranglers_needle",
+    "p": 0.04
+   },
+   {
+    "item": "c_vinewrap_charm",
+    "p": 0.02
+   },
+   {
+    "item": "mat_jungle_vine",
+    "p": 0.12
+   },
+   {
+    "item": "mat_rot_spore",
+    "p": 0.05
+   },
+   {
+    "item": "relic_verdant_deep",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_canopy_ape",
+  "enemy": "m_canopy_ape",
+  "rolls": [
+   {
+    "item": "w_canopy_cleaver",
+    "p": 0.04
+   },
+   {
+    "item": "a_ape_hide_harness",
+    "p": 0.02
+   },
+   {
+    "item": "pack_tempest",
+    "p": 0.02
+   },
+   {
+    "item": "relic_verdant_deep",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_ruin_cub",
+  "enemy": "m_ruin_cub",
+  "rolls": [
+   {
+    "item": "w_cubclaw_katana",
+    "p": 0.02
+   },
+   {
+    "item": "s_ruinstone_ward",
+    "p": 0.04
+   },
+   {
+    "item": "mat_jungle_vine",
+    "p": 0.06
+   },
+   {
+    "item": "pack_iai",
+    "p": 0.02
+   },
+   {
+    "item": "relic_verdant_deep",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_lion_guard",
+  "enemy": "m_lion_guard",
+  "rolls": [
+   {
+    "item": "w_pridefang_edge",
+    "p": 0.04
+   },
+   {
+    "item": "a_lionguard_mail",
+    "p": 0.02
+   },
+   {
+    "item": "relic_verdant_deep",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_rotgrub",
+  "enemy": "m_rotgrub",
+  "rolls": [
+   {
+    "item": "w_grubtooth_rapier",
+    "p": 0.03
+   },
+   {
+    "item": "s_rotguard_buckler",
+    "p": 0.03
+   },
+   {
+    "item": "crystal_rare",
+    "p": 0.1
+   },
+   {
+    "item": "mat_rot_spore",
+    "p": 0.4
+   },
+   {
+    "item": "scroll_protect",
+    "p": 0.015
+   },
+   {
+    "item": "relic_verdant_deep",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_saberjaw",
+  "enemy": "b_saberjaw",
+  "rolls": [
+   {
+    "item": "w_saberclaw_katana",
+    "p": 0.06
+   },
+   {
+    "item": "a_pridemane_plate",
+    "p": 0.06
+   },
+   {
+    "item": "s_lionheart_aegis",
+    "p": 0.03
+   },
+   {
+    "item": "w_throneguard_blade",
+    "p": 0.01
+   },
+   {
+    "item": "w_sunmane",
+    "p": 0.001
+   },
+   {
+    "item": "mat_lions_seal",
+    "p": 0.25
+   },
+   {
+    "item": "cat_verdant",
+    "p": 0.02
+   },
+   {
+    "item": "scroll_protect",
+    "p": 0.03
+   },
+   {
+    "item": "relic_verdant_deep",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_dune_jackal",
+  "enemy": "m_dune_jackal",
+  "rolls": [
+   {
+    "item": "w_jackals_edge",
+    "p": 0.04
+   },
+   {
+    "item": "a_dunehide_vest",
+    "p": 0.04
+   },
+   {
+    "item": "mat_jackal_hide",
+    "p": 0.12
+   },
+   {
+    "item": "pack_twin_fang",
+    "p": 0.02
+   },
+   {
+    "item": "tome_thousand_cuts",
+    "p": 0.00083056
+   },
+   {
+    "item": "relic_sunscar",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_mirage_wisp",
+  "enemy": "m_mirage_wisp",
+  "rolls": [
+   {
+    "item": "w_mirage_needle",
+    "p": 0.04
+   },
+   {
+    "item": "c_heatshimmer_charm",
+    "p": 0.02
+   },
+   {
+    "item": "mat_sand_glass",
+    "p": 0.08
+   },
+   {
+    "item": "pack_viper",
+    "p": 0.02
+   },
+   {
+    "item": "tome_thousand_cuts",
+    "p": 0.00083056
+   },
+   {
+    "item": "relic_sunscar",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_sand_wyrmling",
+  "enemy": "m_sand_wyrmling",
+  "rolls": [
+   {
+    "item": "w_wyrmscale_tachi",
+    "p": 0.02
+   },
+   {
+    "item": "s_burrowers_ward",
+    "p": 0.04
+   },
+   {
+    "item": "mat_sand_glass",
+    "p": 0.1
+   },
+   {
+    "item": "tome_thousand_cuts",
+    "p": 0.00083056
+   },
+   {
+    "item": "relic_sunscar",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_cactus_brute",
+  "enemy": "m_cactus_brute",
+  "rolls": [
+   {
+    "item": "w_spinebreaker_maul",
+    "p": 0.04
+   },
+   {
+    "item": "a_thornbark_plate",
+    "p": 0.02
+   },
+   {
+    "item": "mat_sand_glass",
+    "p": 0.06
+   },
+   {
+    "item": "pack_pendulum",
+    "p": 0.02
+   },
+   {
+    "item": "tome_thousand_cuts",
+    "p": 0.00083056
+   },
+   {
+    "item": "relic_sunscar",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_centaur_lancer",
+  "enemy": "m_centaur_lancer",
+  "rolls": [
+   {
+    "item": "w_lancers_blade",
+    "p": 0.02
+   },
+   {
+    "item": "a_steppe_harness",
+    "p": 0.04
+   },
+   {
+    "item": "tome_thousand_cuts",
+    "p": 0.00083056
+   },
+   {
+    "item": "relic_sunscar",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_dune_stinger",
+  "enemy": "m_dune_stinger",
+  "rolls": [
+   {
+    "item": "w_stingers_needle",
+    "p": 0.03
+   },
+   {
+    "item": "s_sunscale_buckler",
+    "p": 0.03
+   },
+   {
+    "item": "mat_scorpion_barb",
+    "p": 0.4
+   },
+   {
+    "item": "scroll_protect",
+    "p": 0.015
+   },
+   {
+    "item": "relic_sunscar",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_khaztar",
+  "enemy": "b_khaztar",
+  "rolls": [
+   {
+    "item": "w_centurions_cleaver",
+    "p": 0.06
+   },
+   {
+    "item": "a_sun_kings_mail",
+    "p": 0.06
+   },
+   {
+    "item": "s_dune_aegis",
+    "p": 0.03
+   },
+   {
+    "item": "w_sandsong_katana",
+    "p": 0.01
+   },
+   {
+    "item": "w_horizon",
+    "p": 0.001
+   },
+   {
+    "item": "mat_centurions_seal",
+    "p": 0.25
+   },
+   {
+    "item": "cat_sun",
+    "p": 0.02
+   },
+   {
+    "item": "scroll_protect",
+    "p": 0.03
+   },
+   {
+    "item": "tome_thousand_cuts",
+    "p": 0.0025
+   },
+   {
+    "item": "relic_sunscar",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_sporeling",
+  "enemy": "m_sporeling",
+  "rolls": [
+   {
+    "item": "w_sporecap_edge",
+    "p": 0.04
+   },
+   {
+    "item": "a_mosscloth_vest",
+    "p": 0.04
+   },
+   {
+    "item": "mat_glowcap",
+    "p": 0.1
+   },
+   {
+    "item": "relic_murkcap",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_glowcap_moth",
+  "enemy": "m_glowcap_moth",
+  "rolls": [
+   {
+    "item": "w_mothwing_needle",
+    "p": 0.04
+   },
+   {
+    "item": "c_dustveil_charm",
+    "p": 0.02
+   },
+   {
+    "item": "mat_glowcap",
+    "p": 0.12
+   },
+   {
+    "item": "relic_murkcap",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_mire_toad",
+  "enemy": "m_mire_toad",
+  "rolls": [
+   {
+    "item": "w_toadtongue_tachi",
+    "p": 0.02
+   },
+   {
+    "item": "a_bogleather_harness",
+    "p": 0.04
+   },
+   {
+    "item": "mat_bog_silk",
+    "p": 0.08
+   },
+   {
+    "item": "relic_murkcap",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_bog_lurker",
+  "enemy": "m_bog_lurker",
+  "rolls": [
+   {
+    "item": "w_lurkers_cleaver",
+    "p": 0.04
+   },
+   {
+    "item": "s_mirewall_ward",
+    "p": 0.02
+   },
+   {
+    "item": "mat_bog_silk",
+    "p": 0.12
+   },
+   {
+    "item": "relic_murkcap",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_fungal_knight",
+  "enemy": "m_fungal_knight",
+  "rolls": [
+   {
+    "item": "w_mycelium_blade",
+    "p": 0.02
+   },
+   {
+    "item": "a_capplate_mail",
+    "p": 0.02
+   },
+   {
+    "item": "mat_glowcap",
+    "p": 0.08
+   },
+   {
+    "item": "relic_murkcap",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_bog_toad_king",
+  "enemy": "m_bog_toad_king",
+  "rolls": [
+   {
+    "item": "w_kingtongue_rapier",
+    "p": 0.03
+   },
+   {
+    "item": "c_crowned_toad_charm",
+    "p": 0.03
+   },
+   {
+    "item": "mat_bog_silk",
+    "p": 0.4
+   },
+   {
+    "item": "scroll_protect",
+    "p": 0.015
+   },
+   {
+    "item": "relic_murkcap",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_sporegut",
+  "enemy": "b_sporegut",
+  "rolls": [
+   {
+    "item": "w_rotcap_greatblade",
+    "p": 0.06
+   },
+   {
+    "item": "a_gillweave_robe",
+    "p": 0.06
+   },
+   {
+    "item": "s_mushroom_aegis",
+    "p": 0.03
+   },
+   {
+    "item": "w_gloomspore_katana",
+    "p": 0.01
+   },
+   {
+    "item": "w_myceliar",
+    "p": 0.001
+   },
+   {
+    "item": "mat_colossus_spore",
+    "p": 0.25
+   },
+   {
+    "item": "cat_spore",
+    "p": 0.02
+   },
+   {
+    "item": "scroll_protect",
+    "p": 0.03
+   },
+   {
+    "item": "relic_murkcap",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_petal_sprite",
+  "enemy": "m_petal_sprite",
+  "rolls": [
+   {
+    "item": "w_petalwing_needle",
+    "p": 0.04
+   },
+   {
+    "item": "c_blossom_charm",
+    "p": 0.02
+   },
+   {
+    "item": "mat_bloom_petal",
+    "p": 0.12
+   },
+   {
+    "item": "tome_verdant_ward",
+    "p": 0.00083056
+   },
+   {
+    "item": "relic_bloomcrest",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_bramble_boar",
+  "enemy": "m_bramble_boar",
+  "rolls": [
+   {
+    "item": "w_brambletusk_maul",
+    "p": 0.04
+   },
+   {
+    "item": "a_thornweave_vest",
+    "p": 0.04
+   },
+   {
+    "item": "mat_bloom_petal",
+    "p": 0.06
+   },
+   {
+    "item": "tome_verdant_ward",
+    "p": 0.00083056
+   },
+   {
+    "item": "relic_bloomcrest",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_grove_wanderer",
+  "enemy": "m_grove_wanderer",
+  "rolls": [
+   {
+    "item": "w_wanderers_tachi",
+    "p": 0.02
+   },
+   {
+    "item": "a_pilgrims_robe",
+    "p": 0.02
+   },
+   {
+    "item": "tome_mending_glow",
+    "p": 0.00083056
+   },
+   {
+    "item": "tome_verdant_ward",
+    "p": 0.00083056
+   },
+   {
+    "item": "relic_bloomcrest",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_featherless_griffin",
+  "enemy": "m_featherless_griffin",
+  "rolls": [
+   {
+    "item": "w_griffinclaw_blade",
+    "p": 0.04
+   },
+   {
+    "item": "s_plumed_ward",
+    "p": 0.02
+   },
+   {
+    "item": "mat_griffin_down",
+    "p": 0.12
+   },
+   {
+    "item": "tome_verdant_ward",
+    "p": 0.00083056
+   },
+   {
+    "item": "relic_bloomcrest",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_briar_golem",
+  "enemy": "m_briar_golem",
+  "rolls": [
+   {
+    "item": "w_golemheart_greatblade",
+    "p": 0.02
+   },
+   {
+    "item": "a_briarstone_plate",
+    "p": 0.04
+   },
+   {
+    "item": "mat_bloom_petal",
+    "p": 0.08
+   },
+   {
+    "item": "tome_verdant_ward",
+    "p": 0.00083056
+   },
+   {
+    "item": "relic_bloomcrest",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_skywing_griffin",
+  "enemy": "m_skywing_griffin",
+  "rolls": [
+   {
+    "item": "w_skywing_rapier",
+    "p": 0.03
+   },
+   {
+    "item": "c_windcrest_charm",
+    "p": 0.03
+   },
+   {
+    "item": "mat_griffin_down",
+    "p": 0.4
+   },
+   {
+    "item": "scroll_protect",
+    "p": 0.015
+   },
+   {
+    "item": "tome_mending_glow",
+    "p": 0.0025
+   },
+   {
+    "item": "relic_bloomcrest",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_old_thornback",
+  "enemy": "b_old_thornback",
+  "rolls": [
+   {
+    "item": "w_titanwood_blade",
+    "p": 0.06
+   },
+   {
+    "item": "a_barkbound_mail",
+    "p": 0.06
+   },
+   {
+    "item": "s_grovekeepers_aegis",
+    "p": 0.03
+   },
+   {
+    "item": "w_thornblossom_katana",
+    "p": 0.01
+   },
+   {
+    "item": "w_elderwood",
+    "p": 0.001
+   },
+   {
+    "item": "mat_titans_heartwood",
+    "p": 0.25
+   },
+   {
+    "item": "cat_bloom",
+    "p": 0.02
+   },
+   {
+    "item": "scroll_protect",
+    "p": 0.03
+   },
+   {
+    "item": "tome_verdant_ward",
+    "p": 0.0025
+   },
+   {
+    "item": "relic_bloomcrest",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_ash_imp",
+  "enemy": "m_ash_imp",
+  "rolls": [
+   {
+    "item": "w_imps_brand",
+    "p": 0.04
+   },
+   {
+    "item": "a_ashcloth_vest",
+    "p": 0.04
+   },
+   {
+    "item": "mat_cinder_ash",
+    "p": 0.12
+   },
+   {
+    "item": "relic_cinderwrath",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_ember_hound",
+  "enemy": "m_ember_hound",
+  "rolls": [
+   {
+    "item": "w_houndfire_tachi",
+    "p": 0.04
+   },
+   {
+    "item": "a_scorchhide_harness",
+    "p": 0.02
+   },
+   {
+    "item": "mat_cinder_ash",
+    "p": 0.08
+   },
+   {
+    "item": "relic_cinderwrath",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_lava_crawler",
+  "enemy": "m_lava_crawler",
+  "rolls": [
+   {
+    "item": "s_magmashell_ward",
+    "p": 0.04
+   },
+   {
+    "item": "w_crawlers_cleaver",
+    "p": 0.02
+   },
+   {
+    "item": "mat_cinder_ash",
+    "p": 0.1
+   },
+   {
+    "item": "relic_cinderwrath",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_fallen_chorister",
+  "enemy": "m_fallen_chorister",
+  "rolls": [
+   {
+    "item": "w_choirbone_needle",
+    "p": 0.02
+   },
+   {
+    "item": "c_requiem_charm",
+    "p": 0.04
+   },
+   {
+    "item": "mat_wraith_cloth",
+    "p": 0.12
+   },
+   {
+    "item": "relic_cinderwrath",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_bell_gargoyle",
+  "enemy": "m_bell_gargoyle",
+  "rolls": [
+   {
+    "item": "w_gargoyles_edge",
+    "p": 0.02
+   },
+   {
+    "item": "a_bellstone_plate",
+    "p": 0.04
+   },
+   {
+    "item": "mat_bell_bronze",
+    "p": 0.12
+   },
+   {
+    "item": "relic_cinderwrath",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_cinder_hound",
+  "enemy": "m_cinder_hound",
+  "rolls": [
+   {
+    "item": "w_hellhound_katana",
+    "p": 0.03
+   },
+   {
+    "item": "c_ember_collar_charm",
+    "p": 0.03
+   },
+   {
+    "item": "mat_cinder_ash",
+    "p": 0.4
+   },
+   {
+    "item": "scroll_protect",
+    "p": 0.015
+   },
+   {
+    "item": "relic_cinderwrath",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_choir_wraith",
+  "enemy": "m_choir_wraith",
+  "rolls": [
+   {
+    "item": "w_choirmasters_rapier",
+    "p": 0.03
+   },
+   {
+    "item": "a_shroud_of_hymns",
+    "p": 0.03
+   },
+   {
+    "item": "mat_wraith_cloth",
+    "p": 0.4
+   },
+   {
+    "item": "scroll_protect",
+    "p": 0.015
+   },
+   {
+    "item": "relic_cinderwrath",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_ashen_abbot",
+  "enemy": "b_ashen_abbot",
+  "rolls": [
+   {
+    "item": "w_censerblade",
+    "p": 0.06
+   },
+   {
+    "item": "a_cinderplate_mail",
+    "p": 0.06
+   },
+   {
+    "item": "s_cathedral_aegis",
+    "p": 0.03
+   },
+   {
+    "item": "w_vespers_greatblade",
+    "p": 0.01
+   },
+   {
+    "item": "w_last_rites",
+    "p": 0.001
+   },
+   {
+    "item": "mat_abbots_ember",
+    "p": 0.25
+   },
+   {
+    "item": "cat_cinder",
+    "p": 0.02
+   },
+   {
+    "item": "scroll_protect",
+    "p": 0.03
+   },
+   {
+    "item": "relic_cinderwrath",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_crypt_bat",
+  "enemy": "m_crypt_bat",
+  "rolls": [
+   {
+    "item": "w_batwing_needle",
+    "p": 0.04
+   },
+   {
+    "item": "a_nightcloth_vest",
+    "p": 0.04
+   },
+   {
+    "item": "mat_grave_wax",
+    "p": 0.08
+   },
+   {
+    "item": "relic_duskveil",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_bell_ringer",
+  "enemy": "m_bell_ringer",
+  "rolls": [
+   {
+    "item": "w_hookbell_blade",
+    "p": 0.04
+   },
+   {
+    "item": "c_belfry_charm",
+    "p": 0.02
+   },
+   {
+    "item": "mat_dusk_iron",
+    "p": 0.08
+   },
+   {
+    "item": "relic_duskveil",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_lamplighter_wraith",
+  "enemy": "m_lamplighter_wraith",
+  "rolls": [
+   {
+    "item": "w_lanternlight_tachi",
+    "p": 0.02
+   },
+   {
+    "item": "a_wraithweave_robe",
+    "p": 0.02
+   },
+   {
+    "item": "mat_grave_wax",
+    "p": 0.12
+   },
+   {
+    "item": "relic_duskveil",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_dusk_knight",
+  "enemy": "m_dusk_knight",
+  "rolls": [
+   {
+    "item": "w_duskguard_greatblade",
+    "p": 0.04
+   },
+   {
+    "item": "a_duskforged_plate",
+    "p": 0.02
+   },
+   {
+    "item": "mat_dusk_iron",
+    "p": 0.12
+   },
+   {
+    "item": "relic_duskveil",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_undying_servant",
+  "enemy": "m_undying_servant",
+  "rolls": [
+   {
+    "item": "w_evensong",
+    "p": 0.00025
+   },
+   {
+    "item": "w_chainwarden_blade",
+    "p": 0.02
+   },
+   {
+    "item": "s_undying_ward",
+    "p": 0.02
+   },
+   {
+    "item": "mat_dusk_iron",
+    "p": 0.1
+   },
+   {
+    "item": "relic_duskveil",
+    "p": 0.0001
+   }
+  ]
+ },
+ {
+  "id": "lt_bellwarden",
+  "enemy": "b_bellwarden",
+  "rolls": [
+   {
+    "item": "w_wardenchain_blade",
+    "p": 0.06
+   },
+   {
+    "item": "a_bellwardens_plate",
+    "p": 0.06
+   },
+   {
+    "item": "s_citadel_aegis",
+    "p": 0.03
+   },
+   {
+    "item": "w_nightfall_katana",
+    "p": 0.01
+   },
+   {
+    "item": "w_evensong",
+    "p": 0.001
+   },
+   {
+    "item": "mat_wardens_bell_shard",
+    "p": 0.25
+   },
+   {
+    "item": "cat_dusk",
+    "p": 0.02
+   },
+   {
+    "item": "scroll_protect",
+    "p": 0.03
+   },
+   {
+    "item": "relic_duskveil",
+    "p": 0.0001
+   }
+  ]
+ }
+]

@@ -1,0 +1,306 @@
+[
+ {
+  "id": "SFX_UI",
+  "set": "UI: tap, open, close, equip, coin, crystal, error"
+ },
+ {
+  "id": "SFX_Forge",
+  "set": "forge: hammer strike ×3, success, fail crack, scroll burn, dismantle"
+ },
+ {
+  "id": "SFX_Loot",
+  "set": "loot: drop sound for each tier (5), legendary and mythic specials"
+ },
+ {
+  "id": "SFX_Player",
+  "set": "player: footsteps by surface (Loop3D synth), jump, land, roll, block raise, block hit, hurt, winded breath, death, respawn"
+ },
+ {
+  "id": "SFX_Weapons",
+  "set": "weapons: for each class swing ×3, hit, crit, skill"
+ },
+ {
+  "id": "SFX_Skills",
+  "set": "skills: Heal, Rime Lance, Thousand Cuts, Verdant Ward, Mending Glow"
+ },
+ {
+  "id": "SFX_World",
+  "set": "world: Spire Gate hum and travel, chest break by tier, ice crack, pressure plate, bell toll, lamp light and snuff, wind lift"
+ },
+ {
+  "id": "SFX_AmbienceForEachFloorAndTownLoop3DSynth",
+  "set": "ambience for each floor and town (Loop3D synth: wind, water, birds, insects, fire)"
+ },
+ {
+  "id": "SFX_Admin",
+  "set": "admin: menu open, toggle on, toggle off"
+ },
+ {
+  "id": "SFX_ThicketBoar",
+  "set": "Thicket Boar: 5 sounds"
+ },
+ {
+  "id": "SFX_ShoreCrab",
+  "set": "Shore Crab: 5 sounds"
+ },
+ {
+  "id": "SFX_GladeWolf",
+  "set": "Glade Wolf: 5 sounds"
+ },
+ {
+  "id": "SFX_IronhideBear",
+  "set": "Ironhide Bear: 7 sounds"
+ },
+ {
+  "id": "SFX_RuinSentry",
+  "set": "Ruin Sentry: 7 sounds"
+ },
+ {
+  "id": "SFX_BarrowKnight",
+  "set": "Barrow Knight: 7 sounds"
+ },
+ {
+  "id": "SFX_AlphaFangmaw",
+  "set": "Alpha Fangmaw: 7 sounds"
+ },
+ {
+  "id": "SFX_Gorran",
+  "set": "Gorran the Bandit King: 9 sounds"
+ },
+ {
+  "id": "SFX_RustleafBeetle",
+  "set": "Rustleaf Beetle: 5 sounds"
+ },
+ {
+  "id": "SFX_Gliderleaf",
+  "set": "Gliderleaf: 5 sounds"
+ },
+ {
+  "id": "SFX_ThicketTortoise",
+  "set": "Thicket Tortoise: 7 sounds"
+ },
+ {
+  "id": "SFX_BarkOgre",
+  "set": "Bark Ogre: 7 sounds"
+ },
+ {
+  "id": "SFX_AmberWasp",
+  "set": "Amber Wasp: 5 sounds"
+ },
+ {
+  "id": "SFX_PearlbackSentinel",
+  "set": "Pearlback Sentinel: 7 sounds"
+ },
+ {
+  "id": "SFX_Briarshell",
+  "set": "Briarshell: 7 sounds"
+ },
+ {
+  "id": "SFX_MotherThistle",
+  "set": "Mother Thistle, the Hive Warden: 9 sounds"
+ },
+ {
+  "id": "SFX_RimeWolf",
+  "set": "Rime Wolf: 7 sounds"
+ },
+ {
+  "id": "SFX_FrostWisp",
+  "set": "Frost Wisp: 5 sounds"
+ },
+ {
+  "id": "SFX_GlacierCrab",
+  "set": "Glacier Crab: 5 sounds"
+ },
+ {
+  "id": "SFX_SnowhideBrute",
+  "set": "Snowhide Brute: 7 sounds"
+ },
+ {
+  "id": "SFX_IceboundSentry",
+  "set": "Icebound Sentry: 7 sounds"
+ },
+ {
+  "id": "SFX_FrostStalker",
+  "set": "Frost Stalker: 7 sounds"
+ },
+ {
+  "id": "SFX_Rimehorn",
+  "set": "Rimehorn: 7 sounds"
+ },
+ {
+  "id": "SFX_Kyrr",
+  "set": "Kyrr, the Rime Sovereign: 9 sounds"
+ },
+ {
+  "id": "SFX_TideCrocodile",
+  "set": "Tide Crocodile: 7 sounds"
+ },
+ {
+  "id": "SFX_VineStrangler",
+  "set": "Vine Strangler: 7 sounds"
+ },
+ {
+  "id": "SFX_CanopyApe",
+  "set": "Canopy Ape: 7 sounds"
+ },
+ {
+  "id": "SFX_RuinCub",
+  "set": "Ruin Cub: 7 sounds"
+ },
+ {
+  "id": "SFX_LionGuard",
+  "set": "Lion Guard: 7 sounds"
+ },
+ {
+  "id": "SFX_TheRotgrub",
+  "set": "The Rotgrub: 7 sounds"
+ },
+ {
+  "id": "SFX_Saberjaw",
+  "set": "Saberjaw, the Ruin Lion: 9 sounds"
+ },
+ {
+  "id": "SFX_DuneJackal",
+  "set": "Dune Jackal: 7 sounds"
+ },
+ {
+  "id": "SFX_MirageWisp",
+  "set": "Mirage Wisp: 7 sounds"
+ },
+ {
+  "id": "SFX_SandWyrmling",
+  "set": "Sand Wyrmling: 7 sounds"
+ },
+ {
+  "id": "SFX_CactusBrute",
+  "set": "Cactus Brute: 7 sounds"
+ },
+ {
+  "id": "SFX_CentaurLancer",
+  "set": "Centaur Lancer: 7 sounds"
+ },
+ {
+  "id": "SFX_DuneStinger",
+  "set": "Dune Stinger: 9 sounds"
+ },
+ {
+  "id": "SFX_Khaztar",
+  "set": "Khaztar, the Dune Centurion: 9 sounds"
+ },
+ {
+  "id": "SFX_Sporeling",
+  "set": "Sporeling: 7 sounds"
+ },
+ {
+  "id": "SFX_GlowcapMoth",
+  "set": "Glowcap Moth: 7 sounds"
+ },
+ {
+  "id": "SFX_MireToad",
+  "set": "Mire Toad: 7 sounds"
+ },
+ {
+  "id": "SFX_BogLurker",
+  "set": "Bog Lurker: 7 sounds"
+ },
+ {
+  "id": "SFX_FungalKnight",
+  "set": "Fungal Knight: 7 sounds"
+ },
+ {
+  "id": "SFX_BogToadKing",
+  "set": "Bog Toad King: 7 sounds"
+ },
+ {
+  "id": "SFX_Sporegut",
+  "set": "Sporegut, the Toadstool Colossus: 9 sounds"
+ },
+ {
+  "id": "SFX_PetalSprite",
+  "set": "Petal Sprite: 7 sounds"
+ },
+ {
+  "id": "SFX_BrambleBoar",
+  "set": "Bramble Boar: 7 sounds"
+ },
+ {
+  "id": "SFX_GroveWanderer",
+  "set": "Grove Wanderer: 7 sounds"
+ },
+ {
+  "id": "SFX_FeatherlessGriffin",
+  "set": "Featherless Griffin: 7 sounds"
+ },
+ {
+  "id": "SFX_BriarGolem",
+  "set": "Briar Golem: 7 sounds"
+ },
+ {
+  "id": "SFX_SkywingGriffin",
+  "set": "Skywing Griffin: 9 sounds"
+ },
+ {
+  "id": "SFX_OldThornback",
+  "set": "Old Thornback, the Grove Titan: 9 sounds"
+ },
+ {
+  "id": "SFX_AshImp",
+  "set": "Ash Imp: 7 sounds"
+ },
+ {
+  "id": "SFX_EmberHound",
+  "set": "Ember Hound: 7 sounds"
+ },
+ {
+  "id": "SFX_LavaCrawler",
+  "set": "Lava Crawler: 7 sounds"
+ },
+ {
+  "id": "SFX_FallenChorister",
+  "set": "Fallen Chorister: 7 sounds"
+ },
+ {
+  "id": "SFX_BellGargoyle",
+  "set": "Bell Gargoyle: 7 sounds"
+ },
+ {
+  "id": "SFX_CinderHound",
+  "set": "Cinder Hound: 7 sounds"
+ },
+ {
+  "id": "SFX_TheChoirWraith",
+  "set": "The Choir Wraith: 7 sounds"
+ },
+ {
+  "id": "SFX_AshenAbbot",
+  "set": "The Ashen Abbot: 9 sounds"
+ },
+ {
+  "id": "SFX_CryptBat",
+  "set": "Crypt Bat: 5 sounds"
+ },
+ {
+  "id": "SFX_BellRinger",
+  "set": "Bell Ringer: 7 sounds"
+ },
+ {
+  "id": "SFX_LamplighterWraith",
+  "set": "Lamplighter Wraith: 7 sounds"
+ },
+ {
+  "id": "SFX_DuskKnight",
+  "set": "Dusk Knight: 7 sounds"
+ },
+ {
+  "id": "SFX_UndyingServant",
+  "set": "Undying Servant: 7 sounds"
+ },
+ {
+  "id": "SFX_Bellwarden",
+  "set": "The Bellwarden: 11 sounds"
+ },
+ {
+  "id": "SFX_People_Barks",
+  "set": "18 people: one short greeting bark each (hums and sighs, no words)"
+ }
+]

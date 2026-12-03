@@ -1,0 +1,236 @@
+[
+ {
+  "id": "MU_Title",
+  "title": "Title",
+  "plays": "Title",
+  "brief": "The Spire at dusk: a slow theme on piano and strings that every floor theme borrows from"
+ },
+ {
+  "id": "MU_TheTale",
+  "title": "The Tale",
+  "plays": "The Tale",
+  "brief": "The opening film: a lone voice, then full strings and a bell"
+ },
+ {
+  "id": "MU_LanternfallByDay",
+  "title": "Lanternfall by day",
+  "plays": "Lanternfall by day",
+  "brief": "Cosy: acoustic guitar, accordion, light percussion"
+ },
+ {
+  "id": "MU_LanternfallByNight",
+  "title": "Lanternfall by night",
+  "plays": "Lanternfall by night",
+  "brief": "The same tune, slower, on music box and soft strings"
+ },
+ {
+  "id": "MU_Anvilreach",
+  "title": "Anvilreach",
+  "plays": "Anvilreach",
+  "brief": "Hammers in the rhythm: low brass, anvils, steady drums"
+ },
+ {
+  "id": "MU_TheForge",
+  "title": "The Forge",
+  "plays": "The Forge",
+  "brief": "A short loop under the forge screen; hammer hits on the beat"
+ },
+ {
+  "id": "MU_AshringArena",
+  "title": "Ashring Arena",
+  "plays": "Ashring Arena",
+  "brief": "Bold and playful: brass and claps"
+ },
+ {
+  "id": "MU_EchoHall",
+  "title": "Echo Hall",
+  "plays": "Echo Hall",
+  "brief": "Every boss theme, ghostly and slow"
+ },
+ {
+  "id": "MU_VictorySting",
+  "title": "Victory sting",
+  "plays": "Victory sting",
+  "brief": "After a boss falls (3 s)"
+ },
+ {
+  "id": "MU_LegendarySting",
+  "title": "Legendary sting",
+  "plays": "Legendary sting",
+  "brief": "When a legendary drops (3 s)"
+ },
+ {
+  "id": "MU_MythicSting",
+  "title": "Mythic sting",
+  "plays": "Mythic sting",
+  "brief": "When a mythic awakens (5 s)"
+ },
+ {
+  "id": "MU_LevelUpSting",
+  "title": "Level-up sting",
+  "plays": "Level-up sting",
+  "brief": "(1.5 s)"
+ },
+ {
+  "id": "MU_F1_Field",
+  "title": "Greenhollow Wilds: field",
+  "plays": "Floor 1 field",
+  "brief": "Bright and curious: flute, plucked strings, light hand drums"
+ },
+ {
+  "id": "MU_F1_Dungeon",
+  "title": "Greenhollow Wilds: dungeon",
+  "plays": "Floor 1 dungeon",
+  "brief": "The maze: low strings and echoing chimes"
+ },
+ {
+  "id": "MU_F1_Boss",
+  "title": "Greenhollow Wilds: boss",
+  "plays": "Floor 1 boss",
+  "brief": "Gorran: brass and war drums"
+ },
+ {
+  "id": "MU_F2_Field",
+  "title": "Emberleaf Vale: field",
+  "plays": "Floor 2 field",
+  "brief": "Warm and wistful: cello, harp, soft woodwinds"
+ },
+ {
+  "id": "MU_F2_Dungeon",
+  "title": "Emberleaf Vale: dungeon",
+  "plays": "Floor 2 dungeon",
+  "brief": "Ember Tower: ticking percussion and rising strings"
+ },
+ {
+  "id": "MU_F2_Boss",
+  "title": "Emberleaf Vale: boss",
+  "plays": "Floor 2 boss",
+  "brief": "Mother Thistle: buzzing strings and taiko"
+ },
+ {
+  "id": "MU_F3_Field",
+  "title": "Frostmantle Reach: field",
+  "plays": "Floor 3 field",
+  "brief": "Cold and spacious: glass harmonica, choir pads, slow bells"
+ },
+ {
+  "id": "MU_F3_Dungeon",
+  "title": "Frostmantle Reach: dungeon",
+  "plays": "Floor 3 dungeon",
+  "brief": "Glacier Keep: low brass and wind"
+ },
+ {
+  "id": "MU_F3_Boss",
+  "title": "Frostmantle Reach: boss",
+  "plays": "Floor 3 boss",
+  "brief": "Kyrr: icy strings and pounding drums"
+ },
+ {
+  "id": "MU_F4_Field",
+  "title": "Verdant Deep: field",
+  "plays": "Floor 4 field",
+  "brief": "Humid and rhythmic: marimba, log drums, wooden flutes"
+ },
+ {
+  "id": "MU_F4_Dungeon",
+  "title": "Verdant Deep: dungeon",
+  "plays": "Floor 4 dungeon",
+  "brief": "The catacombs: dripping echoes and low choir"
+ },
+ {
+  "id": "MU_F4_Boss",
+  "title": "Verdant Deep: boss",
+  "plays": "Floor 4 boss",
+  "brief": "Saberjaw: big drums and horns"
+ },
+ {
+  "id": "MU_F5_Field",
+  "title": "Sunscar Dunes: field",
+  "plays": "Floor 5 field",
+  "brief": "Hot and open: oud, frame drums, low duduk"
+ },
+ {
+  "id": "MU_F5_Dungeon",
+  "title": "Sunscar Dunes: dungeon",
+  "plays": "Floor 5 dungeon",
+  "brief": "The palace: driving percussion"
+ },
+ {
+  "id": "MU_F5_Boss",
+  "title": "Sunscar Dunes: boss",
+  "plays": "Floor 5 boss",
+  "brief": "Khaztar: brass fanfares and war drums"
+ },
+ {
+  "id": "MU_F7_Field",
+  "title": "Murkcap Mire: field",
+  "plays": "Floor 7 field",
+  "brief": "Damp and dreamy: muted vibraphone, bass clarinet, frog-like percussion"
+ },
+ {
+  "id": "MU_F7_Dungeon",
+  "title": "Murkcap Mire: dungeon",
+  "plays": "Floor 7 dungeon",
+  "brief": "Sporeheart Cavern: wet drones"
+ },
+ {
+  "id": "MU_F7_Boss",
+  "title": "Murkcap Mire: boss",
+  "plays": "Floor 7 boss",
+  "brief": "Sporegut: lumbering tubas and low drums"
+ },
+ {
+  "id": "MU_F8_Field",
+  "title": "Bloomcrest Highlands: field",
+  "plays": "Floor 8 field",
+  "brief": "Bright and soaring: violin, recorder, harp"
+ },
+ {
+  "id": "MU_F8_Dungeon",
+  "title": "Bloomcrest Highlands: dungeon",
+  "plays": "Floor 8 dungeon",
+  "brief": "The terraces: wind chimes and strings"
+ },
+ {
+  "id": "MU_F8_Boss",
+  "title": "Bloomcrest Highlands: boss",
+  "plays": "Floor 8 boss",
+  "brief": "Old Thornback: grand orchestra with organ"
+ },
+ {
+  "id": "MU_F9_Field",
+  "title": "Cinderwrath: field",
+  "plays": "Floor 9 field",
+  "brief": "Dark and sacred: pipe-organ drones, low choir, distant bells"
+ },
+ {
+  "id": "MU_F9_Dungeon",
+  "title": "Cinderwrath: dungeon",
+  "plays": "Floor 9 dungeon",
+  "brief": "The abyss: rumbling drums"
+ },
+ {
+  "id": "MU_F9_Boss",
+  "title": "Cinderwrath: boss",
+  "plays": "Floor 9 boss",
+  "brief": "The Ashen Abbot: full choir and organ"
+ },
+ {
+  "id": "MU_F10_Field",
+  "title": "Duskveil Citadel: field",
+  "plays": "Floor 10 field",
+  "brief": "Gothic and tense: harpsichord, low strings, slow bells"
+ },
+ {
+  "id": "MU_F10_Dungeon",
+  "title": "Duskveil Citadel: dungeon",
+  "plays": "Floor 10 dungeon",
+  "brief": "The Long Stair: heartbeat drums"
+ },
+ {
+  "id": "MU_F10_Boss",
+  "title": "Duskveil Citadel: boss",
+  "plays": "Floor 10 boss",
+  "brief": "The Bellwarden: choir, organ and bells"
+ }
+]

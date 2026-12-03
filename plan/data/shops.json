@@ -1,0 +1,346 @@
+[
+ {
+  "id": "shop_novice_outfitter",
+  "name": "Novice Outfitter",
+  "town": "Lanternfall",
+  "keeper": "Mabel and Pip Coyle",
+  "stock": [
+   {
+    "item": "w_iron_longsword",
+    "price": 100
+   },
+   {
+    "item": "w_iron_greatsword",
+    "price": 100
+   },
+   {
+    "item": "w_iron_katana",
+    "price": 100
+   },
+   {
+    "item": "w_iron_rapier",
+    "price": 100
+   },
+   {
+    "item": "w_bronze_longsword",
+    "price": 255
+   },
+   {
+    "item": "w_bronze_greatsword",
+    "price": 255
+   },
+   {
+    "item": "w_bronze_katana",
+    "price": 255
+   },
+   {
+    "item": "w_bronze_rapier",
+    "price": 255
+   },
+   {
+    "item": "w_steel_longsword",
+    "price": 450
+   },
+   {
+    "item": "w_steel_greatsword",
+    "price": 450
+   },
+   {
+    "item": "w_steel_katana",
+    "price": 450
+   },
+   {
+    "item": "w_steel_rapier",
+    "price": 450
+   },
+   {
+    "item": "a_iron_armor",
+    "price": 100
+   },
+   {
+    "item": "a_bronze_armor",
+    "price": 255
+   },
+   {
+    "item": "a_steel_armor",
+    "price": 450
+   },
+   {
+    "item": "s_iron_buckler",
+    "price": 400
+   }
+  ]
+ },
+ {
+  "id": "shop_journeyman_armory",
+  "name": "Journeyman Armory",
+  "town": "Lanternfall",
+  "keeper": "Hesketh",
+  "stock": [
+   {
+    "item": "w_ashen_longsword",
+    "price": 710
+   },
+   {
+    "item": "w_ashen_greatsword",
+    "price": 710
+   },
+   {
+    "item": "w_ashen_katana",
+    "price": 710
+   },
+   {
+    "item": "w_ashen_rapier",
+    "price": 710
+   },
+   {
+    "item": "w_silver_longsword",
+    "price": 1100
+   },
+   {
+    "item": "w_silver_greatsword",
+    "price": 1100
+   },
+   {
+    "item": "w_silver_katana",
+    "price": 1100
+   },
+   {
+    "item": "w_silver_rapier",
+    "price": 1100
+   },
+   {
+    "item": "w_cobalt_longsword",
+    "price": 1750
+   },
+   {
+    "item": "w_cobalt_greatsword",
+    "price": 1750
+   },
+   {
+    "item": "w_cobalt_katana",
+    "price": 1750
+   },
+   {
+    "item": "w_cobalt_rapier",
+    "price": 1750
+   },
+   {
+    "item": "w_blacksteel_longsword",
+    "price": 2750
+   },
+   {
+    "item": "w_blacksteel_greatsword",
+    "price": 2750
+   },
+   {
+    "item": "w_blacksteel_katana",
+    "price": 2750
+   },
+   {
+    "item": "w_blacksteel_rapier",
+    "price": 2750
+   },
+   {
+    "item": "a_ashen_armor",
+    "price": 710
+   },
+   {
+    "item": "a_silver_armor",
+    "price": 1100
+   },
+   {
+    "item": "a_cobalt_armor",
+    "price": 1750
+   },
+   {
+    "item": "a_blacksteel_armor",
+    "price": 2750
+   },
+   {
+    "item": "s_silver_shield",
+    "price": 1100
+   },
+   {
+    "item": "s_blacksteel_shield",
+    "price": 2750
+   }
+  ]
+ },
+ {
+  "id": "shop_veteran_arsenal",
+  "name": "Veteran Arsenal",
+  "town": "Lanternfall",
+  "keeper": "Dame Ilsabet",
+  "stock": [
+   {
+    "item": "w_moonsteel_longsword",
+    "price": 9000
+   },
+   {
+    "item": "w_moonsteel_greatsword",
+    "price": 9000
+   },
+   {
+    "item": "w_moonsteel_katana",
+    "price": 9000
+   },
+   {
+    "item": "w_moonsteel_rapier",
+    "price": 9000
+   },
+   {
+    "item": "w_starforged_longsword",
+    "price": 18000
+   },
+   {
+    "item": "w_starforged_greatsword",
+    "price": 18000
+   },
+   {
+    "item": "w_starforged_katana",
+    "price": 18000
+   },
+   {
+    "item": "w_starforged_rapier",
+    "price": 18000
+   },
+   {
+    "item": "a_moonsteel_armor",
+    "price": 9000
+   },
+   {
+    "item": "a_starforged_armor",
+    "price": 18000
+   },
+   {
+    "item": "s_starforged_shield",
+    "price": 18000
+   }
+  ]
+ },
+ {
+  "id": "shop_weapon_hall",
+  "name": "Weapon Hall",
+  "town": "Anvilreach",
+  "keeper": "Kade",
+  "stock": [
+   {
+    "item": "w_anvilborn_longsword",
+    "price": 42350
+   },
+   {
+    "item": "w_anvilborn_greatsword",
+    "price": 42350
+   },
+   {
+    "item": "w_anvilborn_katana",
+    "price": 42350
+   },
+   {
+    "item": "w_anvilborn_rapier",
+    "price": 42350
+   },
+   {
+    "item": "w_emberforged_longsword",
+    "price": 78000
+   },
+   {
+    "item": "w_emberforged_greatsword",
+    "price": 78000
+   },
+   {
+    "item": "w_emberforged_katana",
+    "price": 78000
+   },
+   {
+    "item": "w_emberforged_rapier",
+    "price": 78000
+   },
+   {
+    "item": "w_runed_longsword",
+    "price": 143750
+   },
+   {
+    "item": "w_runed_greatsword",
+    "price": 143750
+   },
+   {
+    "item": "w_runed_katana",
+    "price": 143750
+   },
+   {
+    "item": "w_runed_rapier",
+    "price": 143750
+   },
+   {
+    "item": "w_crowned_longsword",
+    "price": 264850
+   },
+   {
+    "item": "w_crowned_greatsword",
+    "price": 264850
+   },
+   {
+    "item": "w_crowned_katana",
+    "price": 264850
+   },
+   {
+    "item": "w_crowned_rapier",
+    "price": 264850
+   }
+  ]
+ },
+ {
+  "id": "shop_armor_hall",
+  "name": "Armor Hall",
+  "town": "Anvilreach",
+  "keeper": "Marrow",
+  "stock": [
+   {
+    "item": "a_anvilborn_armor",
+    "price": 42350
+   },
+   {
+    "item": "a_emberforged_armor",
+    "price": 78000
+   },
+   {
+    "item": "a_runed_armor",
+    "price": 143750
+   },
+   {
+    "item": "a_crowned_armor",
+    "price": 264850
+   },
+   {
+    "item": "s_emberforged_shield",
+    "price": 78000
+   },
+   {
+    "item": "s_crowned_shield",
+    "price": 264850
+   },
+   {
+    "item": "c_anvilborn_charm",
+    "price": 42350
+   },
+   {
+    "item": "c_runed_charm",
+    "price": 143750
+   }
+  ]
+ },
+ {
+  "id": "shop_glint",
+  "name": "Glint's stall",
+  "town": "Lanternfall",
+  "keeper": "Glint",
+  "stock": [
+   {
+    "item": "crystal_common",
+    "price": 60
+   }
+  ]
+ }
+]

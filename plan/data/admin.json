@@ -1,0 +1,506 @@
+[
+ {
+  "tab": "Self",
+  "id": "god",
+  "power": "god",
+  "does": "Take no damage"
+ },
+ {
+  "tab": "Self",
+  "id": "stamina",
+  "power": "stamina",
+  "does": "Infinite stamina"
+ },
+ {
+  "tab": "Self",
+  "id": "cooldowns",
+  "power": "cooldowns",
+  "does": "No skill cooldowns"
+ },
+ {
+  "tab": "Self",
+  "id": "onehit",
+  "power": "onehit",
+  "does": "Every hit kills (bosses included)"
+ },
+ {
+  "tab": "Self",
+  "id": "damage",
+  "power": "damage ×",
+  "does": "Damage multiplier from ×0.1 to ×100"
+ },
+ {
+  "tab": "Self",
+  "id": "fly",
+  "power": "fly",
+  "does": "Fly freely; Space/Shift or on-screen up and down"
+ },
+ {
+  "tab": "Self",
+  "id": "noclip",
+  "power": "noclip",
+  "does": "Pass through walls, floors and everything else"
+ },
+ {
+  "tab": "Self",
+  "id": "speed",
+  "power": "speed ×",
+  "does": "Move speed from ×0.5 to ×10"
+ },
+ {
+  "tab": "Self",
+  "id": "jump",
+  "power": "jump ×",
+  "does": "Jump height from ×1 to ×10"
+ },
+ {
+  "tab": "Self",
+  "id": "unseen",
+  "power": "unseen",
+  "does": "Mobs ignore you"
+ },
+ {
+  "tab": "Self",
+  "id": "stealth",
+  "power": "stealth",
+  "does": "Players can't see you (moderation only; logged; chat off)"
+ },
+ {
+  "tab": "Self",
+  "id": "level",
+  "power": "level",
+  "does": "Set your level from 1 to 100"
+ },
+ {
+  "tab": "Self",
+  "id": "heal",
+  "power": "heal",
+  "does": "Full health and stamina"
+ },
+ {
+  "tab": "Self",
+  "id": "revive",
+  "power": "revive",
+  "does": "Revive yourself or a party member"
+ },
+ {
+  "tab": "Self",
+  "id": "size",
+  "power": "size ×",
+  "does": "Character size from ×0.5 to ×3"
+ },
+ {
+  "tab": "Self",
+  "id": "blade_shape",
+  "power": "blade shape",
+  "does": "The Bound Blade takes the look of any sword"
+ },
+ {
+  "tab": "Self",
+  "id": "title",
+  "power": "title",
+  "does": "Show or hide \"the Creator\" above your name"
+ },
+ {
+  "tab": "Items",
+  "id": "give",
+  "power": "give",
+  "does": "Any item, any count, at any upgrade level (search the whole catalogue)"
+ },
+ {
+  "tab": "Items",
+  "id": "gild",
+  "power": "gild",
+  "does": "Give yourself any amount of Gild"
+ },
+ {
+  "tab": "Items",
+  "id": "crystals",
+  "power": "crystals",
+  "does": "Crystals of any tier"
+ },
+ {
+  "tab": "Items",
+  "id": "scrolls",
+  "power": "scrolls",
+  "does": "Protection Scrolls"
+ },
+ {
+  "tab": "Items",
+  "id": "materials",
+  "power": "materials",
+  "does": "Every material, any count"
+ },
+ {
+  "tab": "Items",
+  "id": "catalysts",
+  "power": "catalysts",
+  "does": "Any catalyst"
+ },
+ {
+  "tab": "Items",
+  "id": "relic",
+  "power": "relic",
+  "does": "Any floor's relic"
+ },
+ {
+  "tab": "Items",
+  "id": "awaken",
+  "power": "awaken",
+  "does": "Awaken a relic into its mythic at once"
+ },
+ {
+  "tab": "Items",
+  "id": "max",
+  "power": "max",
+  "does": "Max the upgrade on the item you hold"
+ },
+ {
+  "tab": "Items",
+  "id": "copy",
+  "power": "copy",
+  "does": "Copy an item (marked admin-made)"
+ },
+ {
+  "tab": "Items",
+  "id": "allow_trade",
+  "power": "allow trade",
+  "does": "Let one admin-made item be traded"
+ },
+ {
+  "tab": "Items",
+  "id": "clear_bag",
+  "power": "clear bag",
+  "does": "Empty your bag (asks to confirm)"
+ },
+ {
+  "tab": "World",
+  "id": "tp",
+  "power": "tp",
+  "does": "Teleport to any floor, zone, boss, coordinates or a tap on the map"
+ },
+ {
+  "tab": "World",
+  "id": "unlock_all",
+  "power": "unlock all",
+  "does": "Unlock every floor"
+ },
+ {
+  "tab": "World",
+  "id": "time",
+  "power": "time",
+  "does": "Set the time of day, or freeze it"
+ },
+ {
+  "tab": "World",
+  "id": "day_length",
+  "power": "day length",
+  "does": "Change how long a day lasts"
+ },
+ {
+  "tab": "World",
+  "id": "fog",
+  "power": "fog",
+  "does": "Fog thickness"
+ },
+ {
+  "tab": "World",
+  "id": "light",
+  "power": "light",
+  "does": "Lighting moods: dawn, noon, dusk, night (all live light)"
+ },
+ {
+  "tab": "World",
+  "id": "gravity",
+  "power": "gravity ×",
+  "does": "Gravity from ×0.2 to ×2"
+ },
+ {
+  "tab": "World",
+  "id": "respawns",
+  "power": "respawns",
+  "does": "Override respawn timers on this floor"
+ },
+ {
+  "tab": "World",
+  "id": "reset_floor",
+  "power": "reset floor",
+  "does": "Respawn everything on this floor"
+ },
+ {
+  "tab": "Spawn",
+  "id": "spawn",
+  "power": "spawn",
+  "does": "Any mob, mini-boss or boss, any number, where you point"
+ },
+ {
+  "tab": "Spawn",
+  "id": "wave",
+  "power": "wave",
+  "does": "A wave of this floor's mobs"
+ },
+ {
+  "tab": "Spawn",
+  "id": "boss_phase",
+  "power": "boss phase",
+  "does": "Push a boss into its half-health phase"
+ },
+ {
+  "tab": "Spawn",
+  "id": "kill_all",
+  "power": "kill all",
+  "does": "Kill everything within a radius"
+ },
+ {
+  "tab": "Spawn",
+  "id": "freeze_minds",
+  "power": "freeze minds",
+  "does": "Stop every mob in place"
+ },
+ {
+  "tab": "Spawn",
+  "id": "aggro",
+  "power": "aggro",
+  "does": "Mobs ignore everyone, or chase everyone"
+ },
+ {
+  "tab": "Spawn",
+  "id": "chest",
+  "power": "chest",
+  "does": "A chest of any tier"
+ },
+ {
+  "tab": "Spawn",
+  "id": "beam_test",
+  "power": "beam test",
+  "does": "Show every loot beam and sound"
+ },
+ {
+  "tab": "Tuning",
+  "id": "edit",
+  "power": "edit",
+  "does": "Live-edit any data value: odds, HP, damage, prices"
+ },
+ {
+  "tab": "Tuning",
+  "id": "save_tuning",
+  "power": "save tuning",
+  "does": "Write your edits to the server for everyone"
+ },
+ {
+  "tab": "Tuning",
+  "id": "rates",
+  "power": "rates",
+  "does": "Global drop, EXP and Gild multipliers"
+ },
+ {
+  "tab": "Tuning",
+  "id": "event",
+  "power": "event",
+  "does": "Start or stop a timed event (for example double drops)"
+ },
+ {
+  "tab": "Tuning",
+  "id": "reload",
+  "power": "reload",
+  "does": "Reload every data table"
+ },
+ {
+  "tab": "Players",
+  "id": "list",
+  "power": "list",
+  "does": "Everyone online: age group, floor, party, level"
+ },
+ {
+  "tab": "Players",
+  "id": "goto",
+  "power": "goto",
+  "does": "Teleport to a player"
+ },
+ {
+  "tab": "Players",
+  "id": "bring",
+  "power": "bring",
+  "does": "Bring a player to you"
+ },
+ {
+  "tab": "Players",
+  "id": "spectate",
+  "power": "spectate",
+  "does": "Watch a player's camera"
+ },
+ {
+  "tab": "Players",
+  "id": "inspect",
+  "power": "inspect",
+  "does": "See a player's bag and gear"
+ },
+ {
+  "tab": "Players",
+  "id": "grant",
+  "power": "grant",
+  "does": "Give a player an item (asks for a reason)"
+ },
+ {
+  "tab": "Players",
+  "id": "take",
+  "power": "take",
+  "does": "Remove an item from a player (asks for a reason)"
+ },
+ {
+  "tab": "Players",
+  "id": "set_level",
+  "power": "set level",
+  "does": "Set a player's level (asks for a reason)"
+ },
+ {
+  "tab": "Players",
+  "id": "kick",
+  "power": "kick",
+  "does": "Send a player back to the title screen"
+ },
+ {
+  "tab": "Players",
+  "id": "mute",
+  "power": "mute",
+  "does": "Mute for 5 minutes to 7 days"
+ },
+ {
+  "tab": "Players",
+  "id": "ban",
+  "power": "ban",
+  "does": "Ban for 1 day to forever"
+ },
+ {
+  "tab": "Players",
+  "id": "warn",
+  "power": "warn",
+  "does": "Send a private warning"
+ },
+ {
+  "tab": "Players",
+  "id": "reports",
+  "power": "reports",
+  "does": "Read and resolve reports"
+ },
+ {
+  "tab": "Players",
+  "id": "audit",
+  "power": "audit",
+  "does": "Read the admin log"
+ },
+ {
+  "tab": "Debug",
+  "id": "hitboxes",
+  "power": "hitboxes",
+  "does": "Show hitboxes and hit windows"
+ },
+ {
+  "tab": "Debug",
+  "id": "minds",
+  "power": "minds",
+  "does": "Show every mob's state and its 0.4 s chase target"
+ },
+ {
+  "tab": "Debug",
+  "id": "nav",
+  "power": "nav",
+  "does": "Show the navmesh"
+ },
+ {
+  "tab": "Debug",
+  "id": "collision",
+  "power": "collision",
+  "does": "Show collision shapes"
+ },
+ {
+  "tab": "Debug",
+  "id": "stats",
+  "power": "stats",
+  "does": "Frame rate, frame time, memory, draw calls"
+ },
+ {
+  "tab": "Debug",
+  "id": "net",
+  "power": "net",
+  "does": "Ping, packet loss, who is hosting"
+ },
+ {
+  "tab": "Debug",
+  "id": "free_camera",
+  "power": "free camera",
+  "does": "Fly the camera on its own"
+ },
+ {
+  "tab": "Debug",
+  "id": "photo",
+  "power": "photo",
+  "does": "Hide the HUD; depth of field; looks"
+ },
+ {
+  "tab": "Debug",
+  "id": "slow_motion",
+  "power": "slow motion",
+  "does": "Game speed from ×0.05 to ×1"
+ },
+ {
+  "tab": "Debug",
+  "id": "step",
+  "power": "step",
+  "does": "Advance one frame while paused"
+ },
+ {
+  "tab": "Debug",
+  "id": "spawns",
+  "power": "spawns",
+  "does": "Show spawn points and their timers"
+ },
+ {
+  "tab": "Debug",
+  "id": "rolls",
+  "power": "rolls",
+  "does": "Show every loot roll as it happens"
+ },
+ {
+  "tab": "Debug",
+  "id": "overview",
+  "power": "overview",
+  "does": "See the whole floor from above"
+ },
+ {
+  "tab": "Server",
+  "id": "broadcast",
+  "power": "broadcast",
+  "does": "A message to everyone, or to one room"
+ },
+ {
+  "tab": "Server",
+  "id": "message_of_the_day",
+  "power": "message of the day",
+  "does": "Shown at sign-in"
+ },
+ {
+  "tab": "Server",
+  "id": "maintenance",
+  "power": "maintenance",
+  "does": "Close sign-ins to everyone but Barcode"
+ },
+ {
+  "tab": "Server",
+  "id": "restart_room",
+  "power": "restart room",
+  "does": "Restart one live room"
+ },
+ {
+  "tab": "Server",
+  "id": "switches",
+  "power": "switches",
+  "does": "Turn the arena, trading or chat on and off"
+ },
+ {
+  "tab": "Server",
+  "id": "backup",
+  "power": "backup",
+  "does": "Snapshot the database now"
+ }
+]

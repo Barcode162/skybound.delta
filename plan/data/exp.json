@@ -1,0 +1,602 @@
+[
+ {
+  "level": 1,
+  "total": 0,
+  "to_next": 20,
+  "well_geared_health": 138
+ },
+ {
+  "level": 2,
+  "total": 20,
+  "to_next": 65,
+  "well_geared_health": 154
+ },
+ {
+  "level": 3,
+  "total": 85,
+  "to_next": 129,
+  "well_geared_health": 173
+ },
+ {
+  "level": 4,
+  "total": 214,
+  "to_next": 211,
+  "well_geared_health": 196
+ },
+ {
+  "level": 5,
+  "total": 425,
+  "to_next": 309,
+  "well_geared_health": 223
+ },
+ {
+  "level": 6,
+  "total": 734,
+  "to_next": 421,
+  "well_geared_health": 253
+ },
+ {
+  "level": 7,
+  "total": 1155,
+  "to_next": 547,
+  "well_geared_health": 287
+ },
+ {
+  "level": 8,
+  "total": 1702,
+  "to_next": 686,
+  "well_geared_health": 325
+ },
+ {
+  "level": 9,
+  "total": 2388,
+  "to_next": 838,
+  "well_geared_health": 366
+ },
+ {
+  "level": 10,
+  "total": 3226,
+  "to_next": 1002,
+  "well_geared_health": 411
+ },
+ {
+  "level": 11,
+  "total": 4228,
+  "to_next": 1179,
+  "well_geared_health": 460
+ },
+ {
+  "level": 12,
+  "total": 5407,
+  "to_next": 1367,
+  "well_geared_health": 513
+ },
+ {
+  "level": 13,
+  "total": 6774,
+  "to_next": 1566,
+  "well_geared_health": 569
+ },
+ {
+  "level": 14,
+  "total": 8340,
+  "to_next": 1776,
+  "well_geared_health": 629
+ },
+ {
+  "level": 15,
+  "total": 10116,
+  "to_next": 1997,
+  "well_geared_health": 692
+ },
+ {
+  "level": 16,
+  "total": 12113,
+  "to_next": 2229,
+  "well_geared_health": 759
+ },
+ {
+  "level": 17,
+  "total": 14342,
+  "to_next": 2471,
+  "well_geared_health": 830
+ },
+ {
+  "level": 18,
+  "total": 16813,
+  "to_next": 2723,
+  "well_geared_health": 905
+ },
+ {
+  "level": 19,
+  "total": 19536,
+  "to_next": 2985,
+  "well_geared_health": 984
+ },
+ {
+  "level": 20,
+  "total": 22521,
+  "to_next": 3257,
+  "well_geared_health": 1066
+ },
+ {
+  "level": 21,
+  "total": 25778,
+  "to_next": 3538,
+  "well_geared_health": 1151
+ },
+ {
+  "level": 22,
+  "total": 29316,
+  "to_next": 3830,
+  "well_geared_health": 1241
+ },
+ {
+  "level": 23,
+  "total": 33146,
+  "to_next": 4130,
+  "well_geared_health": 1334
+ },
+ {
+  "level": 24,
+  "total": 37276,
+  "to_next": 4440,
+  "well_geared_health": 1431
+ },
+ {
+  "level": 25,
+  "total": 41716,
+  "to_next": 4759,
+  "well_geared_health": 1531
+ },
+ {
+  "level": 26,
+  "total": 46475,
+  "to_next": 5087,
+  "well_geared_health": 1636
+ },
+ {
+  "level": 27,
+  "total": 51562,
+  "to_next": 5424,
+  "well_geared_health": 1744
+ },
+ {
+  "level": 28,
+  "total": 56986,
+  "to_next": 5770,
+  "well_geared_health": 1855
+ },
+ {
+  "level": 29,
+  "total": 62756,
+  "to_next": 6125,
+  "well_geared_health": 1971
+ },
+ {
+  "level": 30,
+  "total": 68881,
+  "to_next": 6488,
+  "well_geared_health": 2090
+ },
+ {
+  "level": 31,
+  "total": 75369,
+  "to_next": 6860,
+  "well_geared_health": 2212
+ },
+ {
+  "level": 32,
+  "total": 82229,
+  "to_next": 7241,
+  "well_geared_health": 2339
+ },
+ {
+  "level": 33,
+  "total": 89470,
+  "to_next": 7630,
+  "well_geared_health": 2469
+ },
+ {
+  "level": 34,
+  "total": 97100,
+  "to_next": 8027,
+  "well_geared_health": 2603
+ },
+ {
+  "level": 35,
+  "total": 105127,
+  "to_next": 8432,
+  "well_geared_health": 2740
+ },
+ {
+  "level": 36,
+  "total": 113559,
+  "to_next": 8846,
+  "well_geared_health": 2881
+ },
+ {
+  "level": 37,
+  "total": 122405,
+  "to_next": 9268,
+  "well_geared_health": 3026
+ },
+ {
+  "level": 38,
+  "total": 131673,
+  "to_next": 9698,
+  "well_geared_health": 3175
+ },
+ {
+  "level": 39,
+  "total": 141371,
+  "to_next": 10135,
+  "well_geared_health": 3327
+ },
+ {
+  "level": 40,
+  "total": 151506,
+  "to_next": 10581,
+  "well_geared_health": 3483
+ },
+ {
+  "level": 41,
+  "total": 162087,
+  "to_next": 11035,
+  "well_geared_health": 3643
+ },
+ {
+  "level": 42,
+  "total": 173122,
+  "to_next": 11496,
+  "well_geared_health": 3806
+ },
+ {
+  "level": 43,
+  "total": 184618,
+  "to_next": 11965,
+  "well_geared_health": 3973
+ },
+ {
+  "level": 44,
+  "total": 196583,
+  "to_next": 12442,
+  "well_geared_health": 4144
+ },
+ {
+  "level": 45,
+  "total": 209025,
+  "to_next": 12927,
+  "well_geared_health": 4319
+ },
+ {
+  "level": 46,
+  "total": 221952,
+  "to_next": 13419,
+  "well_geared_health": 4497
+ },
+ {
+  "level": 47,
+  "total": 235371,
+  "to_next": 13919,
+  "well_geared_health": 4679
+ },
+ {
+  "level": 48,
+  "total": 249290,
+  "to_next": 14426,
+  "well_geared_health": 4864
+ },
+ {
+  "level": 49,
+  "total": 263716,
+  "to_next": 14940,
+  "well_geared_health": 5053
+ },
+ {
+  "level": 50,
+  "total": 278656,
+  "to_next": 15462,
+  "well_geared_health": 5246
+ },
+ {
+  "level": 51,
+  "total": 294118,
+  "to_next": 15992,
+  "well_geared_health": 5443
+ },
+ {
+  "level": 52,
+  "total": 310110,
+  "to_next": 16529,
+  "well_geared_health": 5643
+ },
+ {
+  "level": 53,
+  "total": 326639,
+  "to_next": 17073,
+  "well_geared_health": 5847
+ },
+ {
+  "level": 54,
+  "total": 343712,
+  "to_next": 17624,
+  "well_geared_health": 6055
+ },
+ {
+  "level": 55,
+  "total": 361336,
+  "to_next": 18182,
+  "well_geared_health": 6267
+ },
+ {
+  "level": 56,
+  "total": 379518,
+  "to_next": 18748,
+  "well_geared_health": 6482
+ },
+ {
+  "level": 57,
+  "total": 398266,
+  "to_next": 19320,
+  "well_geared_health": 6701
+ },
+ {
+  "level": 58,
+  "total": 417586,
+  "to_next": 19900,
+  "well_geared_health": 6923
+ },
+ {
+  "level": 59,
+  "total": 437486,
+  "to_next": 20487,
+  "well_geared_health": 7149
+ },
+ {
+  "level": 60,
+  "total": 457973,
+  "to_next": 21081,
+  "well_geared_health": 7379
+ },
+ {
+  "level": 61,
+  "total": 479054,
+  "to_next": 21682,
+  "well_geared_health": 7613
+ },
+ {
+  "level": 62,
+  "total": 500736,
+  "to_next": 22289,
+  "well_geared_health": 7850
+ },
+ {
+  "level": 63,
+  "total": 523025,
+  "to_next": 22904,
+  "well_geared_health": 8091
+ },
+ {
+  "level": 64,
+  "total": 545929,
+  "to_next": 23525,
+  "well_geared_health": 8336
+ },
+ {
+  "level": 65,
+  "total": 569454,
+  "to_next": 24154,
+  "well_geared_health": 8584
+ },
+ {
+  "level": 66,
+  "total": 593608,
+  "to_next": 24789,
+  "well_geared_health": 8836
+ },
+ {
+  "level": 67,
+  "total": 618397,
+  "to_next": 25431,
+  "well_geared_health": 9092
+ },
+ {
+  "level": 68,
+  "total": 643828,
+  "to_next": 26079,
+  "well_geared_health": 9352
+ },
+ {
+  "level": 69,
+  "total": 669907,
+  "to_next": 26735,
+  "well_geared_health": 9615
+ },
+ {
+  "level": 70,
+  "total": 696642,
+  "to_next": 27397,
+  "well_geared_health": 9882
+ },
+ {
+  "level": 71,
+  "total": 724039,
+  "to_next": 28065,
+  "well_geared_health": 10152
+ },
+ {
+  "level": 72,
+  "total": 752104,
+  "to_next": 28741,
+  "well_geared_health": 10426
+ },
+ {
+  "level": 73,
+  "total": 780845,
+  "to_next": 29422,
+  "well_geared_health": 10704
+ },
+ {
+  "level": 74,
+  "total": 810267,
+  "to_next": 30111,
+  "well_geared_health": 10986
+ },
+ {
+  "level": 75,
+  "total": 840378,
+  "to_next": 30806,
+  "well_geared_health": 11271
+ },
+ {
+  "level": 76,
+  "total": 871184,
+  "to_next": 31507,
+  "well_geared_health": 11560
+ },
+ {
+  "level": 77,
+  "total": 902691,
+  "to_next": 32215,
+  "well_geared_health": 11853
+ },
+ {
+  "level": 78,
+  "total": 934906,
+  "to_next": 32930,
+  "well_geared_health": 12150
+ },
+ {
+  "level": 79,
+  "total": 967836,
+  "to_next": 33651,
+  "well_geared_health": 12450
+ },
+ {
+  "level": 80,
+  "total": 1001487,
+  "to_next": 34378,
+  "well_geared_health": 12754
+ },
+ {
+  "level": 81,
+  "total": 1035865,
+  "to_next": 35112,
+  "well_geared_health": 13061
+ },
+ {
+  "level": 82,
+  "total": 1070977,
+  "to_next": 35852,
+  "well_geared_health": 13372
+ },
+ {
+  "level": 83,
+  "total": 1106829,
+  "to_next": 36598,
+  "well_geared_health": 13687
+ },
+ {
+  "level": 84,
+  "total": 1143427,
+  "to_next": 37351,
+  "well_geared_health": 14006
+ },
+ {
+  "level": 85,
+  "total": 1180778,
+  "to_next": 38110,
+  "well_geared_health": 14328
+ },
+ {
+  "level": 86,
+  "total": 1218888,
+  "to_next": 38876,
+  "well_geared_health": 14654
+ },
+ {
+  "level": 87,
+  "total": 1257764,
+  "to_next": 39647,
+  "well_geared_health": 14984
+ },
+ {
+  "level": 88,
+  "total": 1297411,
+  "to_next": 40425,
+  "well_geared_health": 15317
+ },
+ {
+  "level": 89,
+  "total": 1337836,
+  "to_next": 41209,
+  "well_geared_health": 15654
+ },
+ {
+  "level": 90,
+  "total": 1379045,
+  "to_next": 41999,
+  "well_geared_health": 15995
+ },
+ {
+  "level": 91,
+  "total": 1421044,
+  "to_next": 42796,
+  "well_geared_health": 16340
+ },
+ {
+  "level": 92,
+  "total": 1463840,
+  "to_next": 43598,
+  "well_geared_health": 16688
+ },
+ {
+  "level": 93,
+  "total": 1507438,
+  "to_next": 44407,
+  "well_geared_health": 17040
+ },
+ {
+  "level": 94,
+  "total": 1551845,
+  "to_next": 45222,
+  "well_geared_health": 17395
+ },
+ {
+  "level": 95,
+  "total": 1597067,
+  "to_next": 46043,
+  "well_geared_health": 17755
+ },
+ {
+  "level": 96,
+  "total": 1643110,
+  "to_next": 46870,
+  "well_geared_health": 18118
+ },
+ {
+  "level": 97,
+  "total": 1689980,
+  "to_next": 47703,
+  "well_geared_health": 18484
+ },
+ {
+  "level": 98,
+  "total": 1737683,
+  "to_next": 48542,
+  "well_geared_health": 18855
+ },
+ {
+  "level": 99,
+  "total": 1786225,
+  "to_next": 49387,
+  "well_geared_health": 19229
+ },
+ {
+  "level": 100,
+  "total": 1835612,
+  "to_next": null,
+  "well_geared_health": 19606
+ }
+]

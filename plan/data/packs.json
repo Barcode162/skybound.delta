@@ -1,0 +1,122 @@
+[
+ {
+  "Class": "Longsword",
+  "Pack": "Duelist",
+  "Change": "Arcs 80°, +10% swing speed",
+  "item": "pack_duelist",
+  "dropped_by": [
+   {
+    "from": "Bark Ogre",
+    "p": 0.02
+   }
+  ]
+ },
+ {
+  "Class": "Longsword",
+  "Pack": "Brawler",
+  "Change": "Arcs 140°, −10% speed, last hit knocks back",
+  "item": "pack_brawler",
+  "dropped_by": [
+   {
+    "from": "Snowhide Brute",
+    "p": 0.02
+   }
+  ]
+ },
+ {
+  "Class": "Dual longswords",
+  "Pack": "Tempest",
+  "Change": "6-strike flurry, reach 1.8 m",
+  "item": "pack_tempest",
+  "dropped_by": [
+   {
+    "from": "Canopy Ape",
+    "p": 0.02
+   }
+  ]
+ },
+ {
+  "Class": "Dual longswords",
+  "Pack": "Twin Fang",
+  "Change": "3 cross-slashes, reach 2.3 m, −15% speed",
+  "item": "pack_twin_fang",
+  "dropped_by": [
+   {
+    "from": "Dune Jackal",
+    "p": 0.02
+   }
+  ]
+ },
+ {
+  "Class": "Greatsword",
+  "Pack": "Juggernaut",
+  "Change": "2-hit combo, +25% damage a hit, slower",
+  "item": "pack_juggernaut",
+  "dropped_by": [
+   {
+    "from": "Icebound Sentry",
+    "p": 0.02
+   }
+  ]
+ },
+ {
+  "Class": "Greatsword",
+  "Pack": "Pendulum",
+  "Change": "4 sweeps of 180°, −15% damage a hit",
+  "item": "pack_pendulum",
+  "dropped_by": [
+   {
+    "from": "Cactus Brute",
+    "p": 0.02
+   }
+  ]
+ },
+ {
+  "Class": "Katana",
+  "Pack": "Crescent",
+  "Change": "Arcs 60°, 180°, 60°; −10% speed",
+  "item": "pack_crescent",
+  "dropped_by": [
+   {
+    "from": "Gliderleaf",
+    "p": 0.02
+   }
+  ]
+ },
+ {
+  "Class": "Katana",
+  "Pack": "Iai",
+  "Change": "3 fast draws; first hit +50% if the blade was sheathed",
+  "item": "pack_iai",
+  "dropped_by": [
+   {
+    "from": "Ruin Cub",
+    "p": 0.02
+   }
+  ]
+ },
+ {
+  "Class": "Rapier",
+  "Pack": "Fencer",
+  "Change": "5 thrusts, +0.3 m reach",
+  "item": "pack_fencer",
+  "dropped_by": [
+   {
+    "from": "Amber Wasp",
+    "p": 0.02
+   }
+  ]
+ },
+ {
+  "Class": "Rapier",
+  "Pack": "Viper",
+  "Change": "4 thrusts, side-step on the fourth",
+  "item": "pack_viper",
+  "dropped_by": [
+   {
+    "from": "Mirage Wisp",
+    "p": 0.02
+   }
+  ]
+ }
+]
